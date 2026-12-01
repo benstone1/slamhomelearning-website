@@ -67,6 +67,12 @@ const episodes = [
     title: 'Understanding How Math is Taught Today',
     description: 'Have you ever looked at your child’s math work and wondered why they’re solving problems differently than you did in school? In this episode, I talk with K-5 Instructional Math Coach Michael Rosenblum about how math is being taught in today’s classrooms and how parents can support their child at home.',
     youtubeUrl: 'https://www.youtube.com/watch?v=Ntsl17h7hYE'
+  },
+  {
+    number: '08',
+    title: 'Why Classroom Routines Matter',
+    description: 'Have you ever thought about the role classroom routines play in your child’s learning? In this episode, I speak with veteran first grade teacher Paige Passman about how classroom routines help children become more independent and feel comfortable taking academic risks, and share ways parents can make mornings at home a little easier.',
+    youtubeUrl: 'https://www.youtube.com/watch?v=e3SzY1wh24c'
   }
 ];
 
