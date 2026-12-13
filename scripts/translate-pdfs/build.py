@@ -213,7 +213,8 @@ def build(json_path):
             if spare < 0 or scale < 0.8:
                 report.append(f"  p{pno} {s['id']}: scale {scale:.2f} spare {spare:.0f}")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    doc.save(dest, garbage=3, deflate=True)
+    doc.subset_fonts()  # embed each font once, with only the glyphs used
+    doc.save(dest, garbage=4, deflate=True, use_objstms=True)
     return dest, report
 
 
