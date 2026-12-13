@@ -1,0 +1,334 @@
+{
+ "source": "math/Math Book Suggestions.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     247.5350341796875,
+     146.2560272216797,
+     367.1769714355469,
+     160.90802001953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     247.44,
+     159.12,
+     364.56,
+     159.84
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Math Book Suggestions</u></b>",
+   "es": "<b><u>Sugerencias de libros de matemáticas</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     204.81602478027344,
+     281.9697570800781,
+     219.468017578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anno’s Counting Book by Mitsumasa Anno",
+   "es": "Anno’s Counting Book, de Mitsumasa Anno"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     234.0960235595703,
+     288.1046447753906,
+     248.74801635742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anno’s Counting House by Mitsumasa Anno",
+   "es": "Anno’s Counting House, de Mitsumasa Anno"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     263.3760070800781,
+     273.1689758300781,
+     278.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anno’s Math Games by Mitsumasa Anno",
+   "es": "Anno’s Math Games, de Mitsumasa Anno"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     292.656005859375,
+     226.12411499023438,
+     307.3080139160156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Five Creatures by Emily Jenkins",
+   "es": "Five Creatures, de Emily Jenkins"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     322.176025390625,
+     253.9327392578125,
+     336.8280334472656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Big, Bigger, Biggest! by Nancy Coffelt",
+   "es": "Big, Bigger, Biggest!, de Nancy Coffelt"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     351.45599365234375,
+     318.4327392578125,
+     366.1080017089844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     364.32,
+     233.28,
+     365.04
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Missing Math A Number Mystery by Loreen Leedy</u>",
+   "es": "<u>Missing Math: A Number Mystery, de Loreen Leedy</u>"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     380.73602294921875,
+     319.5635986328125,
+     395.3880310058594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Skittles Riddles Math by Barbara Barbieri McGrath",
+   "es": "Skittles Riddles Math, de Barbara Barbieri McGrath"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     410.0159912109375,
+     242.89369201660156,
+     424.6679992675781
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Who Wants One? by Mary Serfozo",
+   "es": "Who Wants One?, de Mary Serfozo"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     439.2959899902344,
+     296.4249572753906,
+     453.947998046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How Much is a Million? By David M. Schwartz",
+   "es": "How Much Is a Million?, de David M. Schwartz"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     468.57598876953125,
+     238.5635528564453,
+     483.2279968261719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Grapes of Math by Greg Tang",
+   "es": "The Grapes of Math, de Greg Tang"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     497.8559875488281,
+     352.5400695800781,
+     512.5079956054688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     510.72,
+     282.96,
+     511.44
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Math-terpieces: The Art of Problem Solving by Greg Tang</u>",
+   "es": "<u>Math-terpieces: The Art of Problem Solving, de Greg Tang</u>"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     527.135986328125,
+     238.11241149902344,
+     541.7880249023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Mouse Count by Ellen Stoll Walsh",
+   "es": "Mouse Count, de Ellen Stoll Walsh"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     556.4159545898438,
+     335.7940979003906,
+     571.0679931640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Coin Counting Book by Rozanne Lanczak Williams",
+   "es": "The Coin Counting Book, de Rozanne Lanczak Williams"
+  }
+ ]
+}

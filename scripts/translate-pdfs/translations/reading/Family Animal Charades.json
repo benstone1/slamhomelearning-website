@@ -1,0 +1,676 @@
+{
+ "source": "reading/Family Animal Charades.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     239.89161682128906,
+     137.53201293945312,
+     374.54449462890625,
+     152.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     240.0,
+     149.28,
+     372.0,
+     149.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Family Animal Charades</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     181.45201110839844,
+     524.4302368164062,
+     196.10401916503906
+    ],
+    [
+     72.0,
+     196.09201049804688,
+     257.41845703125,
+     210.7440185546875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Children love to act things out and playing animal charades is a fun way to get your child moving and using their imagination!",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     225.37200927734375,
+     157.35787963867188,
+     240.02401733398438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     237.12,
+     155.04,
+     237.36
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You Need</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     240.0120086669922,
+     445.5218505859375,
+     254.6640167236328
+    ],
+    [
+     72.0,
+     254.65200805664062,
+     195.98873901367188,
+     269.30401611328125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Animal Charade Cards (included in this game) or draw your own pictures Bowl or small container",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     298.572021484375,
+     131.18991088867188,
+     313.2240295410156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     310.32,
+     128.64,
+     310.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     313.2120056152344,
+     526.2823486328125,
+     327.864013671875
+    ],
+    [
+     72.0,
+     328.0920104980469,
+     422.19000244140625,
+     342.7440185546875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Cut tout the Animal Charde Cards from this game sheet, or make your own by drawing and writing the names of diAerent animals on small pieces of paper.",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     357.37200927734375,
+     302.4417724609375,
+     372.0240173339844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Fold each card and place them in a bowl.",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     386.6520080566406,
+     503.0843811035156,
+     401.30401611328125
+    ],
+    [
+     72.0,
+     401.2919921875,
+     197.05514526367188,
+     415.9440002441406
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. The ﬁrst player picks one card from the bowl. This is the animal they must act out for the rest of the group.",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     430.572021484375,
+     411.5611267089844,
+     445.2240295410156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Try to act out the animal without making any sounds if possible.",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     459.8520202636719,
+     525.3824462890625,
+     474.5040283203125
+    ],
+    [
+     72.0,
+     474.49200439453125,
+     151.32272338867188,
+     489.1440124511719
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. The ﬁrst person to guess the animal correctly takes the next turn and picks a new card from the bowl.",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     503.77203369140625,
+     167.06686401367188,
+     518.4240112304688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     515.52,
+     164.64,
+     515.76
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Extensions Ideas</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     518.4120483398438,
+     141.54344177246094,
+     533.0640258789062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Team Play</b>",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     533.052001953125,
+     348.36767578125,
+     547.7039794921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Divide into teams and take turns acting and guessing.",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     562.3319702148438,
+     209.10202026367188,
+     576.9839477539062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Everyday Action Cards</b>",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     576.9719848632812,
+     531.2855834960938,
+     591.6239624023438
+    ],
+    [
+     72.0,
+     591.6119995117188,
+     527.300048828125,
+     606.2639770507812
+    ],
+    [
+     72.0,
+     606.2520141601562,
+     473.54736328125,
+     620.9039916992188
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Use clip art, magazine cutouts or stickers, or make your own drawing of everyday actions. Everyday actions to include could be brushing teeth, eating an ice cream cone, sleeping, taking a bath or reading a book. Use the same directions for Animal Charades.",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     148.93569946289062,
+     237.34078979492188,
+     184.73489379882812,
+     260.3407897949219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "lion",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     441.2936096191406,
+     248.45196533203125,
+     494.0973815917969,
+     267.45196533203125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "giraffe",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     130.4365997314453,
+     744.705810546875,
+     218.6894989013672,
+     767.705810546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "elephant",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     149.9075927734375,
+     495.9402770996094,
+     195.94110107421875,
+     518.9402465820312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "bear",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     415.2018127441406,
+     748.2308959960938,
+     476.5727844238281,
+     771.2308959960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "snake",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     402.6940002441406,
+     495.5677185058594,
+     483.2276916503906,
+     518.5676879882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "monkey",
+   "es": null
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     136.57620239257812,
+     243.98361206054688,
+     194.21429443359375,
+     260.9836120605469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "chicken",
+   "es": null
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     133.4178924560547,
+     739.1152954101562,
+     175.94020080566406,
+     756.1152954101562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "horse",
+   "es": null
+  },
+  {
+   "id": "p3-3",
+   "page": 3,
+   "lines": [
+    [
+     416.0664978027344,
+     494.0874938964844,
+     462.3822937011719,
+     511.0874938964844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "sheep",
+   "es": null
+  },
+  {
+   "id": "p3-4",
+   "page": 3,
+   "lines": [
+    [
+     431.23419189453125,
+     740.7905883789062,
+     459.59539794921875,
+     757.7905883789062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "dog",
+   "es": null
+  },
+  {
+   "id": "p3-5",
+   "page": 3,
+   "lines": [
+    [
+     146.09970092773438,
+     492.71380615234375,
+     168.783203125,
+     509.71380615234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "pig",
+   "es": null
+  },
+  {
+   "id": "p3-6",
+   "page": 3,
+   "lines": [
+    [
+     433.69281005859375,
+     246.93502807617188,
+     463.92138671875,
+     263.9350280761719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "cow",
+   "es": null
+  }
+ ]
+}

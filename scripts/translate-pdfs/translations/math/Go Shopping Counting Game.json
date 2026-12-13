@@ -1,0 +1,2535 @@
+{
+ "source": "math/Go Shopping Counting Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     248.150390625,
+     127.78800964355469,
+     366.849609375,
+     141.07200622558594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     248.16,
+     139.68,
+     363.84,
+     140.88
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>The Value of Counting</u></b>",
+   "es": "<b><u>La importancia de contar</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     237.468017578125,
+     520.4434204101562,
+     250.75201416015625
+    ],
+    [
+     72.0,
+     251.3880157470703,
+     539.539794921875,
+     264.6720275878906
+    ],
+    [
+     72.0,
+     265.0680236816406,
+     473.5247497558594,
+     278.3520202636719
+    ],
+    [
+     72.0,
+     278.988037109375,
+     513.1846923828125,
+     292.27203369140625
+    ],
+    [
+     72.0,
+     292.66802978515625,
+     540.5509643554688,
+     305.9520263671875
+    ],
+    [
+     72.0,
+     306.5880432128906,
+     520.904296875,
+     319.8720397949219
+    ],
+    [
+     72.0,
+     320.2680358886719,
+     526.1182250976562,
+     333.5520324707031
+    ],
+    [
+     72.0,
+     334.1880187988281,
+     478.5333557128906,
+     347.4720153808594
+    ],
+    [
+     72.0,
+     347.8680114746094,
+     184.951171875,
+     361.1520080566406
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Counting may seem like something children just do naturally, but accurate counting involves more than reciting number words. When children count objects carefully, touching or pointing to each one and keeping track as they go, they’re building key math ideas: one-to-one correspondence, sequencing, and the understanding that the last number counted tells “how many.” These skills give numbers meaning and lay the groundwork for addition, subtraction, and problem solving. Research shows that children with strong counting skills early on feel more confident and capable in math as they grow. By asking questions, modeling how to count, and encouraging children to explain their thinking, parents are creating opportunities for mathematical learning.",
+   "es": "Puede parecer que contar es algo que los niños hacen de forma natural, pero contar con precisión implica más que recitar los nombres de los números. Cuando los niños cuentan objetos con cuidado, tocando o señalando cada uno y llevando la cuenta, desarrollan ideas matemáticas clave: la correspondencia uno a uno, la secuencia y la comprensión de que el último número contado indica “cuántos” hay. Estas habilidades le dan significado a los números y sientan las bases para la suma, la resta y la resolución de problemas. Las investigaciones muestran que los niños con buenas habilidades de conteo desde temprano se sienten más seguros y capaces en matemáticas a medida que crecen. Al hacer preguntas, mostrar cómo contar y animar a los niños a explicar su razonamiento, los padres crean oportunidades de aprendizaje matemático."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     226.64649963378906,
+     391.5480041503906,
+     388.3536071777344,
+     404.8320007324219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     226.56,
+     403.44,
+     385.44,
+     404.64
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Counting Game - Go Shopping</u></b>",
+   "es": "<b><u>Juego de contar: ¡Vamos de compras!</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     544.427978515625,
+     124.31251525878906,
+     557.7119750976562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     556.32,
+     121.2,
+     557.52
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     558.1080322265625,
+     524.1358642578125,
+     571.3920288085938
+    ],
+    [
+     72.0,
+     572.0279541015625,
+     502.9747009277344,
+     585.3119506835938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Children practice careful, accurate counting and learn that counting the same set twice should lead to the same total. This builds a deeper understanding of one-to-one correspondence.",
+   "es": "Los niños practican contar con cuidado y precisión, y aprenden que contar el mismo grupo dos veces debe dar el mismo total. Esto desarrolla una comprensión más profunda de la correspondencia uno a uno."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     599.6279907226562,
+     165.89060974121094,
+     612.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     611.52,
+     162.96,
+     612.72
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     613.3079833984375,
+     249.9549560546875,
+     626.5919799804688
+    ],
+    [
+     72.0,
+     627.22802734375,
+     538.8609619140625,
+     640.5120239257812
+    ],
+    [
+     72.0,
+     640.907958984375,
+     286.61712646484375,
+     654.1919555664062
+    ],
+    [
+     72.0,
+     654.8280029296875,
+     413.2617492675781,
+     668.1119995117188
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A few small bags (pint or quart size) A variety of fun, countable items such as goldfish crackers, your child’s favorite cereal, M&amp;M’s, buttons, crayons, fun pencils, pasta or beans Go Shopping Counting Items Game Sheet or paper to record the count",
+   "es": "Algunas bolsas pequeñas (de medio litro o un litro) Variedad de objetos divertidos para contar, como galletas de pececitos, el cereal favorito de su hijo, M&amp;M’s, botones, crayones, lápices divertidos, pasta o frijoles Hoja del juego Vamos de compras: Contar objetos o papel para anotar la cuenta"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     127.43553161621094,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     84.24,
+     124.32,
+     85.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.02801513671875,
+     519.4990234375,
+     99.31201934814453
+    ],
+    [
+     72.0,
+     99.9480209350586,
+     118.99219512939453,
+     113.23202514648438
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Gather several collections of items (depending on your child’s grade) and place each in its own bag.",
+   "es": "1. Reúna varias colecciones de objetos (según el grado de su hijo) y ponga cada una en su propia bolsa."
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     127.54801940917969,
+     398.9354248046875,
+     140.83201599121094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Invite your child to “Go Shopping” and choose one bag to count.",
+   "es": "2. Invite a su hijo a “ir de compras” y elegir una bolsa para contar."
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     155.14801025390625,
+     537.887939453125,
+     168.4320068359375
+    ],
+    [
+     72.0,
+     168.82801818847656,
+     510.5181884765625,
+     182.1120147705078
+    ],
+    [
+     72.0,
+     182.74801635742188,
+     391.89263916015625,
+     196.03201293945312
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Have them gently pour out the items and count the items. On the first count, do not make any comments. Let them approach the task independently. This way you can see how they are counting items and if they are doing so efficiently and accurately.",
+   "es": "3. Pídale que vacíe los objetos con cuidado y los cuente. En el primer conteo, no haga ningún comentario. Deje que lo haga de forma independiente. Así podrá ver cómo cuenta los objetos y si lo hace de manera eficiente y precisa."
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     210.34800720214844,
+     220.94532775878906,
+     223.6320037841797
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Have them record the total.",
+   "es": "4. Pídale que anote el total."
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     237.94801330566406,
+     541.4605102539062,
+     251.2320098876953
+    ],
+    [
+     72.0,
+     251.6280059814453,
+     144.65040588378906,
+     264.9120178222656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Ask your child to count the same set again and record the second total. Talk about whether the counts match.",
+   "es": "5. Pida a su hijo que cuente el mismo grupo otra vez y anote el segundo total. Conversen sobre si los conteos coinciden."
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     266.5080261230469,
+     517.6508178710938,
+     279.7920227050781
+    ],
+    [
+     108.0,
+     280.1880187988281,
+     311.30279541015625,
+     293.4720153808594
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If they do not match, have them count a third time. This time make sure that they are touching and moving items as they count.",
+   "es": "Si no coinciden, pídale que cuente una tercera vez. Esta vez asegúrese de que toque y mueva los objetos mientras cuenta."
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     307.78802490234375,
+     430.8984069824219,
+     321.072021484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Encourage your child draw a picture showing how they counted the set.",
+   "es": "6. Anime a su hijo a hacer un dibujo que muestre cómo contó el grupo."
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     337.78802490234375,
+     176.02735900878906,
+     351.072021484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     349.68,
+     173.04,
+     350.88
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Counting Guideline</u></b>",
+   "es": "<b><u>Guía de conteo</u></b>"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     351.4680480957031,
+     147.0,
+     364.7520446777344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Kindergarten:",
+   "es": "Kínder:"
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     180.0,
+     351.4680480957031,
+     255.0,
+     364.7520446777344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "fall: 10 items",
+   "es": "otoño: 10 objetos"
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     288.0,
+     351.4680480957031,
+     368.9882507324219,
+     364.7520446777344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "winter: 15 items",
+   "es": "invierno: 15 objetos"
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     396.0,
+     351.4680480957031,
+     476.33209228515625,
+     364.7520446777344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "spring: 20 items",
+   "es": "primavera: 20 objetos"
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     365.3880310058594,
+     147.0,
+     378.6720275878906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "First Grade:",
+   "es": "Primer grado:"
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     180.0,
+     365.3880310058594,
+     255.0,
+     378.6720275878906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "fall: 20 items",
+   "es": "otoño: 20 objetos"
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     288.0,
+     365.3880310058594,
+     368.9882507324219,
+     378.6720275878906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "winter: 40 items",
+   "es": "invierno: 40 objetos"
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     396.0,
+     365.3880310058594,
+     509.6658935546875,
+     378.6720275878906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "spring: up to 120 items",
+   "es": "primavera: hasta 120 objetos"
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     379.0680236816406,
+     145.97459411621094,
+     392.3520202636719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Second Grade:",
+   "es": "Segundo grado:"
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     180.0,
+     379.0680236816406,
+     255.0,
+     392.3520202636719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "fall: 40 items",
+   "es": "otoño: 40 objetos"
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     288.0,
+     379.0680236816406,
+     374.9882507324219,
+     392.3520202636719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "winter: 150 items",
+   "es": "invierno: 150 objetos"
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     396.0,
+     379.0680236816406,
+     480.66790771484375,
+     392.3520202636719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "spring: up to 500",
+   "es": "primavera: hasta 500"
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     406.66802978515625,
+     169.330078125,
+     419.9520263671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     418.56,
+     166.32,
+     419.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Activity Extension</u></b>",
+   "es": "<b><u>Actividad adicional</u></b>"
+  },
+  {
+   "id": "p2-23",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     420.5880432128906,
+     328.3886413574219,
+     433.8720397949219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Ask your child to count a different bag of objects.",
+   "es": "1. Pida a su hijo que cuente otra bolsa de objetos."
+  },
+  {
+   "id": "p2-24",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     448.1880187988281,
+     534.348876953125,
+     461.4720153808594
+    ],
+    [
+     72.0,
+     461.8680114746094,
+     326.2850341796875,
+     475.1520080566406
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. You might also pick a bag to count yourself and model what efficient counting looks like (for example, touching and moving items as you count).",
+   "es": "2. También puede elegir una bolsa para contarla usted y mostrar cómo se cuenta de forma eficiente (por ejemplo, tocando y moviendo los objetos mientras cuenta)."
+  },
+  {
+   "id": "p2-25",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     489.468017578125,
+     541.0402221679688,
+     502.75201416015625
+    ],
+    [
+     72.0,
+     503.3880310058594,
+     510.5806579589844,
+     516.6719970703125
+    ],
+    [
+     72.0,
+     517.0679931640625,
+     403.58209228515625,
+     530.3519897460938
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "For first and second graders, try grouping the items in 5s or 10s to show that with larger sets, this is a quicker way to count. Your child may not be ready to count by 5s or 10s yet, and that’s perfectly fine—you’re simply showing another way to find the total.",
+   "es": "Con niños de primero y segundo grado, intenten agrupar los objetos de 5 en 5 o de 10 en 10 para mostrar que, con grupos grandes, es una forma más rápida de contar. Puede que su hijo todavía no esté listo para contar de 5 en 5 o de 10 en 10, y eso está perfectamente bien: usted simplemente le muestra otra manera de encontrar el total."
+  },
+  {
+   "id": "p2-26",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     544.66796875,
+     164.66015625,
+     557.9519653320312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     556.56,
+     161.76,
+     557.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge Games</u></b>",
+   "es": "<b><u>Juegos de desafío</u></b>"
+  },
+  {
+   "id": "p2-27",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     558.5880126953125,
+     499.14263916015625,
+     571.8720092773438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "These activities are for children in grades 1 and 2 who are ready for an extra challenge.",
+   "es": "Estas actividades son para niños de 1.º y 2.º grado que estén listos para un desafío adicional."
+  },
+  {
+   "id": "p2-28",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     587.14794921875,
+     254.03903198242188,
+     600.4319458007812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.96,
+     599.04,
+     251.04,
+     600.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1) Go Shopping - Combining Items</u></b>",
+   "es": "<b><u>1) Vamos de compras: Juntar objetos</u></b>"
+  },
+  {
+   "id": "p2-29",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     601.0679931640625,
+     520.1790161132812,
+     614.3519897460938
+    ],
+    [
+     72.0,
+     614.7479858398438,
+     467.5547790527344,
+     628.031982421875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Instead of choosing a new bag and counting again, your child (or a parent–child team) can work on combining two or more collections to see how many there are altogether.",
+   "es": "1. En lugar de elegir una bolsa nueva y volver a contar, su hijo (o un equipo de padre e hijo) puede juntar dos o más colecciones para ver cuántos objetos hay en total."
+  },
+  {
+   "id": "p2-30",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     642.3480224609375,
+     539.5523071289062,
+     655.6320190429688
+    ],
+    [
+     72.0,
+     656.2679443359375,
+     264.9549560546875,
+     669.5519409179688
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Use the Go Shopping Combining Game Sheet or a piece of paper and ask your child to draw a quick picture to figure out the question:",
+   "es": "2. Usen la hoja del juego Vamos de compras: Juntar objetos o una hoja de papel, y pida a su hijo que haga un dibujo rápido para responder la pregunta:"
+  },
+  {
+   "id": "p2-31",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     684.8280029296875,
+     293.9239196777344,
+     698.1119995117188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How many items are there altogether?",
+   "es": "¿Cuántos objetos hay en total?"
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     291.6093444824219,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Have your child write the total they found.",
+   "es": "3. Pida a su hijo que escriba el total que encontró."
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     99.9480209350586,
+     527.8297729492188,
+     113.23202514648438
+    ],
+    [
+     72.0,
+     113.62801361083984,
+     124.6640625,
+     126.91201782226562
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Take the time to ask your child to share how they counted and figured out the answer to this question.",
+   "es": "4. Tómese el tiempo de pedirle a su hijo que explique cómo contó y cómo encontró la respuesta."
+  },
+  {
+   "id": "p3-3",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     141.22801208496094,
+     286.1191101074219,
+     154.5120086669922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.96,
+     153.12,
+     283.2,
+     154.32
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2) Go Shopping - Comparing Items More</u></b>",
+   "es": "<b><u>2) Vamos de compras: Comparar (¿cuál tiene más?)</u></b>"
+  },
+  {
+   "id": "p3-4",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     155.14801025390625,
+     520.1790161132812,
+     168.4320068359375
+    ],
+    [
+     72.0,
+     168.82801818847656,
+     477.56256103515625,
+     182.1120147705078
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Instead of choosing a new bag and counting again, your child (or a parent–child team) can work on comparing two or more collections to see which collection has more items.",
+   "es": "1. En lugar de elegir una bolsa nueva y volver a contar, su hijo (o un equipo de padre e hijo) puede comparar dos o más colecciones para ver cuál tiene más objetos."
+  },
+  {
+   "id": "p3-5",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     196.42800903320312,
+     523.552978515625,
+     209.71200561523438
+    ],
+    [
+     72.0,
+     210.34800720214844,
+     344.26751708984375,
+     223.6320037841797
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Use the Go Shopping Comparing Items More Game Sheet or a piece of paper and ask your child to draw a quick picture to figure out the questions:",
+   "es": "2. Usen la hoja del juego Vamos de compras: Comparar (¿cuál tiene más?) o una hoja de papel, y pida a su hijo que haga un dibujo rápido para responder las preguntas:"
+  },
+  {
+   "id": "p3-6",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     238.90802001953125,
+     260.6308898925781,
+     252.1920166015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Which bag has the most items?",
+   "es": "¿Qué bolsa tiene más objetos?"
+  },
+  {
+   "id": "p3-7",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     267.4680480957031,
+     297.2752685546875,
+     280.7520446777344
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How many more items are in that bag?",
+   "es": "¿Cuántos objetos más hay en esa bolsa?"
+  },
+  {
+   "id": "p3-8",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     294.8280334472656,
+     394.5703125,
+     308.1120300292969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Have your child write the answers they found for each question.",
+   "es": "3. Pida a su hijo que escriba las respuestas que encontró para cada pregunta."
+  },
+  {
+   "id": "p3-9",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     322.4280090332031,
+     512.15380859375,
+     335.7120056152344
+    ],
+    [
+     72.0,
+     336.3480224609375,
+     129.333984375,
+     349.63201904296875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Take the time to ask your child to share how they counted and figured out the answers to questions.",
+   "es": "4. Tómese el tiempo de pedirle a su hijo que explique cómo contó y cómo encontró las respuestas."
+  },
+  {
+   "id": "p3-10",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     364.90802001953125,
+     281.02728271484375,
+     378.1920166015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.96,
+     376.8,
+     277.92,
+     378.0
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3) Go Shopping - Comparing Items Less</u></b>",
+   "es": "<b><u>3) Vamos de compras: Comparar (¿cuál tiene menos?)</u></b>"
+  },
+  {
+   "id": "p3-11",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     378.8280334472656,
+     520.1790161132812,
+     392.1120300292969
+    ],
+    [
+     72.0,
+     392.5080261230469,
+     480.2167053222656,
+     405.7920227050781
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Instead of choosing a new bag and counting again, your child (or a parent–child team) can work on comparing two or more collections to see which collection has fewer items.",
+   "es": "1. En lugar de elegir una bolsa nueva y volver a contar, su hijo (o un equipo de padre e hijo) puede comparar dos o más colecciones para ver cuál tiene menos objetos."
+  },
+  {
+   "id": "p3-12",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     420.1080322265625,
+     519.5570068359375,
+     433.39202880859375
+    ],
+    [
+     72.0,
+     434.0280456542969,
+     344.26751708984375,
+     447.3120422363281
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Use the Go Shopping Comparing Items Less Game Sheet or a piece of paper and ask your child to draw a quick picture to figure out the questions:",
+   "es": "2. Usen la hoja del juego Vamos de compras: Comparar (¿cuál tiene menos?) o una hoja de papel, y pida a su hijo que haga un dibujo rápido para responder las preguntas:"
+  },
+  {
+   "id": "p3-13",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     462.5880126953125,
+     268.6113586425781,
+     475.87200927734375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Which bag has the fewest items?",
+   "es": "¿Qué bolsa tiene menos objetos?"
+  },
+  {
+   "id": "p3-14",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     490.90802001953125,
+     299.9296875,
+     504.1920166015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How many fewer items are in that bag?",
+   "es": "¿Cuántos objetos menos hay en esa bolsa?"
+  },
+  {
+   "id": "p3-15",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     518.5079956054688,
+     394.5703125,
+     531.7919921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Have your child write the answers they found for each question.",
+   "es": "3. Pida a su hijo que escriba las respuestas que encontró para cada pregunta."
+  },
+  {
+   "id": "p3-16",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     548.5079956054688,
+     512.1490478515625,
+     561.7919921875
+    ],
+    [
+     72.0,
+     562.18798828125,
+     129.333984375,
+     575.4719848632812
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Take the time to ask your child to share how they counted and figured out the answers to questions.",
+   "es": "4. Tómese el tiempo de pedirle a su hijo que explique cómo contó y cómo encontró las respuestas."
+  },
+  {
+   "id": "p4-1",
+   "page": 4,
+   "lines": [
+    [
+     196.3946990966797,
+     34.87077331542969,
+     360.0527038574219,
+     56.87077331542969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 22.0,
+   "color": 36945,
+   "align": "left",
+   "en": "Go Shopping",
+   "es": "Vamos de compras"
+  },
+  {
+   "id": "p4-2",
+   "page": 4,
+   "lines": [
+    [
+     201.2017059326172,
+     65.27078247070312,
+     361.2397155761719,
+     83.27078247070312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "Counting Items",
+   "es": "Contar objetos"
+  },
+  {
+   "id": "p4-3",
+   "page": 4,
+   "lines": [
+    [
+     58.64540100097656,
+     149.09371948242188,
+     268.8503723144531,
+     171.813720703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 20.0,
+   "color": 0,
+   "align": "left",
+   "en": "What are you counting?",
+   "es": "¿Qué estás contando?"
+  },
+  {
+   "id": "p4-4",
+   "page": 4,
+   "lines": [
+    [
+     58.16297912597656,
+     222.6531219482422,
+     248.731201171875,
+     243.1011199951172
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p4-5",
+   "page": 4,
+   "lines": [
+    [
+     313.23919677734375,
+     222.6531219482422,
+     503.807373046875,
+     243.1011199951172
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p4-6",
+   "page": 4,
+   "lines": [
+    [
+     125.82119750976562,
+     253.3392791748047,
+     186.36590576171875,
+     273.7872619628906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     125.82,
+     271.44,
+     186.36,
+     271.44
+    ]
+   ],
+   "font": "Georgia",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Count 1</u>",
+   "es": "<u>Conteo 1</u>"
+  },
+  {
+   "id": "p4-7",
+   "page": 4,
+   "lines": [
+    [
+     377.8211975097656,
+     253.3392791748047,
+     440.6878967285156,
+     273.7872619628906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     377.82,
+     271.44,
+     440.68,
+     271.44
+    ]
+   ],
+   "font": "Georgia",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Count 2</u>",
+   "es": "<u>Conteo 2</u>"
+  },
+  {
+   "id": "p4-8",
+   "page": 4,
+   "lines": [
+    [
+     92.4149398803711,
+     405.0299072265625,
+     513.2739868164062,
+     427.7499084472656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 20.0,
+   "color": 0,
+   "align": "center",
+   "en": "Draw a picture below to show how you counted.",
+   "es": "Haz un dibujo abajo para mostrar cómo contaste."
+  },
+  {
+   "id": "p4-9",
+   "page": 4,
+   "lines": [
+    [
+     293.7056579589844,
+     755.7306518554688,
+     338.513671875,
+     765.922607421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "ãSLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p5-1",
+   "page": 5,
+   "lines": [
+    [
+     76.84864807128906,
+     156.44700622558594,
+     360.1065979003906,
+     177.09300231933594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:18px\">What's inside Bag 1</span> ___________________",
+   "es": "<span style=\"font-size:18px\">¿Qué hay en la bolsa 1?</span> ___________________"
+  },
+  {
+   "id": "p5-2",
+   "page": 5,
+   "lines": [
+    [
+     76.4092025756836,
+     205.89251708984375,
+     203.45469665527344,
+     219.52452087402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p5-3",
+   "page": 5,
+   "lines": [
+    [
+     426.22320556640625,
+     155.05970764160156,
+     711.8013916015625,
+     175.70570373535156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:18px\">What's inside Bag 2</span> ___________________",
+   "es": "<span style=\"font-size:18px\">¿Qué hay en la bolsa 2?</span> ___________________"
+  },
+  {
+   "id": "p5-4",
+   "page": 5,
+   "lines": [
+    [
+     425.78369140625,
+     204.50518798828125,
+     552.8291625976562,
+     218.13719177246094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p5-5",
+   "page": 5,
+   "lines": [
+    [
+     55.63296127319336,
+     316.5955810546875,
+     141.09800720214844,
+     337.0435791015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     55.63,
+     334.69,
+     141.09,
+     334.69
+    ]
+   ],
+   "font": "Georgia",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Questions:</u>",
+   "es": "<u>Preguntas:</u>"
+  },
+  {
+   "id": "p5-6",
+   "page": 5,
+   "lines": [
+    [
+     55.63296127319336,
+     345.4477844238281,
+     242.41119384765625,
+     361.351806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "1) Which bag has fewer items?",
+   "es": "1) ¿Qué bolsa tiene menos objetos?"
+  },
+  {
+   "id": "p5-7",
+   "page": 5,
+   "lines": [
+    [
+     451.63299560546875,
+     345.4477844238281,
+     484.3677978515625,
+     361.351806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Bag 1",
+   "es": "Bolsa 1"
+  },
+  {
+   "id": "p5-8",
+   "page": 5,
+   "lines": [
+    [
+     530.3869018554688,
+     345.4477844238281,
+     564.9276733398438,
+     361.351806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Bag 2",
+   "es": "Bolsa 2"
+  },
+  {
+   "id": "p5-9",
+   "page": 5,
+   "lines": [
+    [
+     55.63296127319336,
+     390.15496826171875,
+     313.3067932128906,
+     406.0589904785156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "2) How many fewer items are in that bag?",
+   "es": "2) ¿Cuántos objetos menos hay en esa bolsa?"
+  },
+  {
+   "id": "p5-10",
+   "page": 5,
+   "lines": [
+    [
+     190.30479431152344,
+     479.56982421875,
+     218.97479248046875,
+     491.56982421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "items",
+   "es": "objetos"
+  },
+  {
+   "id": "p5-11",
+   "page": 5,
+   "lines": [
+    [
+     500.8904113769531,
+     389.8681945800781,
+     592.6777954101562,
+     405.772216796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a Picture",
+   "es": "Haz un dibujo"
+  },
+  {
+   "id": "p5-12",
+   "page": 5,
+   "lines": [
+    [
+     374.46600341796875,
+     562.4144897460938,
+     419.2740173339844,
+     572.6064453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "ãSLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p5-13",
+   "page": 5,
+   "lines": [
+    [
+     279.9767150878906,
+     34.43479919433594,
+     443.63470458984375,
+     56.43479919433594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 22.0,
+   "color": 36945,
+   "align": "left",
+   "en": "Go Shopping",
+   "es": "Vamos de compras"
+  },
+  {
+   "id": "p5-14",
+   "page": 5,
+   "lines": [
+    [
+     173.47169494628906,
+     64.83480834960938,
+     542.813720703125,
+     82.83480834960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "Comparing Items - Which has less?",
+   "es": "Comparar objetos: ¿cuál tiene menos?"
+  },
+  {
+   "id": "p6-1",
+   "page": 6,
+   "lines": [
+    [
+     278.42730712890625,
+     28.090072631835938,
+     442.0852966308594,
+     50.09007263183594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 22.0,
+   "color": 36945,
+   "align": "left",
+   "en": "Go Shopping",
+   "es": "Vamos de compras"
+  },
+  {
+   "id": "p6-2",
+   "page": 6,
+   "lines": [
+    [
+     271.1012878417969,
+     58.49020004272461,
+     448.52740478515625,
+     76.49020385742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "Combining Items",
+   "es": "Juntar objetos"
+  },
+  {
+   "id": "p6-3",
+   "page": 6,
+   "lines": [
+    [
+     75.87706756591797,
+     148.1427001953125,
+     362.04620361328125,
+     166.31869506835938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 16.0,
+   "color": 0,
+   "align": "left",
+   "en": "What's inside Bag 1 ___________________",
+   "es": "¿Qué hay en la bolsa 1? ___________________"
+  },
+  {
+   "id": "p6-4",
+   "page": 6,
+   "lines": [
+    [
+     72.01769256591797,
+     217.15719604492188,
+     199.06320190429688,
+     230.78919982910156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p6-5",
+   "page": 6,
+   "lines": [
+    [
+     424.868896484375,
+     146.75540161132812,
+     693.2830200195312,
+     164.931396484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 16.0,
+   "color": 0,
+   "align": "left",
+   "en": "What's inside Bag 2 ___________________",
+   "es": "¿Qué hay en la bolsa 2? ___________________"
+  },
+  {
+   "id": "p6-6",
+   "page": 6,
+   "lines": [
+    [
+     421.534912109375,
+     215.7698974609375,
+     548.5803833007812,
+     229.4019012451172
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p6-7",
+   "page": 6,
+   "lines": [
+    [
+     51.894859313964844,
+     418.69281005859375,
+     330.1994934082031,
+     436.8688049316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 16.0,
+   "color": 0,
+   "align": "left",
+   "en": "How many items are there all together?",
+   "es": "¿Cuántos objetos hay en total?"
+  },
+  {
+   "id": "p6-8",
+   "page": 6,
+   "lines": [
+    [
+     526.9948120117188,
+     317.1086730957031,
+     618.7822265625,
+     333.0126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a Picture",
+   "es": "Haz un dibujo"
+  },
+  {
+   "id": "p6-9",
+   "page": 6,
+   "lines": [
+    [
+     145.7458953857422,
+     497.9901123046875,
+     174.95921325683594,
+     511.6221008300781
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "items",
+   "es": "objetos"
+  },
+  {
+   "id": "p6-10",
+   "page": 6,
+   "lines": [
+    [
+     387.01995849609375,
+     588.162841796875,
+     427.5777587890625,
+     597.3881225585938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 7.24,
+   "color": 0,
+   "align": "center",
+   "en": "ãSLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p7-1",
+   "page": 7,
+   "lines": [
+    [
+     76.84864807128906,
+     156.44700622558594,
+     360.1065979003906,
+     177.09300231933594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:18px\">What's inside Bag 1</span> ___________________",
+   "es": "<span style=\"font-size:18px\">¿Qué hay en la bolsa 1?</span> ___________________"
+  },
+  {
+   "id": "p7-2",
+   "page": 7,
+   "lines": [
+    [
+     76.4092025756836,
+     205.89251708984375,
+     203.45469665527344,
+     219.52452087402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p7-3",
+   "page": 7,
+   "lines": [
+    [
+     426.22320556640625,
+     155.05970764160156,
+     711.8013916015625,
+     175.70570373535156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:18px\">What's inside Bag 2</span> ___________________",
+   "es": "<span style=\"font-size:18px\">¿Qué hay en la bolsa 2?</span> ___________________"
+  },
+  {
+   "id": "p7-4",
+   "page": 7,
+   "lines": [
+    [
+     425.78369140625,
+     204.50518798828125,
+     552.8291625976562,
+     218.13719177246094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Number of Items in Bag",
+   "es": "Objetos en la bolsa"
+  },
+  {
+   "id": "p7-5",
+   "page": 7,
+   "lines": [
+    [
+     55.63296127319336,
+     316.5955810546875,
+     141.09800720214844,
+     337.0435791015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     55.63,
+     334.69,
+     141.09,
+     334.69
+    ]
+   ],
+   "font": "Georgia",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Questions:</u>",
+   "es": "<u>Preguntas:</u>"
+  },
+  {
+   "id": "p7-6",
+   "page": 7,
+   "lines": [
+    [
+     55.63296127319336,
+     345.4477844238281,
+     262.1534118652344,
+     361.351806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "1) Which bag has the most items?",
+   "es": "1) ¿Qué bolsa tiene más objetos?"
+  },
+  {
+   "id": "p7-7",
+   "page": 7,
+   "lines": [
+    [
+     451.63299560546875,
+     345.4477844238281,
+     484.3677978515625,
+     361.351806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Bag 1",
+   "es": "Bolsa 1"
+  },
+  {
+   "id": "p7-8",
+   "page": 7,
+   "lines": [
+    [
+     530.3869018554688,
+     345.4477844238281,
+     564.9276733398438,
+     361.351806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Bag 2",
+   "es": "Bolsa 2"
+  },
+  {
+   "id": "p7-9",
+   "page": 7,
+   "lines": [
+    [
+     55.63296127319336,
+     390.15496826171875,
+     311.5430908203125,
+     406.0589904785156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "2) How many more items are in that bag?",
+   "es": "2) ¿Cuántos objetos más hay en esa bolsa?"
+  },
+  {
+   "id": "p7-10",
+   "page": 7,
+   "lines": [
+    [
+     190.30479431152344,
+     479.56982421875,
+     218.97479248046875,
+     491.56982421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "items",
+   "es": "objetos"
+  },
+  {
+   "id": "p7-11",
+   "page": 7,
+   "lines": [
+    [
+     500.8904113769531,
+     389.8681945800781,
+     592.6777954101562,
+     405.772216796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Georgia",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a Picture",
+   "es": "Haz un dibujo"
+  },
+  {
+   "id": "p7-12",
+   "page": 7,
+   "lines": [
+    [
+     374.46600341796875,
+     562.4144897460938,
+     419.2740173339844,
+     572.6064453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "ãSLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p7-13",
+   "page": 7,
+   "lines": [
+    [
+     279.9767150878906,
+     34.43479919433594,
+     443.63470458984375,
+     56.43479919433594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 22.0,
+   "color": 36945,
+   "align": "left",
+   "en": "Go Shopping",
+   "es": "Vamos de compras"
+  },
+  {
+   "id": "p7-14",
+   "page": 7,
+   "lines": [
+    [
+     166.75770568847656,
+     64.83480834960938,
+     549.5277099609375,
+     82.83480834960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HiraginoSans-W8",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "Comparing Items - Which has more?",
+   "es": "Comparar objetos: ¿cuál tiene más?"
+  }
+ ]
+}

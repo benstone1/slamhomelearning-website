@@ -1,0 +1,166 @@
+{
+ "source": "reading/Summer Reading Bookmark.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     223.99462890625,
+     139.03057861328125,
+     390.63623046875,
+     154.854736328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b>Summer Reading Bookmark</b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     368.89202880859375,
+     131.18991088867188,
+     383.5440368652344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     380.64,
+     128.64,
+     380.88
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     393.85198974609375,
+     493.3461608886719,
+     408.5039978027344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Take a piece of paper and fold it into thirds and then cut the paper into 3 pieces.",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     418.81201171875,
+     233.8695831298828,
+     433.4640197753906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Now, you have 3 bookmarks!",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     443.7720031738281,
+     483.6079406738281,
+     458.42401123046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Have your child draw the number of books they plan to read over the summer.",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     468.73199462890625,
+     499.3343811035156,
+     483.3840026855469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Each time your child ﬁnishes a book, they can color in a book on their bookmark.",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     493.6920166015625,
+     535.3518676757812,
+     508.3440246582031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Once the bookmark is completed, your child will have a record of their reading success.",
+   "es": null
+  }
+ ]
+}

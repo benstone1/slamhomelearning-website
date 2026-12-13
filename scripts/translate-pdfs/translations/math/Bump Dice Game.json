@@ -1,0 +1,135 @@
+{
+ "source": "math/Bump Dice Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     260.92608642578125,
+     27.150283813476562,
+     355.14508056640625,
+     59.15028381347656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica-Bold",
+   "size": 32.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b>BUMP</b>",
+   "es": "<b>¡FUERA!</b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     54.93912124633789,
+     106.14321899414062,
+     551.6403198242188,
+     120.14321899414062
+    ],
+    [
+     54.93912124633789,
+     124.48320770263672,
+     544.1483154296875,
+     136.4832000732422
+    ],
+    [
+     54.93912124633789,
+     141.28318786621094,
+     537.9138793945312,
+     153.28318786621094
+    ],
+    [
+     54.93912124633789,
+     158.0831756591797,
+     506.1072082519531,
+     170.0831756591797
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     54.94,
+     117.98,
+     123.4,
+     117.98
+    ]
+   ],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:14px\"><b><u>Directions</u></b></span><span style=\"font-size:14px\">: 1.</span> On your turn, roll two dice, add the numbers, and place one of your counters on that number. If another player's counter is on that number, BUMP it off and replace it with yours. 2. If you already have one counter there, add a second one to lock the spot. Locked spots can't be bumped! 3. The winner is the player that uses all of their markers first!",
+   "es": "<span style=\"font-size:14px\"><b><u>Instrucciones</u></b></span><span style=\"font-size:14px\">: 1.</span> En tu turno, lanza dos dados, suma los números y coloca una de tus fichas sobre ese número. Si la ficha de otro jugador está en ese número, ¡sácala y reemplázala con la tuya! 2. Si ya tienes una ficha ahí, agrega una segunda para bloquear el lugar. ¡Los lugares bloqueados no se pueden quitar! 3. ¡Gana el jugador que use todas sus fichas primero!"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     57.30039978027344,
+     59.51231384277344,
+     540.447021484375,
+     73.59231567382812
+    ],
+    [
+     57.30039978027344,
+     76.31230163574219,
+     93.31999969482422,
+     89.71630096435547
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     57.3,
+     71.43,
+     172.46,
+     71.43
+    ]
+   ],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:14px\"><b><u>Materials Needed</u></b></span><span style=\"font-size:14px\">:</span> 2 dice, 10 different counters (e.g. cheerios, beans, buttons) for each player.",
+   "es": "<span style=\"font-size:14px\"><b><u>Materiales</u></b></span><span style=\"font-size:14px\">:</span> 2 dados y 10 fichas distintas (p. ej., cereales, frijoles, botones) para cada jugador."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     314.0686950683594,
+     745.6569213867188,
+     360.3734130859375,
+     754.512939453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 8.0,
+   "color": 0,
+   "align": "left",
+   "en": "©SLAM 2021",
+   "es": "©SLAM 2021"
+  }
+ ]
+}

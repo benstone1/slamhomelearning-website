@@ -1,0 +1,49 @@
+{
+ "source": "math/Number Line to 20.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     374.3945007324219,
+     192.38400268554688,
+     419.41351318359375,
+     202.15199279785156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     374.3945007324219,
+     516.3839721679688,
+     419.41351318359375,
+     526.1519775390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2021",
+   "es": "©SLAM 2021"
+  }
+ ]
+}

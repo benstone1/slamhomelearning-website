@@ -1,0 +1,2031 @@
+{
+ "source": "math/101 and Out Dice Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     239.55906677246094,
+     99.33265686035156,
+     375.6808776855469,
+     113.67938232421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     239.52,
+     112.32,
+     372.48,
+     113.52
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>101 and Out Dice Game</u></b>",
+   "es": "<b><u>101 y fuera, juego de dados</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     141.70802307128906,
+     88.31251525878906,
+     154.9920196533203
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.0,
+     153.6,
+     85.2,
+     154.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     154.7726593017578,
+     388.62286376953125,
+     169.119384765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "To practice addition and place value while using strategy and estimation.",
+   "es": "Practicar la suma y el valor posicional usando estrategia y estimación."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     183.22801208496094,
+     129.89060974121094,
+     196.5120086669922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.0,
+     195.12,
+     126.96,
+     196.32
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     196.90802001953125,
+     79.31836700439453,
+     210.1920166015625
+    ],
+    [
+     36.0,
+     210.82801818847656,
+     243.9316864013672,
+     224.1120147705078
+    ],
+    [
+     36.0,
+     224.5080108642578,
+     213.287109375,
+     237.79200744628906
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "One Die 101 and Out Scoresheet (see on next page) Paper and pencil to figure out totals",
+   "es": "Un dado Hoja de puntos de 101 y fuera (en la página siguiente) Papel y lápiz para calcular los totales"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     252.10801696777344,
+     91.43553924560547,
+     265.39202880859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.0,
+     264.0,
+     88.32,
+     265.2
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     266.0280456542969,
+     403.3418273925781,
+     279.3120422363281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Each player rolls the die once. The player with the highest roll goes first.",
+   "es": "1. Cada jugador lanza el dado una vez. Empieza el jugador con el número más alto."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     293.6280212402344,
+     199.31251525878906,
+     306.9120178222656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Player 1 rolls the die six times.",
+   "es": "2. El jugador 1 lanza el dado seis veces."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     308.2680358886719,
+     572.800537109375,
+     321.5520324707031
+    ],
+    [
+     72.0,
+     321.9480285644531,
+     178.30078125,
+     335.2320251464844
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After each roll, the player decides whether to count that number as ones or tens (for example, a roll of 3 can count as 3 or 30).",
+   "es": "Después de cada tirada, el jugador decide si cuenta ese número como unidades o decenas (por ejemplo, un 3 puede contar como 3 o como 30)."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     336.8280334472656,
+     576.7965698242188,
+     350.1120300292969
+    ],
+    [
+     72.0,
+     350.5080261230469,
+     175.64060974121094,
+     363.7920227050781
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The player keeps a running total after each roll and records their choice on the 101 Scoring worksheet or their own total sheet.",
+   "es": "El jugador lleva la cuenta del total después de cada tirada y anota su elección en la hoja de puntos de 101 o en su propia hoja."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     365.1480407714844,
+     345.8788757324219,
+     378.4320373535156
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Once a number has been recorded, it cannot be changed.",
+   "es": "Una vez anotado un número, no se puede cambiar."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     392.7480163574219,
+     456.5683288574219,
+     406.0320129394531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Player 2 repeats the same steps, rolling the die six times and keeping their own total.",
+   "es": "3. El jugador 2 repite los mismos pasos: lanza el dado seis veces y lleva su propio total."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     420.3480224609375,
+     275.9414367675781,
+     433.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Continue play until all players have had a turn.",
+   "es": "4. Sigan jugando hasta que todos hayan tenido su turno."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     447.9480285644531,
+     411.0467834472656,
+     461.2320251464844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. The player whose total is closest to 101 without going over wins the game!",
+   "es": "5. ¡Gana el jugador cuyo total quede más cerca de 101 sin pasarse!"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     475.54803466796875,
+     125.337890625,
+     488.83203125
+    ],
+    [
+     36.0,
+     489.22802734375,
+     71.66016387939453,
+     502.51202392578125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     36.0,
+     487.44,
+     122.4,
+     488.64
+    ],
+    [
+     36.0,
+     501.12,
+     68.64,
+     502.32
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game Variations</u></b> <b><u>Easier</u></b>",
+   "es": "<b><u>Variantes del juego</u></b> <b><u>Más fácil</u></b>"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     504.1080627441406,
+     197.654296875,
+     517.3920288085938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Play to 50 instead of 101.",
+   "es": "Jueguen hasta 50 en lugar de 101."
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     36.0,
+     531.7080078125,
+     90.333984375,
+     544.9920043945312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.0,
+     543.6,
+     87.36,
+     544.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge</u></b>",
+   "es": "<b><u>Desafío</u></b>"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     546.3480224609375,
+     570.1581420898438,
+     559.6320190429688
+    ],
+    [
+     72.0,
+     560.0279541015625,
+     199.95703125,
+     573.3119506835938
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Use two dice and decide wither to count each roll as one, tens, or combine them (for example, rolling 2 and 4 can make 24 or 42).",
+   "es": "Usen dos dados y decidan si cada tirada cuenta como unidades, como decenas o si se combinan (por ejemplo, un 2 y un 4 pueden formar 24 o 42)."
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     588.5880126953125,
+     426.2344970703125,
+     601.8720092773438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Increase the number of rolls to 7 or 8 to introduce more decision making.",
+   "es": "Aumenten el número de tiradas a 7 u 8 para que haya más decisiones que tomar."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     219.53514099121094,
+     60.98089599609375,
+     395.7290344238281,
+     80.61457824707031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     219.6,
+     76.8,
+     392.4,
+     77.28
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 16.08,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>101 and Out Scoresheet</u></b>",
+   "es": "<b><u>Hoja de puntos de 101 y fuera</u></b>"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     36.0,
+     91.80914306640625,
+     303.68426513671875,
+     108.80545806884766
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b>GAME 1 Player 1 _________________</b>",
+   "es": "<b>JUEGO 1 Jugador 1 _________________</b>"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     360.0,
+     91.80914306640625,
+     576.4830932617188,
+     108.80545806884766
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Player 2 _________________</b>",
+   "es": "<b>Jugador 2 _________________</b>"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     36.0,
+     422.28912353515625,
+     89.97906494140625,
+     439.28546142578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.0,
+     436.08,
+     84.24,
+     436.32
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 2</u></b>",
+   "es": "<b><u>Juego 2</u></b>"
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     122.05802154541016,
+     118.77630615234375,
+     144.03602600097656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     144.0,
+     190.32,
+     144.48
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Dice Roll</u></b>",
+   "es": "<b><u>Tirada</u></b>"
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     195.84010314941406,
+     122.05802154541016,
+     294.9532470703125,
+     144.03602600097656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Tens Ones</b>",
+   "es": "<b>Dec. Unid.</b>"
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     144.61801147460938,
+     88.73529052734375,
+     166.5960235595703
+    ],
+    [
+     41.7599983215332,
+     167.17800903320312,
+     88.73529052734375,
+     189.15602111816406
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     166.56,
+     190.32,
+     167.04
+    ],
+    [
+     36.48,
+     189.12,
+     190.32,
+     189.6
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 1</u> <u>Roll 2</u>",
+   "es": "<u>Tirada 1</u> <u>Tirada 2</u>"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     189.49801635742188,
+     163.31927490234375,
+     211.4760284423828
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     211.44,
+     190.32,
+     211.92
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total Roll 1 &amp; 2</u></b>",
+   "es": "<b><u>Total tiradas 1 y 2</u></b>"
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     212.05801391601562,
+     88.73529052734375,
+     234.03602600097656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     234.0,
+     190.32,
+     234.48
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 3</u>",
+   "es": "<u>Tirada 3</u>"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     234.37802124023438,
+     173.2509307861328,
+     256.35601806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     256.32,
+     190.32,
+     256.8
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 3</u></b>",
+   "es": "<b><u>Total con tirada 3</u></b>"
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     256.9380187988281,
+     88.73529052734375,
+     278.916015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     278.88,
+     190.32,
+     279.36
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 4</u>",
+   "es": "<u>Tirada 4</u>"
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     279.4980163574219,
+     173.2509307861328,
+     301.47601318359375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     301.44,
+     190.32,
+     301.92
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 4</u></b>",
+   "es": "<b><u>Total con tirada 4</u></b>"
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     301.8180236816406,
+     88.73529052734375,
+     323.7960205078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     323.76,
+     190.32,
+     324.24
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 5</u>",
+   "es": "<u>Tirada 5</u>"
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     324.3780212402344,
+     173.2509307861328,
+     346.35601806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     346.32,
+     190.32,
+     346.8
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 5</u></b>",
+   "es": "<b><u>Total con tirada 5</u></b>"
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     346.9380187988281,
+     88.73529052734375,
+     368.916015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     368.88,
+     190.32,
+     369.36
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 6</u>",
+   "es": "<u>Tirada 6</u>"
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     369.2580261230469,
+     173.2509307861328,
+     391.23602294921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     391.2,
+     190.32,
+     391.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 6</u></b>",
+   "es": "<b><u>Total con tirada 6</u></b>"
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     119.41802215576172,
+     409.4162292480469,
+     141.39602661132812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     141.36,
+     480.96,
+     141.84
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Dice Roll</u></b>",
+   "es": "<b><u>Tirada</u></b>"
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     486.47998046875,
+     119.41802215576172,
+     585.593505859375,
+     141.39602661132812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Tens Ones</b>",
+   "es": "<b>Dec. Unid.</b>"
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     141.97802734375,
+     379.37518310546875,
+     163.95602416992188
+    ],
+    [
+     332.3999938964844,
+     164.29800415039062,
+     379.37518310546875,
+     186.27601623535156
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     163.92,
+     480.96,
+     164.4
+    ],
+    [
+     327.12,
+     186.24,
+     480.96,
+     186.72
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 1</u> <u>Roll 2</u>",
+   "es": "<u>Tirada 1</u> <u>Tirada 2</u>"
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     186.85800170898438,
+     453.9590148925781,
+     208.8360137939453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     208.8,
+     480.96,
+     209.28
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total Roll 1 &amp; 2</u></b>",
+   "es": "<b><u>Total tiradas 1 y 2</u></b>"
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     209.41799926757812,
+     379.37518310546875,
+     231.39601135253906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     231.36,
+     480.96,
+     231.84
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 3</u>",
+   "es": "<u>Tirada 3</u>"
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     231.73800659179688,
+     463.89068603515625,
+     253.7160186767578
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     253.68,
+     480.96,
+     254.16
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 3</u></b>",
+   "es": "<b><u>Total con tirada 3</u></b>"
+  },
+  {
+   "id": "p2-23",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     254.29800415039062,
+     379.37518310546875,
+     276.2760009765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     276.24,
+     480.96,
+     276.72
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 4</u>",
+   "es": "<u>Tirada 4</u>"
+  },
+  {
+   "id": "p2-24",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     276.8580017089844,
+     463.89068603515625,
+     298.83599853515625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     298.8,
+     480.96,
+     299.28
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 4</u></b>",
+   "es": "<b><u>Total con tirada 4</u></b>"
+  },
+  {
+   "id": "p2-25",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     299.1780090332031,
+     379.37518310546875,
+     321.156005859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     321.12,
+     480.96,
+     321.6
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 5</u>",
+   "es": "<u>Tirada 5</u>"
+  },
+  {
+   "id": "p2-26",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     321.7380065917969,
+     463.89068603515625,
+     343.71600341796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     343.68,
+     480.96,
+     344.16
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 5</u></b>",
+   "es": "<b><u>Total con tirada 5</u></b>"
+  },
+  {
+   "id": "p2-27",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     344.2980041503906,
+     379.37518310546875,
+     366.2760009765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     366.24,
+     480.96,
+     366.72
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 6</u>",
+   "es": "<u>Tirada 6</u>"
+  },
+  {
+   "id": "p2-28",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     366.6180114746094,
+     463.89068603515625,
+     388.59600830078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     390.96,
+     480.96,
+     391.44
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 6</u></b>",
+   "es": "<b><u>Total con tirada 6</u></b>"
+  },
+  {
+   "id": "p2-29",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     452.77801513671875,
+     118.77630615234375,
+     474.7560119628906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     474.72,
+     190.32,
+     475.2
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Dice Roll</u></b>",
+   "es": "<b><u>Tirada</u></b>"
+  },
+  {
+   "id": "p2-30",
+   "page": 2,
+   "lines": [
+    [
+     195.84010314941406,
+     452.77801513671875,
+     294.9532470703125,
+     474.7560119628906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Tens Ones</b>",
+   "es": "<b>Dec. Unid.</b>"
+  },
+  {
+   "id": "p2-31",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     475.0979919433594,
+     88.73529052734375,
+     497.07598876953125
+    ],
+    [
+     41.7599983215332,
+     497.6579895019531,
+     88.73529052734375,
+     519.635986328125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     497.04,
+     190.32,
+     497.52
+    ],
+    [
+     36.48,
+     519.6,
+     190.32,
+     520.08
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 1</u> <u>Roll 2</u>",
+   "es": "<u>Tirada 1</u> <u>Tirada 2</u>"
+  },
+  {
+   "id": "p2-32",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     520.218017578125,
+     163.31927490234375,
+     542.1959838867188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     542.16,
+     190.32,
+     542.64
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total Roll 1 &amp; 2</u></b>",
+   "es": "<b><u>Total tiradas 1 y 2</u></b>"
+  },
+  {
+   "id": "p2-33",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     542.5380249023438,
+     88.73529052734375,
+     564.5159912109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     564.48,
+     190.32,
+     564.96
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 3</u>",
+   "es": "<u>Tirada 3</u>"
+  },
+  {
+   "id": "p2-34",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     565.0980224609375,
+     173.2509307861328,
+     587.0759887695312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     587.04,
+     190.32,
+     587.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 3</u></b>",
+   "es": "<b><u>Total con tirada 3</u></b>"
+  },
+  {
+   "id": "p2-35",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     587.4180297851562,
+     88.73529052734375,
+     609.39599609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     609.36,
+     190.32,
+     609.84
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 4</u>",
+   "es": "<u>Tirada 4</u>"
+  },
+  {
+   "id": "p2-36",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     609.97802734375,
+     173.2509307861328,
+     631.9559936523438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     631.92,
+     190.32,
+     632.4
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 4</u></b>",
+   "es": "<b><u>Total con tirada 4</u></b>"
+  },
+  {
+   "id": "p2-37",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     632.5380249023438,
+     88.73529052734375,
+     654.5159912109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     654.48,
+     190.32,
+     654.96
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 5</u>",
+   "es": "<u>Tirada 5</u>"
+  },
+  {
+   "id": "p2-38",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     654.8580322265625,
+     173.2509307861328,
+     676.8359985351562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     676.8,
+     190.32,
+     677.28
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 5</u></b>",
+   "es": "<b><u>Total con tirada 5</u></b>"
+  },
+  {
+   "id": "p2-39",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     677.4180297851562,
+     88.73529052734375,
+     699.39599609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     699.36,
+     190.32,
+     699.84
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 6</u>",
+   "es": "<u>Tirada 6</u>"
+  },
+  {
+   "id": "p2-40",
+   "page": 2,
+   "lines": [
+    [
+     41.7599983215332,
+     699.97802734375,
+     173.2509307861328,
+     721.9559936523438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     36.48,
+     721.92,
+     190.32,
+     722.4
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 6</u></b>",
+   "es": "<b><u>Total con tirada 6</u></b>"
+  },
+  {
+   "id": "p2-41",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     450.13800048828125,
+     409.4162292480469,
+     472.1159973144531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     472.08,
+     480.96,
+     472.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Dice Roll</u></b>",
+   "es": "<b><u>Tirada</u></b>"
+  },
+  {
+   "id": "p2-42",
+   "page": 2,
+   "lines": [
+    [
+     486.47998046875,
+     450.13800048828125,
+     585.593505859375,
+     472.1159973144531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Tens Ones</b>",
+   "es": "<b>Dec. Unid.</b>"
+  },
+  {
+   "id": "p2-43",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     472.4580078125,
+     379.37518310546875,
+     494.4360046386719
+    ],
+    [
+     332.3999938964844,
+     495.01800537109375,
+     379.37518310546875,
+     516.9960327148438
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     494.4,
+     480.96,
+     494.88
+    ],
+    [
+     327.12,
+     516.96,
+     480.96,
+     517.44
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 1</u> <u>Roll 2</u>",
+   "es": "<u>Tirada 1</u> <u>Tirada 2</u>"
+  },
+  {
+   "id": "p2-44",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     517.5780029296875,
+     453.9590148925781,
+     539.5559692382812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     539.52,
+     480.96,
+     540.0
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total Roll 1 &amp; 2</u></b>",
+   "es": "<b><u>Total tiradas 1 y 2</u></b>"
+  },
+  {
+   "id": "p2-45",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     539.8980712890625,
+     379.37518310546875,
+     561.8760375976562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     561.84,
+     480.96,
+     562.32
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 3</u>",
+   "es": "<u>Tirada 3</u>"
+  },
+  {
+   "id": "p2-46",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     562.4580078125,
+     463.89068603515625,
+     584.4359741210938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     584.4,
+     480.96,
+     584.88
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 3</u></b>",
+   "es": "<b><u>Total con tirada 3</u></b>"
+  },
+  {
+   "id": "p2-47",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     584.7780151367188,
+     379.37518310546875,
+     606.7559814453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     606.72,
+     480.96,
+     607.2
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 4</u>",
+   "es": "<u>Tirada 4</u>"
+  },
+  {
+   "id": "p2-48",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     607.3380126953125,
+     463.89068603515625,
+     629.3159790039062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     629.28,
+     480.96,
+     629.76
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 4</u></b>",
+   "es": "<b><u>Total con tirada 4</u></b>"
+  },
+  {
+   "id": "p2-49",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     629.8980712890625,
+     379.37518310546875,
+     651.8760375976562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     651.84,
+     480.96,
+     652.32
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 5</u>",
+   "es": "<u>Tirada 5</u>"
+  },
+  {
+   "id": "p2-50",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     652.218017578125,
+     463.89068603515625,
+     674.1959838867188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     674.16,
+     480.96,
+     674.64
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 5</u></b>",
+   "es": "<b><u>Total con tirada 5</u></b>"
+  },
+  {
+   "id": "p2-51",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     674.7780151367188,
+     379.37518310546875,
+     696.7559814453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     696.72,
+     480.96,
+     697.2
+    ]
+   ],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Roll 6</u>",
+   "es": "<u>Tirada 6</u>"
+  },
+  {
+   "id": "p2-52",
+   "page": 2,
+   "lines": [
+    [
+     332.3999938964844,
+     697.3380126953125,
+     463.89068603515625,
+     719.3159790039062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     327.12,
+     721.68,
+     480.96,
+     722.16
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 18.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total with Roll 6</u></b>",
+   "es": "<b><u>Total con tirada 6</u></b>"
+  }
+ ]
+}

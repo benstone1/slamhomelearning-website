@@ -1,0 +1,509 @@
+{
+ "source": "math/Kindergarten Math Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     213.92405700683594,
+     133.65264892578125,
+     401.31597900390625,
+     147.99937438964844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     213.84,
+     146.64,
+     398.16,
+     147.84
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Kindergarten Math Expectations</u></b>",
+   "es": "<b><u>Expectativas de matemáticas en kínder</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     163.5480194091797,
+     540.860107421875,
+     176.83201599121094
+    ],
+    [
+     72.0,
+     177.22801208496094,
+     156.65040588378906,
+     190.5120086669922
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     221.25265502929688,
+     100.154541015625,
+     235.59938049316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     234.24,
+     93.6,
+     235.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": "<b><u>Otoño</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     237.0926513671875,
+     250.9646453857422,
+     251.4393768310547
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify numbers 1-10",
+   "es": "Identifica los números del 1 al 10"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     252.93264770507812,
+     338.66375732421875,
+     267.27935791015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can verbally count forwards correctly to 10",
+   "es": "Cuenta en voz alta hacia adelante correctamente hasta 10"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     268.77264404296875,
+     520.2892456054688,
+     283.1193542480469
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify the number of items there are without counting in sets of 4 or less",
+   "es": "Identifica cuántos objetos hay sin contarlos en grupos de 4 o menos"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     284.6126403808594,
+     284.1883239746094,
+     298.9593505859375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Correctly counts amounts up to 5",
+   "es": "Cuenta correctamente cantidades hasta 5"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     300.6926574707031,
+     369.7038879394531,
+     315.03936767578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Understands that zero means “none” or “nothing”",
+   "es": "Entiende que cero significa “ninguno” o “nada”"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     316.53265380859375,
+     419.5012512207031,
+     330.8793640136719
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Knows basic shapes (e.g. circle, triangle, square, rectangle)",
+   "es": "Conoce las figuras básicas (p. ej., círculo, triángulo, cuadrado, rectángulo)"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     376.29266357421875,
+     112.81175994873047,
+     390.6393737792969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     389.28,
+     109.68,
+     390.48
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": "<b><u>Primavera</u></b>"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     392.13262939453125,
+     433.65020751953125,
+     406.4793395996094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Knows the numbers on a die without having to count each dot",
+   "es": "Reconoce los números de un dado sin tener que contar cada punto"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     407.97265625,
+     326.39373779296875,
+     422.3193664550781
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can orally count forwards correctly to 20",
+   "es": "Cuenta en voz alta hacia adelante correctamente hasta 20"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     423.8126525878906,
+     391.412841796875,
+     438.15936279296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify which set has more with objects up to 10",
+   "es": "Identifica qué grupo tiene más, con objetos hasta 10"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     439.89263916015625,
+     323.86749267578125,
+     454.2393493652344
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "*Is fairly comfortable with teen numbers",
+   "es": "*Se siente bastante cómodo con los números del 11 al 19"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     455.7326354980469,
+     513.0592651367188,
+     470.079345703125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Demonstrates an understanding of the concept of 1 more and 1 less within 10",
+   "es": "Demuestra que entiende el concepto de 1 más y 1 menos hasta 10"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     471.5726623535156,
+     397.5066833496094,
+     485.91937255859375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Demonstrates an understanding of the concept of equal",
+   "es": "Demuestra que entiende el concepto de igual"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     487.41265869140625,
+     433.6310119628906,
+     501.7593688964844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can add and subtract numbers within 5 using concrete objects",
+   "es": "Suma y resta números hasta 5 usando objetos concretos"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     503.252685546875,
+     239.77371215820312,
+     517.5994262695312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can write numbers to 20",
+   "es": "Escribe los números hasta 20"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     519.0926513671875,
+     411.2174377441406,
+     533.4393920898438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can represent mathematical ideas with pictures or objects",
+   "es": "Representa ideas matemáticas con dibujos u objetos"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     535.172607421875,
+     537.1994018554688,
+     549.5193481445312
+    ],
+    [
+     108.0,
+     550.0526123046875,
+     250.58999633789062,
+     564.3993530273438
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can compare, order- and describe objects identifying at least 2 attributes (e.g. sort blocks by color and shape)",
+   "es": "Compara, ordena y describe objetos identificando al menos 2 atributos (p. ej., clasifica bloques por color y forma)"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     565.8926391601562,
+     536.7086181640625,
+     580.2393798828125
+    ],
+    [
+     108.0,
+     580.7726440429688,
+     272.57208251953125,
+     595.119384765625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can create a pattern using objects (e.g. blue cube, red cube, green cube, blue cube, red cube, etc.)",
+   "es": "Con ayuda, crea un patrón usando objetos (p. ej., cubo azul, cubo rojo, cubo verde, cubo azul, cubo rojo, etc.)"
+  }
+ ]
+}

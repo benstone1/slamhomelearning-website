@@ -1,0 +1,501 @@
+{
+ "source": "reading/Holiday Scrapbook.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     250.0994415283203,
+     149.83058166503906,
+     364.53143310546875,
+     165.6547393798828
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     250.08,
+     162.72,
+     361.92,
+     162.96
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Holiday Scrapbook</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     341.5320129394531,
+     520.6106567382812,
+     356.18402099609375
+    ],
+    [
+     72.0,
+     356.1719970703125,
+     539.291748046875,
+     370.8240051269531
+    ],
+    [
+     72.0,
+     370.81201171875,
+     390.0511169433594,
+     385.4640197753906
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Help your child remember all the fun things they did over a holiday by creating a special scrapbook together. Keep it in a special place as your child will love being able to look back at the drawings, photos and information that’s been included.",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     400.0920104980469,
+     154.42234802246094,
+     414.7440185546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Possible Items</b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     415.4520263671875,
+     512.44775390625,
+     430.1040344238281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Photos, drawings or small paper souvenirs like tickets, postcards or park maps",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     430.81201171875,
+     245.69375610351562,
+     445.4640197753906
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Blank paper or a notebook",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     446.4120178222656,
+     299.62945556640625,
+     461.06402587890625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Crayons, markers, or colored pencils",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     461.7720031738281,
+     186.39694213867188,
+     476.42401123046875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Stapler or tape",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     491.052001953125,
+     131.18991088867188,
+     505.7040100097656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     502.8,
+     128.64,
+     503.04
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     505.6920166015625,
+     181.29928588867188,
+     520.343994140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Gather Memories</b>",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     520.3319702148438,
+     539.5550537109375,
+     534.9839477539062
+    ],
+    [
+     72.0,
+     535.2119750976562,
+     223.36373901367188,
+     549.8639526367188
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Talk with your child about the fun things they did during the holiday such as trips, playdates or visits to old or new places.",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     564.4920043945312,
+     178.82077026367188,
+     579.1439819335938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Create the Pages</b>",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     579.1320190429688,
+     517.3403930664062,
+     593.7839965820312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "On each page, ask your child to draw a picture or glue a photo of one special memory.",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     608.4119873046875,
+     146.08445739746094,
+     623.06396484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>3. Add Words</b>",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     623.052001953125,
+     506.65936279296875,
+     637.7039794921875
+    ],
+    [
+     72.0,
+     637.6920166015625,
+     523.2720947265625,
+     652.343994140625
+    ],
+    [
+     72.0,
+     652.3319702148438,
+     194.47702026367188,
+     666.9839477539062
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Encourage your child to think of a short caption to write under the picture. If they are comfortable, have them write the caption, but if they are hesitant, they can dictate what they want you to write.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     681.6119995117188,
+     159.8246612548828,
+     696.2639770507812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>4. Make a Cover</b>",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     696.2520141601562,
+     522.67822265625,
+     710.9039916992188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Talk with your child about a title like, “Spring Break 2026” or “Winter Holiday Memories.”",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     164.51217651367188,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>5. Put it Together</b>",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.65202331542969,
+     430.2055358886719,
+     101.30402374267578
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Staple or tape the pages along one side to make it feel like a real book",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     115.93202209472656,
+     172.00633239746094,
+     130.58401489257812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>6. Read and Share</b>",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.572021484375,
+     530.6644287109375,
+     145.22402954101562
+    ],
+    [
+     72.0,
+     145.21200561523438,
+     531.6721801757812,
+     159.864013671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Look through the completed scrapbook and talk about the activity you see on each page. This scrapbook will be something they will treasure and look back on when they are older.",
+   "es": null
+  }
+ ]
+}

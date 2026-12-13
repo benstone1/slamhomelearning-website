@@ -1,0 +1,636 @@
+{
+ "source": "reading/Message in a Bottle.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     249.18527221679688,
+     127.27057647705078,
+     365.44561767578125,
+     143.09474182128906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     249.12,
+     140.16,
+     362.88,
+     140.4
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Message in a Bottle</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     286.572021484375,
+     523.8963012695312,
+     301.2240295410156
+    ],
+    [
+     72.0,
+     301.2120056152344,
+     145.26998901367188,
+     315.864013671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Writing a message to put in a bottle is a fun and meaningful way to get your child excited about writing!",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     330.49200439453125,
+     157.35787963867188,
+     345.1440124511719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     342.24,
+     155.04,
+     342.48
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You Need</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     345.13201904296875,
+     460.2523193359375,
+     359.7840270996094
+    ],
+    [
+     72.0,
+     359.7720031738281,
+     242.21920776367188,
+     374.42401123046875
+    ],
+    [
+     72.0,
+     374.4119873046875,
+     200.89889526367188,
+     389.0639953613281
+    ],
+    [
+     72.0,
+     389.052001953125,
+     182.2426300048828,
+     403.7040100097656
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Bottle (for instance, a small soda bottle, spice jar or clear plastic container) Paper (cut to ﬁt inside the bottle) Pencil, Crayon or marker Tape, string or ribbon",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     418.3320007324219,
+     130.83250427246094,
+     432.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     430.08,
+     122.64,
+     430.32
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Direction</u></b>s",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     432.97198486328125,
+     185.25437927246094,
+     447.6239929199219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     444.72,
+     182.88,
+     444.96
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1) Prepare the Bottle</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     447.61199951171875,
+     507.9518127441406,
+     462.2640075683594
+    ],
+    [
+     72.0,
+     462.25201416015625,
+     236.24851989746094,
+     476.9040222167969
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Wash the bottle or container with warm, soapy water and remove the label. Let it dry completely, for at least an hour.",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     491.5320129394531,
+     134.58250427246094,
+     506.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     503.28,
+     132.24,
+     503.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2) Message</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     506.1719970703125,
+     505.1762390136719,
+     520.823974609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Cut a piece of paper to ﬁt inside the bottle. Then let your child create their message.",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     535.6920166015625,
+     182.09616088867188,
+     550.343994140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     547.44,
+     179.76,
+     547.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>For Kindergarteners</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     551.052001953125,
+     505.3168640136719,
+     565.7039794921875
+    ],
+    [
+     108.0,
+     565.6920166015625,
+     177.25633239746094,
+     580.343994140625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask them to draw a picture, and then write a few words underneath to explain their drawing",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     595.6920166015625,
+     504.5315856933594,
+     610.343994140625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Encourage your child to use beginning and ending sound when writing words.",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     624.9719848632812,
+     198.29734802246094,
+     639.6239624023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     636.72,
+     186.24,
+     636.96
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>First &amp; Second Grade</u></b>rs",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     640.3319702148438,
+     513.2472534179688,
+     654.9839477539062
+    ],
+    [
+     108.0,
+     655.2119750976562,
+     528.6276245117188,
+     669.8639526367188
+    ],
+    [
+     108.0,
+     669.8519897460938,
+     225.4145050048828,
+     684.5039672851562
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "They can write a message to a family member or friend. If your child is hesitant about writing, have them share what they want to write out loud and you can write the message for them.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     699.8519897460938,
+     468.73681640625,
+     714.5039672851562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "They could write about a favorite toy, animal, or activity they love to do",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     223.92039489746094,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     83.76,
+     221.52,
+     84.0
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3) Putting Message in Bottle</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.65202331542969,
+     509.2438049316406,
+     101.30402374267578
+    ],
+    [
+     72.0,
+     101.29202270507812,
+     528.8557739257812,
+     115.94402313232422
+    ],
+    [
+     72.0,
+     115.93202209472656,
+     138.9945831298828,
+     130.58401489257812
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Roll up the paper as tightly as possible and secure with a small piece of tape. Wrap a colorful string or ribbon around it for decoration. Place the message inside the bottle and close tightly.",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     174.49200439453125,
+     160.87937927246094,
+     189.14401245117188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     186.24,
+     158.4,
+     186.48
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Extension Ideas</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     189.13201904296875,
+     127.05904388427734,
+     203.78402709960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Add Art</b>",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     203.77200317382812,
+     420.9009704589844,
+     218.42401123046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Decorate the outside of the bottle with stickers, shells or glitter glue",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     233.052001953125,
+     219.90670776367188,
+     247.70401000976562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Create a Message Series</b>",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     247.6920166015625,
+     527.3592529296875,
+     262.3440246582031
+    ],
+    [
+     72.0,
+     262.3320007324219,
+     506.022216796875,
+     276.9840087890625
+    ],
+    [
+     72.0,
+     276.9720153808594,
+     505.7328186035156,
+     291.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Have your child make a new message each week! Encourage them to write down one fun activity or special moment from the week. They can keep the message in a jar or box instead of a bottle and share with a family member or friend at the end of the month.",
+   "es": null
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "source": "reading/Draw Your Favorite Scene From the Story.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     75.3586196899414,
+     78.46070861816406,
+     530.2972412109375,
+     108.77271270751953
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 24.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw your favorite scene from the story.",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     304.3774108886719,
+     756.0908813476562,
+     356.47021484375,
+     766.0538330078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 9.0,
+   "color": 0,
+   "align": "left",
+   "en": "©SLAM 2024",
+   "es": null
+  }
+ ]
+}

@@ -1,0 +1,2581 @@
+{
+ "source": "reading/Listening Games.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     144.10801696777344,
+     505.8508605957031,
+     157.3920135498047
+    ],
+    [
+     72.0,
+     157.7880096435547,
+     516.0870361328125,
+     171.07200622558594
+    ],
+    [
+     72.0,
+     171.70802307128906,
+     520.7794189453125,
+     184.9920196533203
+    ],
+    [
+     72.0,
+     185.3880157470703,
+     539.9053344726562,
+     198.67201232910156
+    ],
+    [
+     72.0,
+     199.30801391601562,
+     355.92193603515625,
+     212.59201049804688
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "In school, so much learning happens through listening. Teachers give directions out loud, explain new concepts verbally, and are constantly asking students to talk about what they’re learning. This could be in a whole-class discussion, a small group or with a partner. When a child has trouble listening, they may miss important instructions, feel confused about what to do, or have a harder time joining in classroom conversations.",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     226.6680145263672,
+     541.5787963867188,
+     239.95201110839844
+    ],
+    [
+     72.0,
+     240.5880126953125,
+     518.8593139648438,
+     253.87200927734375
+    ],
+    [
+     72.0,
+     254.2680206298828,
+     97.212890625,
+     267.5520324707031
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Listening readiness is something that parents can help support at home. Simple, playful listening games give children practice hearing, processing and responding to oral information in a fun way.",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     262.8309631347656,
+     295.78802490234375,
+     352.1690368652344,
+     309.072021484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     262.8,
+     307.68,
+     349.2,
+     308.88
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Listening Games</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     344.7480163574219,
+     147.01756286621094,
+     358.0320129394531
+    ],
+    [
+     72.0,
+     358.66802978515625,
+     137.66015625,
+     371.9520263671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     370.56,
+     134.64,
+     371.76
+    ],
+    [
+     84.96,
+     356.64,
+     144.0,
+     357.84
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1) Simon Says</u></b> <b><u>How to Play</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     372.3480224609375,
+     239.32032775878906,
+     385.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Choose one person to be Simon",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     399.9480285644531,
+     285.28704833984375,
+     413.2320251464844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Simon stands facing all the other players.",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     427.5480041503906,
+     275.7539978027344,
+     440.8320007324219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Simon gives two different commands.",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     442.42803955078125,
+     541.2755126953125,
+     455.7120361328125
+    ],
+    [
+     108.0,
+     456.1080322265625,
+     161.32032775878906,
+     469.39202880859375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A “Simon Says” command (e.g. “Simon says clap your hands”). Players must follow this command.",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     470.7480163574219,
+     535.71142578125,
+     484.0320129394531
+    ],
+    [
+     108.0,
+     484.4280090332031,
+     355.75775146484375,
+     497.7120056152344
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A regular command without “Simon Says” (e.g. Clap your hands”). Players should NOT follow this type of command. They must stay still.",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     512.0279541015625,
+     536.6524047851562,
+     525.3119506835938
+    ],
+    [
+     72.0,
+     525.947998046875,
+     223.31251525878906,
+     539.2319946289062
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. If a player follows a regular command, one that does NOT begin with “Simon Says,” they are out for the round and sit down.",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     553.5479736328125,
+     311.3963928222656,
+     566.8319702148438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. The last player still in the game is the winner.",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     581.14794921875,
+     308.0743103027344,
+     594.4319458007812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. The winner get to be Simon in the next round.",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     644.5079956054688,
+     249.14065551757812,
+     657.7919921875
+    ],
+    [
+     72.0,
+     658.427978515625,
+     137.66015625,
+     671.7119750976562
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     670.32,
+     134.64,
+     671.52
+    ],
+    [
+     84.72,
+     656.4,
+     246.24,
+     657.6
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2) Which One is the Odd One Out</u></b> <b><u>How to Play</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     672.1080322265625,
+     236.64256286621094,
+     685.3920288085938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Say a list of five words aloud.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     111.35011291503906,
+     686.9879760742188,
+     533.23681640625,
+     700.27197265625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Four of the words should belong to the same category (e.g. red, orange, purple, yellow)",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     111.35011291503906,
+     701.6279907226562,
+     390.0688781738281,
+     714.9119873046875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "One word should NOT belong to that category (e.g. dog).",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     486.1348571777344,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Your child must listen carefully and identify the word that does not fit the category.",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     99.9480209350586,
+     538.5110473632812,
+     113.23202514648438
+    ],
+    [
+     72.0,
+     113.62801361083984,
+     215.0859375,
+     126.91201782226562
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     111.84,
+     117.36,
+     113.04
+    ]
+   ],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Example</u></b>: You would say red, orange, dog, purple, yellow. Your child would say that “dog” was the word that doesn’t belong.",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     141.22801208496094,
+     181.08984375,
+     154.5120086669922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     153.12,
+     175.2,
+     154.32
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Ideas for Categories</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     155.14801025390625,
+     318.9316711425781,
+     168.4320068359375
+    ],
+    [
+     72.0,
+     168.82801818847656,
+     224.625,
+     182.1120147705078
+    ],
+    [
+     72.0,
+     182.74801635742188,
+     176.31446838378906,
+     196.03201293945312
+    ],
+    [
+     72.0,
+     196.42800903320312,
+     449.87689208984375,
+     209.71200561523438
+    ],
+    [
+     72.0,
+     210.34800720214844,
+     104.34374237060547,
+     223.6320037841797
+    ],
+    [
+     72.0,
+     224.02801513671875,
+     217.98048400878906,
+     237.31201171875
+    ],
+    [
+     72.0,
+     237.94801330566406,
+     115.6640625,
+     251.2320098876953
+    ],
+    [
+     72.0,
+     251.6280059814453,
+     108.99609375,
+     264.9120178222656
+    ],
+    [
+     72.0,
+     265.54803466796875,
+     158.98828125,
+     278.83203125
+    ],
+    [
+     72.0,
+     279.22802734375,
+     190.998046875,
+     292.51202392578125
+    ],
+    [
+     72.0,
+     293.1480407714844,
+     98.162109375,
+     306.4320373535156
+    ],
+    [
+     72.0,
+     306.8280334472656,
+     105.67382049560547,
+     320.1120300292969
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Members of a family (e.g. mom, aunt, cousin, etc.) Holidays and special occasions Things we do for fun Clothing (or more specific categories like “types of hats” or “summer clothes) Foods Things you find in a bedroom Animals Shapes Things that move Things you do in school Toys Books",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     389.3880310058594,
+     256.3593444824219,
+     402.6720275878906
+    ],
+    [
+     72.0,
+     403.0680236816406,
+     137.66015625,
+     416.3520202636719
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     414.96,
+     134.64,
+     416.16
+    ],
+    [
+     84.96,
+     401.28,
+     253.44,
+     402.48
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3) How Many Things Did You Hear</u></b> <b><u>How to Play</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     416.9880065917969,
+     506.46673583984375,
+     430.2720031738281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Play this game while taking a walk outside, sitting on a porch, or near an open window.",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     444.5880126953125,
+     353.5548095703125,
+     457.87200927734375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Take turns listening carefully to the sounds around you.",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     472.1880187988281,
+     529.9974975585938,
+     485.4720153808594
+    ],
+    [
+     72.0,
+     485.8680114746094,
+     200.302734375,
+     499.1520080566406
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. When it’s your turn, name one sound you hear (e.g. a car door closing, leaves rustling, a dog barking, a train going by).",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     513.468017578125,
+     498.9878845214844,
+     526.7520141601562
+    ],
+    [
+     72.0,
+     527.3880004882812,
+     116.65430450439453,
+     540.6719970703125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Keep going around the group to see how many different sounds everyone can identify together.",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     554.988037109375,
+     159.333984375,
+     568.2720336914062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     566.88,
+     156.24,
+     568.08
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game Extension</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     568.66796875,
+     345.2812805175781,
+     581.9519653320312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After a few turns you could ask the following questions:",
+   "es": null
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     583.5479736328125,
+     259.6288757324219,
+     596.8319702148438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Which sound was the quietest?",
+   "es": null
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     598.18798828125,
+     256.9687194824219,
+     611.4719848632812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Which sound was the loudest?",
+   "es": null
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     612.8280029296875,
+     298.27728271484375,
+     626.1119995117188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Which sound did you hear more often?",
+   "es": null
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     640.18798828125,
+     172.68162536621094,
+     653.4719848632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     652.08,
+     169.68,
+     653.28
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge Versions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     654.1080322265625,
+     194.06837463378906,
+     667.3920288085938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     666.0,
+     191.04,
+     667.2
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1. Remember the order</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     667.7879638671875,
+     528.5134887695312,
+     681.0719604492188
+    ],
+    [
+     72.0,
+     681.7080078125,
+     175.623046875,
+     694.9920043945312
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After everyone has named several sounds, pick one person to repeat all the sounds in the exact order they were said.",
+   "es": null
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     463.7637634277344,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     84.24,
+     117.36,
+     85.44
+    ]
+   ],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Example</u></b>: “We heard: a car door, leaves rustling, a bird chirping, a dog barking.”",
+   "es": null
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     99.9480209350586,
+     168.35743713378906,
+     113.23202514648438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     111.84,
+     165.36,
+     113.04
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2. Sort the Sounds</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-3",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     113.62801361083984,
+     443.23248291015625,
+     126.91201782226562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After a few rounds, ask a player to group the sounds into categories, such as",
+   "es": null
+  },
+  {
+   "id": "p3-4",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     128.5080108642578,
+     370.9747314453125,
+     141.79200744628906
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Animal sounds: birds, dogs, squirrels moving in a tree",
+   "es": null
+  },
+  {
+   "id": "p3-5",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     143.1480255126953,
+     401.19720458984375,
+     156.43202209472656
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Transportation sounds: Cars, trains, buses, honking, airplane",
+   "es": null
+  },
+  {
+   "id": "p3-6",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     157.7880096435547,
+     357.169921875,
+     171.07200622558594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "People Sounds: talking, footsteps, laughter, singing",
+   "es": null
+  },
+  {
+   "id": "p3-7",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     199.06800842285156,
+     169.9921875,
+     212.3520050048828
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     210.96,
+     167.04,
+     212.16
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3. Sound Detective</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-8",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     212.98802185058594,
+     513.6475830078125,
+     226.2720184326172
+    ],
+    [
+     72.0,
+     226.6680145263672,
+     216.30467224121094,
+     239.95201110839844
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "One person closes their eyes. A different player makes a sound (e.g. snapping their fingers, jingling keys, closing a gate).",
+   "es": null
+  },
+  {
+   "id": "p3-9",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     254.2680206298828,
+     240.31053161621094,
+     267.5520324707031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The listener must guess the sound.",
+   "es": null
+  },
+  {
+   "id": "p3-10",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     324.8280334472656,
+     156.73243713378906,
+     338.1120300292969
+    ],
+    [
+     72.0,
+     338.5080261230469,
+     137.66015625,
+     351.7920227050781
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     350.4,
+     134.64,
+     351.6
+    ],
+    [
+     84.96,
+     336.72,
+     153.84,
+     337.92
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>4) Freeze Dance</u></b> <b><u>How to Play</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-11",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     352.4280090332031,
+     348.2812805175781,
+     365.7120056152344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Turn on some music, and have everyone start dancing.",
+   "es": null
+  },
+  {
+   "id": "p3-12",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     380.0280456542969,
+     326.3085632324219,
+     393.3120422363281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. At any moment, stop the music with NO warning.",
+   "es": null
+  },
+  {
+   "id": "p3-13",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     407.3880310058594,
+     373.2655029296875,
+     420.6720275878906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. As soon as the music stops, all players must freeze in place.",
+   "es": null
+  },
+  {
+   "id": "p3-14",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     434.9880065917969,
+     388.62310791015625,
+     448.2720031738281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Anyone who moves after the music stops is out for that round.",
+   "es": null
+  },
+  {
+   "id": "p3-15",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     462.5880126953125,
+     172.68162536621094,
+     475.87200927734375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     474.48,
+     169.68,
+     475.68
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge Versions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-16",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     476.5080261230469,
+     194.75390625,
+     489.7920227050781
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     488.4,
+     191.76,
+     489.6
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1. Freeze in a Silly Pose</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-17",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     490.1880187988281,
+     533.6253051757812,
+     503.4720153808594
+    ],
+    [
+     72.0,
+     504.1080627441406,
+     199.98048400878906,
+     517.3920288085938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Players freeze in the silliest or funniest pose they can think of. They can also make funny faces to go along with the pose!",
+   "es": null
+  },
+  {
+   "id": "p3-18",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     531.7080078125,
+     201.755859375,
+     544.9920043945312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     543.6,
+     198.72,
+     544.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2. Freeze in Slow Motion</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-19",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     545.3880004882812,
+     514.5726318359375,
+     558.6719970703125
+    ],
+    [
+     72.0,
+     559.3079833984375,
+     154.27735900878906,
+     572.5919799804688
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "When the music stops, players pretend they are moving in slow motion until they come to a complete freeze.",
+   "es": null
+  },
+  {
+   "id": "p3-20",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     586.907958984375,
+     177.744140625,
+     600.1919555664062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     598.8,
+     174.72,
+     600.0
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3. Freeze on a Color</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-21",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     600.5880126953125,
+     535.28369140625,
+     613.8720092773438
+    ],
+    [
+     72.0,
+     614.5079956054688,
+     534.5390625,
+     627.7919921875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Before starting, place or identify a few colored objects (toys, furniture) around the room. When the music stops, call out a color and players must touch something of that color and then freeze.",
+   "es": null
+  },
+  {
+   "id": "p3-22",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     642.1080322265625,
+     240.52149963378906,
+     655.3920288085938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     654.0,
+     237.6,
+     655.2
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>4. Freeze and Follow a Direction</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-23",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     655.7879638671875,
+     520.5169067382812,
+     669.0719604492188
+    ],
+    [
+     72.0,
+     669.7080078125,
+     142.31251525878906,
+     682.9920043945312
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Once everyone freezes, give a quick direction that players must follow when the music starts again such as:",
+   "es": null
+  },
+  {
+   "id": "p3-24",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     684.3480224609375,
+     213.94337463378906,
+     697.6320190429688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“Dance like a robot!”",
+   "es": null
+  },
+  {
+   "id": "p3-25",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     698.9879760742188,
+     334.2655029296875,
+     712.27197265625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“Move with your hands and feet on the floor!”",
+   "es": null
+  },
+  {
+   "id": "p4-1",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     73.30802154541016,
+     227.279296875,
+     86.59202575683594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“Hop instead of dance!”",
+   "es": null
+  },
+  {
+   "id": "p4-2",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     145.7880096435547,
+     301.75201416015625,
+     159.07200622558594
+    ],
+    [
+     72.0,
+     159.70802307128906,
+     137.66015625,
+     172.9920196533203
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     171.6,
+     134.64,
+     172.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>5) I Saw it at the Zoo (more advanced game)</b> <b><u>How to Play</u></b>",
+   "es": null
+  },
+  {
+   "id": "p4-3",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     173.3880157470703,
+     216.31642150878906,
+     186.67201232910156
+    ],
+    [
+     72.0,
+     187.30801391601562,
+     260.490234375,
+     200.59201049804688
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Player 1 begins by saying, “I went to the zoo and saw a monkey.”",
+   "es": null
+  },
+  {
+   "id": "p4-4",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     214.90802001953125,
+     402.2049560546875,
+     228.1920166015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Player 2 then repeats the sentence exactly and adds a new animal.",
+   "es": null
+  },
+  {
+   "id": "p4-5",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     242.5080108642578,
+     391.2362365722656,
+     255.79200744628906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     254.4,
+     117.36,
+     255.6
+    ]
+   ],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Example</u></b>: “I went to the zoo and saw a monkey and an elephant.”",
+   "es": null
+  },
+  {
+   "id": "p4-6",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     283.78802490234375,
+     255.94918823242188,
+     297.072021484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. On each turn, the next player must:",
+   "es": null
+  },
+  {
+   "id": "p4-7",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     298.66802978515625,
+     338.0918273925781,
+     311.9520263671875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Repeat all the animals in the correct order, then",
+   "es": null
+  },
+  {
+   "id": "p4-8",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     313.3080139160156,
+     252.30479431152344,
+     326.5920104980469
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Add a new animal to the list.",
+   "es": null
+  },
+  {
+   "id": "p4-9",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     340.90802001953125,
+     375.8906555175781,
+     354.1920166015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Players may not repeat an animal that has already been said.",
+   "es": null
+  },
+  {
+   "id": "p4-10",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     368.5080261230469,
+     531.62109375,
+     381.7920227050781
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. The game continues to see how many animals everyone can remember in the right sequence.",
+   "es": null
+  },
+  {
+   "id": "p4-11",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     396.1080322265625,
+     179.326171875,
+     409.39202880859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     408.0,
+     176.4,
+     409.2
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Alternative Versions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p4-12",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     410.7480163574219,
+     314.2735290527344,
+     424.0320129394531
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I went to the grocery store and bought a…",
+   "es": null
+  },
+  {
+   "id": "p4-13",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     425.3880310058594,
+     257.95318603515625,
+     438.6720275878906
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I went to the park and saw a…",
+   "es": null
+  },
+  {
+   "id": "p4-14",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     440.02801513671875,
+     241.30078125,
+     453.31201171875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I went outside and saw a…",
+   "es": null
+  },
+  {
+   "id": "p4-15",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     467.6280212402344,
+     452.57232666015625,
+     480.9120178222656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Feel free to use a theme your child enjoys (e.g. sports, foods, toys, colors, etc.)",
+   "es": null
+  },
+  {
+   "id": "p4-16",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     495.22802734375,
+     172.68162536621094,
+     508.51202392578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     507.12,
+     169.68,
+     508.32
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge Versions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p4-17",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     508.9079895019531,
+     160.35939025878906,
+     522.1919555664062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     83.28,
+     520.8,
+     157.44,
+     522.0
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1. Add an Action</u></b>",
+   "es": null
+  },
+  {
+   "id": "p4-18",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     522.8280029296875,
+     393.2284851074219,
+     536.1119995117188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Players must repeat the list and add a short action for each animal.",
+   "es": null
+  },
+  {
+   "id": "p4-19",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     550.427978515625,
+     505.2476806640625,
+     563.7119750976562
+    ],
+    [
+     72.0,
+     564.1080322265625,
+     117.97850036621094,
+     577.3920288085938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     562.32,
+     117.36,
+     563.52
+    ]
+   ],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Example</u></b>: I went to the zoo and saw a monkey swinging, an elephant stomping and a lion roaring.”",
+   "es": null
+  },
+  {
+   "id": "p4-20",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     591.7080078125,
+     190.98048400878906,
+     604.9920043945312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     603.6,
+     187.92,
+     604.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2. Switch the Category</u></b>",
+   "es": null
+  },
+  {
+   "id": "p4-21",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     605.6279907226562,
+     431.2382507324219,
+     618.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Midway through the game, switch the theme but keep the sequence going.",
+   "es": null
+  },
+  {
+   "id": "p4-22",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     633.22802734375,
+     468.7735290527344,
+     646.5120239257812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     645.12,
+     121.44,
+     646.32
+    ]
+   ],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Example:</u></b> I went to the zoo and saw a monkey, an elephant, a lion…and an apple.",
+   "es": null
+  },
+  {
+   "id": "p5-1",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     290.9589538574219,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>6) Listen &amp; Draw (very advanced activity)</b>",
+   "es": null
+  },
+  {
+   "id": "p5-2",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     86.02801513671875,
+     522.251953125,
+     99.31201934814453
+    ],
+    [
+     72.0,
+     99.9480209350586,
+     527.0543212890625,
+     113.23202514648438
+    ],
+    [
+     72.0,
+     113.62801361083984,
+     507.94598388671875,
+     126.91201782226562
+    ],
+    [
+     72.0,
+     127.54801940917969,
+     133.998046875,
+     140.83201599121094
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This is a great game to see how well your child is listening. You will want to make sure your child understands directions (up, down, bottom, middle, right, left, corner, etc.) before playing the game. You will want to simplify the game in the beginning by giving just a few simple instructions.",
+   "es": null
+  },
+  {
+   "id": "p5-3",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     155.14801025390625,
+     167.44337463378906,
+     168.4320068359375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Easier Examples:</b>",
+   "es": null
+  },
+  {
+   "id": "p5-4",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     169.7880096435547,
+     207.15235900878906,
+     183.07200622558594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Write the number 2.",
+   "es": null
+  },
+  {
+   "id": "p5-5",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     184.6680145263672,
+     194.81837463378906,
+     197.95201110839844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Write your name",
+   "es": null
+  },
+  {
+   "id": "p5-6",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     199.30801391601562,
+     168.65040588378906,
+     212.59201049804688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a sun",
+   "es": null
+  },
+  {
+   "id": "p5-7",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     226.6680145263672,
+     165.77345275878906,
+     239.95201110839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Harder Examples</b>",
+   "es": null
+  },
+  {
+   "id": "p5-8",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     241.5480194091797,
+     303.6036071777344,
+     254.83201599121094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a house in the middle of the paper",
+   "es": null
+  },
+  {
+   "id": "p5-9",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     256.1880187988281,
+     303.6093444824219,
+     269.4720153808594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a sun in the upper right top corner",
+   "es": null
+  },
+  {
+   "id": "p5-10",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     270.8280334472656,
+     292.61712646484375,
+     284.1120300292969
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a bird on the left side of the sun",
+   "es": null
+  },
+  {
+   "id": "p5-11",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     285.468017578125,
+     309.26953125,
+     298.75201416015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a tree on the right side of the house",
+   "es": null
+  },
+  {
+   "id": "p5-12",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     313.0680236816406,
+     169.330078125,
+     326.3520202636719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Hardest Examples</b>",
+   "es": null
+  },
+  {
+   "id": "p5-13",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     327.7080383300781,
+     528.3516235351562,
+     340.9920349121094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Write your name in the top left corner and then draw a circle in the middle of the paper",
+   "es": null
+  },
+  {
+   "id": "p5-14",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     342.3480224609375,
+     449.5255126953125,
+     355.63201904296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a square in the middle of the circle and then color the circle blue",
+   "es": null
+  },
+  {
+   "id": "p5-15",
+   "page": 5,
+   "lines": [
+    [
+     108.0,
+     356.9880065917969,
+     510.51104736328125,
+     370.2720031738281
+    ],
+    [
+     108.0,
+     370.66802978515625,
+     141.64451599121094,
+     383.9520263671875
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a smiley face in the bottom right corner and then a sad face in the bottom left corner",
+   "es": null
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "source": "math/Make the Same Number Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     240.919921875,
+     119.77202606201172,
+     373.5160827636719,
+     134.4240264892578
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b>Make the Same Number</b>",
+   "es": "<b>Formen el mismo número</b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     266.1719970703125,
+     126.76021575927734,
+     280.8240051269531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     277.92,
+     124.32,
+     278.16
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     280.81201171875,
+     401.2835998535156,
+     295.4640197753906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "To practice making combinations that add up to the same total.",
+   "es": "Practicar cómo formar combinaciones que sumen el mismo total."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     310.0920104980469,
+     168.08641052246094,
+     324.7440185546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     321.84,
+     165.6,
+     322.08
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     324.73199462890625,
+     187.10592651367188,
+     339.3840026855469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Deck of playing cards",
+   "es": "Una baraja de cartas"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     354.01202392578125,
+     131.18991088867188,
+     368.6640319824219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     365.76,
+     128.64,
+     366.0
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     368.6520080566406,
+     341.5063171386719,
+     383.30401611328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Discard all the Face Cards and Jokers and 3 10’s.",
+   "es": "1. Saquen todas las figuras, los comodines y tres de los dieces."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     397.9320068359375,
+     525.9609985351562,
+     412.5840148925781
+    ],
+    [
+     72.0,
+     412.572021484375,
+     348.9535217285156,
+     427.2240295410156
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Choose the suit (for example, hearts) that has the number 2-10 and set aside. You will now have three suits remaining with the numbers 1-9.",
+   "es": "2. Elijan el palo (por ejemplo, corazones) que tiene los números del 2 al 10 y apártenlo. Les quedarán tres palos con los números del 1 al 9."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     441.8520202636719,
+     519.4266357421875,
+     456.5040283203125
+    ],
+    [
+     72.0,
+     456.49200439453125,
+     204.39694213867188,
+     471.1440124511719
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Mix up one suit (numbers 2-10) and place those cards face down. This becomes your Choosing a Number Pile.",
+   "es": "3. Mezclen ese palo (números del 2 al 10) y pongan las cartas boca abajo. Esta será la pila para elegir un número."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     485.7720031738281,
+     534.8260498046875,
+     500.42401123046875
+    ],
+    [
+     72.0,
+     500.4120178222656,
+     113.96920776367188,
+     515.0640258789062
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Lay out the remaining cards (three 1’s and two of each number 2-9) in order on the table or ﬂoor.",
+   "es": "4. Coloquen las cartas restantes (tres ases y dos de cada número del 2 al 9) en orden sobre la mesa o el piso."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     529.9320068359375,
+     472.7210388183594,
+     544.583984375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Player 1 draws a card from the Choosing a Number pile and turns it face up.",
+   "es": "5. El jugador 1 saca una carta de la pila para elegir un número y la voltea."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     559.2119750976562,
+     530.3815307617188,
+     573.8639526367188
+    ],
+    [
+     72.0,
+     573.8519897460938,
+     415.86767578125,
+     588.5039672851562
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Using the cards on the table, Player 1 ﬁnds as many combinations as possible that add up to that number. For example: if the card is an 8, they might ﬁnd:",
+   "es": "4. Con las cartas de la mesa, el jugador 1 encuentra todas las combinaciones posibles que sumen ese número. Por ejemplo, si la carta es un 8, podría encontrar:"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     664.81201171875,
+     518.8535766601562,
+     679.4639892578125
+    ],
+    [
+     72.0,
+     679.4519653320312,
+     108.30904388427734,
+     694.1039428710938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Player 1 records how many cards they used in total (e.g. 8). That is their score for the round.",
+   "es": "5. El jugador 1 anota cuántas cartas usó en total (p. ej., 8). Ese es su puntaje de la ronda."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     340.8909606933594,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Player 2 takes their turn following the same steps.",
+   "es": "6. El jugador 2 juega su turno siguiendo los mismos pasos."
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     101.29202270507812,
+     400.4339904785156,
+     115.94402313232422
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. The player who uses the most cards that round is the winner!",
+   "es": "7. ¡Gana el jugador que use más cartas en la ronda!"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.572021484375,
+     537.66064453125,
+     145.22402954101562
+    ],
+    [
+     72.0,
+     145.21200561523438,
+     134.81686401367188,
+     159.864013671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "8. After the round, return the cards to their places, shuZle the Choosing a Number Pile and play again.",
+   "es": "8. Después de la ronda, regresen las cartas a su lugar, mezclen la pila para elegir un número y vuelvan a jugar."
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     174.49200439453125,
+     173.2895050048828,
+     189.14401245117188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Challenge Version</b>",
+   "es": "<b>Versión de desafío</b>"
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     189.13201904296875,
+     422.1429748535156,
+     203.78402709960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Players can also use three or more cards to make the same number.",
+   "es": "Los jugadores también pueden usar tres cartas o más para formar el mismo número."
+  }
+ ]
+}

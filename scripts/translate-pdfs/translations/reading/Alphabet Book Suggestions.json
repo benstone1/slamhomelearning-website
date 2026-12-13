@@ -1,0 +1,778 @@
+{
+ "source": "reading/Alphabet Book Suggestions.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     284.3945007324219,
+     717.0201416015625,
+     329.3954162597656,
+     726.6904907226562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     146.2560272216797,
+     535.5606079101562,
+     160.90802001953125
+    ],
+    [
+     72.0,
+     160.89602661132812,
+     133.4405059814453,
+     175.5480194091797
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Alphabet books are a fun and engaging way to strengthen your child’s understanding of letters and sounds.",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     190.176025390625,
+     263.2783203125,
+     204.82801818847656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     203.04,
+     260.64,
+     203.76
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Ways to Use Alphabet Books at Home</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     205.53602600097656,
+     390.6319274902344,
+     220.18801879882812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask your child to name the pictures they see on the page.",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     220.89601135253906,
+     526.6514282226562,
+     235.54800415039062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask them what sound the letter makes (for example, B makes a /b/ sound like in bat).",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     236.01602172851562,
+     495.9542541503906,
+     250.6680145263672
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Invite your child to find other words they know that start with the same sound.",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     251.3760223388672,
+     509.19647216796875,
+     266.02801513671875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask if they have a favorite letter and why and share what letter or letters you like.",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     266.73602294921875,
+     518.8626708984375,
+     281.3880310058594
+    ],
+    [
+     108.0,
+     281.3760070800781,
+     208.73350524902344,
+     296.02801513671875
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask your child to trace the letter with their finger. This helps build letter recognition through movement.",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     310.656005859375,
+     172.0186309814453,
+     325.3080139160156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     323.52,
+     169.2,
+     324.24
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Extension Activities</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     326.0159912109375,
+     539.3253173828125,
+     340.6679992675781
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Pick a letter and together think of as many words as you can that begin with that letter.",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     341.135986328125,
+     542.2197265625,
+     355.7879943847656
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Write down the words and have your child draw a picture for one or more of the words.",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     356.4960021972656,
+     533.824462890625,
+     371.14801025390625
+    ],
+    [
+     108.0,
+     371.135986328125,
+     170.11436462402344,
+     385.7879943847656
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask your child to copy one or several words (with help if needed) and draw a picture of the word(s).",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     386.4960021972656,
+     506.907470703125,
+     401.14801025390625
+    ],
+    [
+     108.0,
+     401.135986328125,
+     347.2843322753906,
+     415.7879943847656
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Create your own alphabet book. Choose a theme such as animals, foods or things around the house and make one page per letter.",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     416.2559814453125,
+     528.3281860351562,
+     430.9079895019531
+    ],
+    [
+     108.0,
+     430.89599609375,
+     349.3994445800781,
+     445.5480041503906
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Play Alphabet Hunt. Pick a letter and look for items around your home that start with that sound (for example, B: book, bowl, blanket).",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     475.0559997558594,
+     210.29208374023438,
+     489.7080078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     487.92,
+     207.6,
+     488.64
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Alphabet Book Suggestions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     489.69598388671875,
+     442.61614990234375,
+     504.3479919433594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Allphabeasties and other Amazing Types by Sharon Werner and Sarah Forss",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     518.9760131835938,
+     328.71600341796875,
+     533.6280517578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     531.84,
+     235.92,
+     532.56
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Alpha Oops! The Day Z Went First by Alethea Kantis</u>",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     548.2560424804688,
+     288.62017822265625,
+     562.9080810546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Alphabet House by Nancy Elizabeth Wallace",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     577.5360107421875,
+     240.95419311523438,
+     592.1880493164062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Alphabet Rescue by Audrey Wood",
+   "es": null
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     606.8159790039062,
+     254.9054412841797,
+     621.468017578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anno’s Alphabet by Mitsumasa Anno",
+   "es": null
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     636.0960083007812,
+     420.48553466796875,
+     650.748046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     648.96,
+     346.8,
+     649.68
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>An Excessive Alphabet: Avalanches of As to Zillions of Zs by Judi Barrett</u>",
+   "es": null
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     665.3760375976562,
+     258.4620056152344,
+     680.028076171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Apples A to Z by Margaret McNamara",
+   "es": null
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     694.656005859375,
+     252.47952270507812,
+     709.3080444335938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Creature ABC by Andrew Zuckerman",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     284.3945007324219,
+     717.0201416015625,
+     329.3954162597656,
+     726.6904907226562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.73602294921875,
+     290.60064697265625,
+     101.38801574707031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     99.6,
+     207.36,
+     100.32
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Icky Bug Alphabet Book by Jerry Pallatta</u>",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     116.01602172851562,
+     204.07528686523438,
+     130.6680145263672
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "LMNO Peas by Keith Baker",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     145.2960205078125,
+     281.46600341796875,
+     159.94801330566406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     158.16,
+     198.24,
+     158.88
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Ocean Alphabet Book by Jerry Pallatta</u>",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     174.57601928710938,
+     443.9697570800781,
+     189.22801208496094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Q is for Duck An Alphabet Guessing Game by Mary Elting &amp; Michael Folsom",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     203.85601806640625,
+     202.55770874023438,
+     218.5080108642578
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "R is for Rocket by Tad Hills",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     233.13601684570312,
+     295.4580078125,
+     247.7880096435547
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     246.0,
+     224.16,
+     246.72
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Shiver me Letters: A pirate ABC by June Sabel</u>",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     262.416015625,
+     237.82528686523438,
+     277.0680236816406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A Zeal of Zebras by Woop Studios",
+   "es": null
+  }
+ ]
+}

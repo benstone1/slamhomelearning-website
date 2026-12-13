@@ -1,0 +1,480 @@
+{
+ "source": "reading/Possible Reading Concerns.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     225.10694885253906,
+     113.59729766845703,
+     390.3729553222656,
+     129.00672912597656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     225.12,
+     127.44,
+     386.88,
+     128.88
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Possible Reading Concerns</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     161.83729553222656,
+     257.8286437988281,
+     177.24673461914062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     175.68,
+     254.4,
+     177.12
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Kindergarten &amp; First Graders</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     178.90802001953125,
+     325.2715148925781,
+     192.1920166015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Failure to understand that words come apart.",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     207.22801208496094,
+     345.6151123046875,
+     220.5120086669922
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Inability to learn to associate letters with sounds.",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     235.7880096435547,
+     371.2850341796875,
+     249.07200622558594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Reading errors that show no connection to the sounds.",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     264.1080322265625,
+     529.9329223632812,
+     277.39202880859375
+    ],
+    [
+     108.0,
+     277.78802490234375,
+     153.31642150878906,
+     291.072021484375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The inability to read common one-syllable words or sound out simple CVC words (e.g. cat, pin).",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     306.3480224609375,
+     456.6093444824219,
+     319.63201904296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Complaints about how hard reading is, or hiding when it is time to read.",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     334.90802001953125,
+     322.95697021484375,
+     348.1920166015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A history of reading problems in the family.",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     380.9573059082031,
+     163.36961364746094,
+     396.3667297363281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     394.8,
+     156.48,
+     396.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Second Grade</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     397.78802490234375,
+     402.6036071777344,
+     411.072021484375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Mispronunciation of long, unfamiliar, or complicated words.",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     426.3480224609375,
+     229.97459411621094,
+     439.63201904296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Speech that is not fluent.",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     454.66802978515625,
+     533.1796875,
+     467.9520263671875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Imprecise language, such as vague references to stuff or things instead of proper names.",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     483.22802734375,
+     365.6191101074219,
+     496.51202392578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Needing a lot of time to respond to something orally.",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     511.7879943847656,
+     531.5230712890625,
+     525.0719604492188
+    ],
+    [
+     108.0,
+     525.468017578125,
+     269.9707336425781,
+     538.7520141601562
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Difficulty in remembering isolated pieces of verbal memory, trouble with dates, names, telephone numbers, random lists.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     554.0279541015625,
+     310.3065490722656,
+     567.3119506835938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Slow progress in acquiring reading skills.",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     582.3480224609375,
+     291.59759521484375,
+     595.6320190429688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Lack of a strategy to read new words.",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     610.907958984375,
+     270.9667053222656,
+     624.1919555664062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Trouble reading unknown words.",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     639.22802734375,
+     438.580078125,
+     652.5120239257812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The inability to read small “function” words such as that, an, and in.",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     667.7879638671875,
+     296.9649658203125,
+     681.0719604492188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Omitting parts of words when reading.",
+   "es": null
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     696.3479614257812,
+     459.6386413574219,
+     709.6319580078125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Oral reading filled with substitutions, omissions, and mispronunciations.",
+   "es": null
+  }
+ ]
+}

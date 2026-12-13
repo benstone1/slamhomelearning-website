@@ -1,0 +1,500 @@
+{
+ "source": "math/Which One Doesn't Belong Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     265.89263916015625,
+     541.0000610351562,
+     280.2393493652344
+    ],
+    [
+     72.0,
+     281.01263427734375,
+     143.820068359375,
+     295.3593444824219
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "A set is a group of items that share a common feature – like shape, color, number of sides or category.",
+   "es": "Un conjunto es un grupo de elementos que comparten una característica, como la forma, el color, el número de lados o la categoría."
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     309.4680480957031,
+     123.66796875,
+     322.7520446777344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Example</b>:",
+   "es": "<b>Ejemplo</b>:"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     324.3480224609375,
+     534.177490234375,
+     337.63201904296875
+    ],
+    [
+     108.0,
+     338.0280456542969,
+     412.5410461425781,
+     351.3120422363281
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Set of four shapes: circle, square, triangle, rectangle. The one that doesn’t belong might be the circle because the other three shapes have straight sides.",
+   "es": "Conjunto de cuatro figuras: círculo, cuadrado, triángulo, rectángulo. El que no pertenece podría ser el círculo, porque las otras tres figuras tienen lados rectos."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     366.5880432128906,
+     537.5975952148438,
+     379.8720397949219
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Set of four numbers: 2, 4, 6, 7 – the 7 might not belong because it’s the only odd number",
+   "es": "Conjunto de cuatro números: 2, 4, 6, 7. El 7 podría no pertenecer porque es el único número impar."
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     407.97265625,
+     505.48455810546875,
+     422.3193664550781
+    ],
+    [
+     72.0,
+     422.8526611328125,
+     518.95849609375,
+     437.1993713378906
+    ],
+    [
+     72.0,
+     437.97265625,
+     410.6121520996094,
+     452.3193664550781
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "In the game below, three of the four items will share a feature, and one will differ. However, there are often several ways to look at the same four pictures depending on what you notice. That means there isn’t just one “right” answer.",
+   "es": "En el siguiente juego, tres de los cuatro elementos comparten una característica y uno es diferente. Sin embargo, muchas veces hay varias formas de ver las mismas cuatro imágenes según lo que cada quien observe. Eso significa que no hay una sola respuesta “correcta”."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     230.70413208007812,
+     481.65264892578125,
+     384.5359191894531,
+     495.9993591308594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     230.64,
+     494.64,
+     381.36,
+     495.84
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Which One Doesn’t Belong</u></b>",
+   "es": "<b><u>¿Cuál no pertenece?</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     676.7726440429688,
+     183.89918518066406,
+     691.119384765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     689.76,
+     180.72,
+     690.96
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Object of the Game</u></b>",
+   "es": "<b><u>Objetivo del juego</u></b>"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     691.5479736328125,
+     532.1565551757812,
+     704.8319702148438
+    ],
+    [
+     72.0,
+     705.2279663085938,
+     149.32032775878906,
+     718.511962890625
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "To look at a group (called a “set”) of four pictures or numbers and decide which one doesn’t fit with the others.",
+   "es": "Observar un grupo (llamado “conjunto”) de cuatro imágenes o números y decidir cuál no encaja con los demás."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.45266723632812,
+     132.04002380371094,
+     86.79938507080078
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     85.44,
+     129.12,
+     86.64
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     87.22801971435547,
+     516.9141845703125,
+     100.51202392578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Explain to your child that you will both be looking at four pictures or numbers at a time.",
+   "es": "1. Explique a su hijo que ambos van a observar cuatro imágenes o números a la vez."
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     114.82801818847656,
+     461.2264709472656,
+     128.1120147705078
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Take a moment to look at all four items and decide which one doesn’t belong.",
+   "es": "2. Tómense un momento para mirar los cuatro elementos y decidir cuál no pertenece."
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     142.4280242919922,
+     471.580078125,
+     155.71202087402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Each of you must be ready to explain why you chose that item as not belonging.",
+   "es": "3. Cada uno debe estar listo para explicar por qué eligió ese elemento."
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     170.02801513671875,
+     469.23046875,
+     183.31201171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Discuss other possible answers how another item could be considered different.",
+   "es": "4. Conversen sobre otras respuestas posibles y cómo otro elemento también podría considerarse diferente."
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     197.62802124023438,
+     507.890625,
+     210.91201782226562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Repeat with a new set as many times as you like. (Pictures are on the following pages.)",
+   "es": "5. Repitan con un conjunto nuevo tantas veces como quieran. (Las imágenes están en las páginas siguientes)."
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     226.53265380859375,
+     181.423583984375,
+     240.87937927246094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     239.52,
+     174.96,
+     240.72
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Possible Questions</u></b>",
+   "es": "<b><u>Preguntas posibles</u></b>"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     242.2680206298828,
+     523.201171875,
+     255.55201721191406
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Were you surprised that someone picked a different item than you? Why or why not?",
+   "es": "¿Te sorprendió que alguien eligiera un elemento diferente al tuyo? ¿Por qué sí o por qué no?"
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     256.90802001953125,
+     524.5250244140625,
+     270.1920166015625
+    ],
+    [
+     108.0,
+     270.5880432128906,
+     131.66015625,
+     283.8720397949219
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Would you change your answer after hearing someone else’s reasoning? Why or why not?",
+   "es": "¿Cambiarías tu respuesta después de escuchar el razonamiento de otra persona? ¿Por qué sí o por qué no?"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     285.468017578125,
+     542.1917724609375,
+     298.75201416015625
+    ],
+    [
+     108.0,
+     299.1480407714844,
+     201.31053161621094,
+     312.4320373535156
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If no one selected a particular item, look at it together – can you find a reason it might not fit with the others?",
+   "es": "Si nadie eligió cierto elemento, obsérvenlo juntos: ¿pueden encontrar una razón por la que podría no encajar con los demás?"
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     314.0280456542969,
+     407.91790771484375,
+     327.3120422363281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How will you approach this activity differently the next time?",
+   "es": "¿Qué harás diferente la próxima vez que hagas esta actividad?"
+  }
+ ]
+}

@@ -1,0 +1,1557 @@
+{
+ "source": "reading/First Grade Read Aloud Suggestions.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     195.61741638183594,
+     137.902099609375,
+     419.3114318847656,
+     153.72625732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     195.6,
+     151.68,
+     416.4,
+     152.64
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>First Grade Read Aloud Book Sugges4ons</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     184.46209716796875,
+     148.50462341308594,
+     200.2862548828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     198.24,
+     145.68,
+     199.2
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Picture Books</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     200.2560272216797,
+     267.3623962402344,
+     214.90802001953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A Bad Case of Stripes by David Shannon",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     229.53602600097656,
+     247.85662841796875,
+     244.18801879882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ada Twist Scien9st by Andrea Beaty",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     258.8160095214844,
+     271.6164245605469,
+     273.468017578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     271.68,
+     202.32,
+     272.4
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Bad Ki;y Drawn to Trouble by Nick Bruel</u>",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     288.09600830078125,
+     316.1416931152344,
+     302.7480163574219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     300.96,
+     240.48,
+     301.68
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Cloudy with a Chance of Meatballs by Judi Barre;</u>",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     317.3760070800781,
+     308.6181640625,
+     332.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Dex and the Heart of a Hero by Caralyn Buehner",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     346.656005859375,
+     229.58700561523438,
+     361.3080139160156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Hair Love by Ma;hew A. Cherry",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     375.9360046386719,
+     268.5986328125,
+     390.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Interrup9ng Chicken by David Ezra Stein",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     405.21600341796875,
+     325.6046447753906,
+     419.8680114746094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     418.08,
+     240.48,
+     418.8
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Legend of Rock Paper Scissors by Drew Daywalt</u>",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     434.4960021972656,
+     274.03631591796875,
+     449.14801025390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Proudest Blue by Ib9haj Muhammad",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     463.7760009765625,
+     307.0128173828125,
+     478.4280090332031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     476.64,
+     223.68,
+     477.36
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Sylvester and the Magic Pebble by William Steig</u>",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     493.0559997558594,
+     264.4620056152344,
+     507.7080078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Would You Rather by John Burningham",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     537.0220947265625,
+     130.718505859375,
+     552.8462524414062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     550.8,
+     127.68,
+     551.76
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fairy Tales</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     553.0559692382812,
+     266.09088134765625,
+     567.7080078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Jack and the Beanstalk by Paul Galdone",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     582.3359985351562,
+     306.59088134765625,
+     596.988037109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     595.2,
+     214.08,
+     595.92
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Jack and the Baked Beanstalk by Colin S9mpson</u>",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     611.6160278320312,
+     300.5851135253906,
+     626.26806640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     624.48,
+     221.28,
+     625.2
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Paco and the Giant Chile Plant by Keith Pole;e</u>",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     640.89599609375,
+     274.16522216796875,
+     655.5480346679688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Li;le Red Riding Hood by James Marshall",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     670.1759643554688,
+     311.4599914550781,
+     684.8280029296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Li;le Red’s Riding Hood by Peter Lawrence Stein",
+   "es": null
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     699.4559936523438,
+     286.3994445800781,
+     714.1080322265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ninja Riding Hood by Corey Rosen Schwartz",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.09602355957031,
+     267.1164245605469,
+     86.74801635742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Three Li;le Pigs by James Marshall",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     101.37602233886719,
+     338.8583984375,
+     116.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     114.24,
+     256.56,
+     114.96
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The True Story of the Three Li;le Pigs by John Scieszka</u>",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.65602111816406,
+     267.2099914550781,
+     145.30801391601562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     143.52,
+     189.84,
+     144.24
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Three Li;le Tamales by Eric Kimmel</u>",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     175.8220977783203,
+     153.16380310058594,
+     191.64625549316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     189.6,
+     150.24,
+     190.56
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Chapter Books</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     191.61602783203125,
+     391.3936767578125,
+     206.2680206298828
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Bunnicula: A Rabbit-Tale of Mystery by Deborah and James Howe",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     221.13601684570312,
+     236.58895874023438,
+     235.7880096435547
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Cam Jensen series by David Adler",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     250.41603088378906,
+     219.91903686523438,
+     265.0680236816406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     263.28,
+     152.16,
+     264.0
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Charlo;e’s Web</u> by E.B. White",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     279.6960144042969,
+     293.5771179199219,
+     294.3480224609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Chocolate Touch by Patrick Skene Catling",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     308.97601318359375,
+     341.0323181152344,
+     323.6280212402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Detec9ve Gordon: The First Case (series) by Ulf Nilsson",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     338.2559814453125,
+     199.0596466064453,
+     352.9079895019531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Flat Stanley by Jeﬀ Brown",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     367.5360107421875,
+     241.62802124023438,
+     382.1880187988281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Gooney Bird Greene by Lois Lowry",
+   "es": null
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     396.81597900390625,
+     274.3233642578125,
+     411.4679870605469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "My Father’s Dragon by Rth S9les Ganne;",
+   "es": null
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     426.09600830078125,
+     242.9112091064453,
+     440.7480163574219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Gooseberry Park by Cynthia Rylant",
+   "es": null
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     455.3760070800781,
+     226.73936462402344,
+     470.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Grumpycorn by Sarah McIntyre",
+   "es": null
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     484.656005859375,
+     362.4599914550781,
+     499.3080139160156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Hockey Night in Kenya by Danson Mu9nda and Eric Walters",
+   "es": null
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     513.9359741210938,
+     256.0655822753906,
+     528.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Indian Shoes by Cynthia Lei9ch Smith",
+   "es": null
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     543.2160034179688,
+     302.2022399902344,
+     557.8680419921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     556.08,
+     211.68,
+     556.8
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Mercy Watson to the Rescue by Kate DiCamillo</u>",
+   "es": null
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     572.4960327148438,
+     281.74127197265625,
+     587.1480712890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Prince of the Pond by Donna Jo Napoli",
+   "es": null
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     617.902099609375,
+     131.607177734375,
+     633.7262573242188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     631.68,
+     128.64,
+     632.64
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Nonﬁc4on</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     633.6959838867188,
+     396.4677734375,
+     648.3480224609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     646.56,
+     294.48,
+     647.28
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Bravest Dog Ever: The True Story of Balto by Natalie Standford</u>",
+   "es": null
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     662.9760131835938,
+     516.1547241210938,
+     677.6280517578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     675.84,
+     513.36,
+     676.56
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Camping Trip That Changed America: Theodore Roosevelt, John Muir and Our Na9onal</u>",
+   "es": null
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     692.2559814453125,
+     198.08700561523438,
+     706.9080200195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Parks by Barb Rosenstock",
+   "es": null
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     72.09602355957031,
+     369.5380859375,
+     86.74801635742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     84.96,
+     279.12,
+     85.68
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Frida Kahlo The Ar9st Who Painted Herself by Margaret Frith</u>",
+   "es": null
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     101.37602233886719,
+     342.8486328125,
+     116.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     114.24,
+     272.16,
+     114.96
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Horace Pippin Biography: A Splash of Red by Jen Bryant</u>",
+   "es": null
+  },
+  {
+   "id": "p3-3",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     130.65602111816406,
+     487.13592529296875,
+     145.30801391601562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     143.52,
+     368.16,
+     144.24
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Ivan: The Remarkable True Story of the Shopping Mall Gorilla by Katherine Applegate</u>",
+   "es": null
+  },
+  {
+   "id": "p3-4",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     159.93601989746094,
+     380.9990539550781,
+     174.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     172.8,
+     290.88,
+     173.52
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>On a Beam of Light: a Story of Albert Einstein by Jennifer Berne</u>",
+   "es": null
+  },
+  {
+   "id": "p3-5",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     189.2160186767578,
+     498.6319274902344,
+     203.86801147460938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     202.08,
+     414.24,
+     202.8
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>One Plas9c Bag: Isatou Cesay and the Recycling Women of the Gambia by Miranda Paul</u>",
+   "es": null
+  },
+  {
+   "id": "p3-6",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     218.4960174560547,
+     458.1376953125,
+     233.14801025390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     231.36,
+     363.12,
+     232.08
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Owen and Mzee: The True Story of a Remarkable Friendship by Isabella Hatkoﬀ</u>",
+   "es": null
+  },
+  {
+   "id": "p3-7",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     247.77601623535156,
+     539.0656127929688,
+     262.4280090332031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     260.64,
+     524.64,
+     261.36
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Shark Lady: The True Story of How Eugenie Clark Became the Ocean’s Most Fearless Scien9st by</u>",
+   "es": null
+  },
+  {
+   "id": "p3-8",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     277.0559997558594,
+     132.87216186523438,
+     291.7080078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Jess Kea9ng",
+   "es": null
+  },
+  {
+   "id": "p3-9",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     306.57598876953125,
+     507.9993591308594,
+     321.2279968261719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     319.44,
+     490.8,
+     320.16
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Tree Lady: The True Story of How One Tree-Loving Woman Changed a City Forever by</u>",
+   "es": null
+  },
+  {
+   "id": "p3-10",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     335.85601806640625,
+     166.1416778564453,
+     350.5080261230469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Joselph H. Hopkins",
+   "es": null
+  },
+  {
+   "id": "p3-11",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     381.0220947265625,
+     110.42505645751953,
+     396.84625244140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     394.8,
+     107.52,
+     395.76
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Poetry</u></b>",
+   "es": null
+  },
+  {
+   "id": "p3-12",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     396.81597900390625,
+     340.27056884765625,
+     411.4679870605469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     409.68,
+     242.4,
+     410.4
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Joyful Noise: Poems for Two Voices by Paul Fleischman</u>",
+   "es": null
+  },
+  {
+   "id": "p3-13",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     426.09600830078125,
+     357.6376953125,
+     440.7480163574219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Mirror Mirror: A Book of Reverse Poems by Marilyn SInger",
+   "es": null
+  },
+  {
+   "id": "p3-14",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     455.3760070800781,
+     403.8331298828125,
+     470.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     468.24,
+     298.8,
+     468.96
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>My Daddy Rules the World: Poems about Dads by Hope Anita Smith</u>",
+   "es": null
+  },
+  {
+   "id": "p3-15",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     484.656005859375,
+     525.9011840820312,
+     499.3080139160156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     497.52,
+     523.2,
+     498.24
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Na9onal Geographic Book of Animal Poetry: 200 Poems with Photographs That Squeak, Soar,</u>",
+   "es": null
+  },
+  {
+   "id": "p3-16",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     513.9359741210938,
+     245.16696166992188,
+     528.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "and Roar! Edited by J. Patrick Lewis",
+   "es": null
+  },
+  {
+   "id": "p3-17",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     543.2160034179688,
+     281.0616149902344,
+     557.8680419921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Tap Dancing on the Roof by Linda Sue Park",
+   "es": null
+  },
+  {
+   "id": "p3-18",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     572.4960327148438,
+     458.7587890625,
+     587.1480712890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     585.36,
+     368.4,
+     586.08
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>A S9ck is an Excellent Thing: Poems Celebra9ng Outdoor Play by Marilyn Singer</u>",
+   "es": null
+  },
+  {
+   "id": "p3-19",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     601.7760009765625,
+     403.5400695800781,
+     616.4280395507812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Where the Sidewalk Ends and A Light in the Aac by Shel Silverstein",
+   "es": null
+  }
+ ]
+}

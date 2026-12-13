@@ -1,0 +1,900 @@
+{
+ "source": "parent_resources/Tips for Parent Teacher Conversations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     203.36134338378906,
+     137.53201293945312,
+     411.07464599609375,
+     152.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     203.28,
+     149.28,
+     408.72,
+     149.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Tips for Parent Teacher Conversations</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     166.81201171875,
+     163.21141052246094,
+     181.46401977539062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     178.56,
+     160.8,
+     178.8
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1) Getting Ready</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     181.45201110839844,
+     208.65084838867188,
+     196.10401916503906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Think about your goals</b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     196.81201171875,
+     524.44921875,
+     211.46401977539062
+    ],
+    [
+     108.0,
+     211.6920166015625,
+     278.38922119140625,
+     226.34402465820312
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What are you most interested in wanting to learn about your child (e.g. their math progress, attention, friendships).",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     227.052001953125,
+     490.85858154296875,
+     241.70401000976562
+    ],
+    [
+     108.0,
+     241.6920166015625,
+     180.8305206298828,
+     256.3440246582031
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Write down 2-3 main questions so you don’t forget to ask them during your conversation.",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     270.9720153808594,
+     282.75433349609375,
+     285.6240234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Gather what you’ve noticed at home</b>",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     286.3320007324219,
+     529.0968627929688,
+     300.9840087890625
+    ],
+    [
+     108.0,
+     300.9720153808594,
+     467.1782531738281,
+     315.6240234375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Share your observations on what you are seeing (e.g. your child avoids reading but enjoys working on math homework or gets discouraged when writing).",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     316.33203125,
+     374.98681640625,
+     330.9840393066406
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Give speciﬁc examples to help illustrate your points",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     345.85198974609375,
+     190.85592651367188,
+     360.5039978027344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>3. Talk with your child</b>",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     361.2120056152344,
+     534.56787109375,
+     375.864013671875
+    ],
+    [
+     108.0,
+     375.85198974609375,
+     503.9412536621094,
+     390.5039978027344
+    ],
+    [
+     108.0,
+     390.49200439453125,
+     377.7465515136719,
+     405.1440124511719
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "In a relaxed way, check in with your child to learn how they are feeling about school or a speciﬁc subject. This helps you understand your child’s perspective and prepares you for the conversation with their teacher.",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     419.7720031738281,
+     218.72311401367188,
+     434.42401123046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     431.52,
+     216.24,
+     431.76
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2) During the Conversation</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     434.4119873046875,
+     221.89889526367188,
+     449.0639953613281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Come with an open mind</b>",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     449.7720031738281,
+     538.4929809570312,
+     464.42401123046875
+    ],
+    [
+     108.0,
+     464.6520080566406,
+     230.59420776367188,
+     479.30401611328125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Teachers want to support your child. Approaching the conversation positively helps set a collaborative tone",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     480.0119934082031,
+     538.6697387695312,
+     494.66400146484375
+    ],
+    [
+     108.0,
+     494.6520080566406,
+     446.4124755859375,
+     509.30401611328125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You might begin by sharing something your child is enjoying about school. Teachers are at their best when they feel you’re working together as a team.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     523.9320068359375,
+     232.36373901367188,
+     538.583984375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Ask open-ended questions</b>",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     538.5719604492188,
+     538.01806640625,
+     553.2239379882812
+    ],
+    [
+     72.0,
+     553.2119750976562,
+     248.4827880859375,
+     567.8639526367188
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Open-ended questions encourage more thoughtful, detailed responses. Instead of asking “Are they doing ok in school?“ Try:",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     567.8519897460938,
+     338.11968994140625,
+     582.5039672851562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“What are some of their strengths in math?”",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     582.4920043945312,
+     330.4908142089844,
+     597.1439819335938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“What skills should we focus on at home?”",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     597.1320190429688,
+     389.0961608886719,
+     611.7839965820312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“What challenges are you noticing with their reading?”",
+   "es": null
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     611.7720336914062,
+     333.02783203125,
+     626.4240112304688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How do they handle new or diQicult tasks?”",
+   "es": null
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     641.2919921875,
+     202.60397338867188,
+     655.9439697265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>3. Listen and take notes</b>",
+   "es": null
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     656.6520385742188,
+     511.15447998046875,
+     671.3040161132812
+    ],
+    [
+     108.0,
+     671.2919921875,
+     532.3871459960938,
+     685.9439697265625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Your child’s teacher spends many hours observing your child and has valuable insights into their academic, emotional and social growth. Take time to listen fully.",
+   "es": null
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     686.6520385742188,
+     536.0689697265625,
+     701.3040161132812
+    ],
+    [
+     108.0,
+     701.2919921875,
+     306.85992431640625,
+     715.9439697265625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Taking notes helps you remember important points. This will be particularly helpful if one parent can’t attend the meeting.",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     195.95945739746094,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>4. Share your thoughts</b>",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     87.37202453613281,
+     516.3153076171875,
+     102.0240249633789
+    ],
+    [
+     108.0,
+     102.01202392578125,
+     520.7691650390625,
+     116.66402435302734
+    ],
+    [
+     108.0,
+     116.65201568603516,
+     211.05905151367188,
+     131.30401611328125
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "It’s helpful for your child’s teacher to hear what is happening at home. Children sometimes act diQerently at home than in school and your perspective can oQer important context.",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     132.0120086669922,
+     535.173583984375,
+     146.6640167236328
+    ],
+    [
+     108.0,
+     146.8920135498047,
+     150.15084838867188,
+     161.5440216064453
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Speciﬁc examples make your insights more useful and help the teacher see the full picture.",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     176.17201232910156,
+     183.42623901367188,
+     190.8240203857422
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>5. Ask for next steps</b>",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     191.53201293945312,
+     523.6556396484375,
+     206.18402099609375
+    ],
+    [
+     108.0,
+     206.17201232910156,
+     277.5806579589844,
+     220.8240203857422
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Leave with a clear understanding of what comes next. What will the teacher do? What can you be doing at home?",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     221.53201293945312,
+     497.6465759277344,
+     236.18402099609375
+    ],
+    [
+     108.0,
+     236.41201782226562,
+     467.2485656738281,
+     251.06402587890625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask what will be the best way to check-in again: by email, phone, or another meeting? And when will that happen: in a few days, a week, a month?",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     265.6920166015625,
+     209.40084838867188,
+     280.3440246582031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     277.44,
+     206.88,
+     277.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3) After the Conversation</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     280.3320007324219,
+     141.91844177246094,
+     294.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Follow up</b>",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     295.6920166015625,
+     487.0015563964844,
+     310.3440246582031
+    ],
+    [
+     108.0,
+     310.33203125,
+     501.7192687988281,
+     324.9840393066406
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Teachers appreciate a brief note or email thanking them for their time and suggestions. If you’ve already tried something at home, share how it’s going.",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     339.61199951171875,
+     157.35202026367188,
+     354.2640075683594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Stay in touch</b>",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     354.9720153808594,
+     525.7864990234375,
+     369.6240234375
+    ],
+    [
+     108.0,
+     369.85198974609375,
+     464.1664733886719,
+     384.5039978027344
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You don’t need to wait for the teacher to reach out. Send a quick update after the time you agreed upon and share progress or ask follow-up questions.",
+   "es": null
+  }
+ ]
+}

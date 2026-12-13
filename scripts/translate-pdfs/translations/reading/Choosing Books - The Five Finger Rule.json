@@ -1,0 +1,165 @@
+{
+ "source": "reading/Choosing Books - The Five Finger Rule.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     263.2850341796875,
+     217.6920166015625,
+     351.1509704589844,
+     232.34402465820312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     263.28,
+     229.44,
+     348.72,
+     229.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Five Finger Rule</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     282.25201416015625,
+     240.25047302246094,
+     296.9040222167969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     294.0,
+     237.84,
+     294.24
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Steps to Using Five Finger Rule</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     296.8919982910156,
+     400.2758483886719,
+     311.54400634765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Have your child ﬂip to any page in the book they want to read.",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     326.1719970703125,
+     407.5413513183594,
+     340.8240051269531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Put a ﬁnger up for every word they struggle to read on the page.",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     355.4520263671875,
+     482.9364929199219,
+     370.1040344238281
+    ],
+    [
+     72.0,
+     370.0920104980469,
+     321.39697265625,
+     384.7440185546875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. If you have put up 5 ﬁngers before your child ﬁnishes the page, the book is too challenging for your child to read independently.",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     399.37200927734375,
+     537.4620361328125,
+     414.0240173339844
+    ],
+    [
+     72.0,
+     414.25201416015625,
+     410.0433654785156,
+     428.9040222167969
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. If your child is very eager to read the book, try a diCerent page. It’s possible that the page you selected could be more diCicult than other pages in the story.",
+   "es": null
+  }
+ ]
+}

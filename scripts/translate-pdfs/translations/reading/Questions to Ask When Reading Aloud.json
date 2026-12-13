@@ -1,0 +1,1251 @@
+{
+ "source": "reading/Questions to Ask When Reading Aloud.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     274.8163146972656,
+     717.1231079101562,
+     320.79144287109375,
+     726.79345703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     164.00390625,
+     156.7320098876953,
+     450.4320068359375,
+     171.38401794433594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     163.92,
+     168.48,
+     448.08,
+     168.72
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Reading Questions to Ask During a Read-Aloud Story</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     213.468017578125,
+     179.337890625,
+     226.75201416015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     225.36,
+     176.4,
+     226.56
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1. Factual Questions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     227.14801025390625,
+     529.4097900390625,
+     240.4320068359375
+    ],
+    [
+     72.0,
+     241.06800842285156,
+     400.1544189453125,
+     254.3520050048828
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "These are questions that can be answered by reading the story. You can easily go back into the story and find the answers. Some people call these the W questions.",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     268.66802978515625,
+     125.00390625,
+     281.9520263671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     280.56,
+     121.92,
+     281.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Examples</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     283.3080139160156,
+     226.32421875,
+     296.5920104980469
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Who</b> is the story about?",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     297.9480285644531,
+     526.1298217773438,
+     311.2320251464844
+    ],
+    [
+     108.0,
+     311.8680114746094,
+     157.98634338378906,
+     325.1520080566406
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>What</b> is happening in the beginning of the story? The middle of the story? The end of the story?",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     326.5080261230469,
+     443.87689208984375,
+     339.7920227050781
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>What</b> happened to make the main character worried, happy or upset?",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     341.1480407714844,
+     521.642578125,
+     354.4320373535156
+    ],
+    [
+     108.0,
+     354.8280334472656,
+     218.63671875,
+     368.1120300292969
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Where</b> does the story take place or where is the setting of the story (a story may have more than one setting)",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     369.7080383300781,
+     362.8065490722656,
+     382.9920349121094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Why</b> is the main character worried, happy, or upset?",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     384.3480224609375,
+     377.58984375,
+     397.63201904296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>When</b> did the main character decided to do something?",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     398.9880065917969,
+     516.8553466796875,
+     412.2720031738281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How</b> did the main character feel when something unexpected happened in the story?",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     436.66802978515625,
+     195.1171875,
+     449.9520263671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     448.56,
+     192.0,
+     449.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2. Inferential Questions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     450.3480224609375,
+     536.9927368164062,
+     463.63201904296875
+    ],
+    [
+     72.0,
+     464.2680358886719,
+     533.9857788085938,
+     477.5520324707031
+    ],
+    [
+     72.0,
+     477.9480285644531,
+     540.723388671875,
+     491.2320251464844
+    ],
+    [
+     72.0,
+     491.8680114746094,
+     538.3475952148438,
+     505.1520080566406
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "These are questions that the reader must think about. The direct answer is not found in the story but based on having read the story the reader can respond to the question. These questions help your child use clues from the story, like what a character says, does, or feels to help them give an answer. They are valuable in helping strengthen your child’s thinking and comprehension skills.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     519.468017578125,
+     125.00390625,
+     532.7520141601562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     531.36,
+     121.92,
+     532.56
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Examples</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     534.1080322265625,
+     455.830078125,
+     547.3920288085938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How can you tell the character was feeling scared (or excited, sat, etc.)?",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     548.7479858398438,
+     361.03704833984375,
+     562.031982421875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Why do you think the character didn’t tell the truth?",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     563.6279907226562,
+     352.23046875,
+     576.9119873046875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Why do you think the character made that choice?",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     578.2680053710938,
+     363.5743103027344,
+     591.552001953125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Why do you think the character changed their mind?",
+   "es": null
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     592.907958984375,
+     399.2460021972656,
+     606.1919555664062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What do you think the character was hoping would happen?",
+   "es": null
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     607.5479736328125,
+     440.900390625,
+     620.8319702148438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What do you think the character meant when they said __________?",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     274.8163146972656,
+     731.7631225585938,
+     320.79144287109375,
+     741.4334716796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.02801513671875,
+     182.701171875,
+     99.31201934814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     97.92,
+     179.76,
+     99.12
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3. Opinion Questions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     99.9480209350586,
+     524.5535278320312,
+     113.23202514648438
+    ],
+    [
+     72.0,
+     113.62801361083984,
+     507.625,
+     126.91201782226562
+    ],
+    [
+     72.0,
+     127.54801940917969,
+     476.5663146972656,
+     140.83201599121094
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This type of question lets your child share what they think or feel about the story. There is no right or wrong answer. They are powerful questions because they help your child practice expressing ideas and thinking more deeply about what they like or notice in a book.",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     155.14801025390625,
+     125.00390625,
+     168.4320068359375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     167.04,
+     121.92,
+     168.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Examples</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     169.7880096435547,
+     343.0312805175781,
+     183.07200622558594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What was your favorite part of the story? Why?",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     184.6680145263672,
+     312.3633728027344,
+     197.95201110839844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Which character did you like best? Why?",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     199.30801391601562,
+     463.7109680175781,
+     212.59201049804688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Would you want to be friends with the main character? Why or why not?",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     213.94801330566406,
+     429.0645751953125,
+     227.2320098876953
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Was there a part in the story that surprised you? Why or why not?",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     228.5880126953125,
+     441.0117492675781,
+     241.87200927734375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Do you think the character made a good decision? Why or why not?",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     243.22801208496094,
+     376.7284851074219,
+     256.51202392578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Did you like the ending of the story? Why or why not?",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     270.5880432128906,
+     268.669921875,
+     283.8720397949219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     282.48,
+     265.68,
+     283.68
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>4. Connection Questions - Text-to-Self</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     284.5080261230469,
+     535.5833129882812,
+     297.7920227050781
+    ],
+    [
+     72.0,
+     298.1880187988281,
+     536.2763061523438,
+     311.4720153808594
+    ],
+    [
+     72.0,
+     312.1080322265625,
+     218.16796875,
+     325.39202880859375
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Connection questions help your child link the story to their own life, another book or something they’ve seen or heard. They help make the story feel more real and personal, helping your child understand it in a deeper way.",
+   "es": null
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     339.7080383300781,
+     125.00390625,
+     352.9920349121094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     351.6,
+     121.92,
+     352.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Examples</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     354.3480224609375,
+     336.2049560546875,
+     367.63201904296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Have you ever felt the way the character feels?",
+   "es": null
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     369.22802734375,
+     360.5683288574219,
+     382.51202392578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What would you do if you were the main character?",
+   "es": null
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     383.8680114746094,
+     363.2460021972656,
+     397.1520080566406
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Does the setting remind you of a place you’ve been?",
+   "es": null
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     398.5080261230469,
+     480.7264709472656,
+     411.7920227050781
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Would you like to visit the place where the story happens? Why or why not?",
+   "es": null
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     413.1480407714844,
+     477.0703125,
+     426.4320373535156
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Would this story be different if it happened in your school or neighborhood?",
+   "es": null
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     427.78802490234375,
+     530.8606567382812,
+     441.072021484375
+    ],
+    [
+     108.0,
+     441.468017578125,
+     181.078125,
+     454.75201416015625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Does the story remind you of another book or movie? How are they the same? How are they different?",
+   "es": null
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     469.0680236816406,
+     193.78125,
+     482.3520202636719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.0,
+     480.96,
+     190.8,
+     482.16
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>5. Prediction Questions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     482.7480163574219,
+     529.8795166015625,
+     496.0320129394531
+    ],
+    [
+     72.0,
+     496.66802978515625,
+     540.86865234375,
+     509.9520263671875
+    ],
+    [
+     72.0,
+     510.3480529785156,
+     263.60736083984375,
+     523.6320190429688
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "They encourage your child to think ahead and guess what might happen next in the story. This build curiosity and helps them learn to use clues from the pictures or text. Predicting keeps them actively think while they listen or read!",
+   "es": null
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     537.947998046875,
+     125.00390625,
+     551.2319946289062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     549.84,
+     121.92,
+     551.04
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Examples</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-23",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     552.8280029296875,
+     288.9609680175781,
+     566.1119995117188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What do you think will happen next?",
+   "es": null
+  },
+  {
+   "id": "p2-24",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     567.468017578125,
+     330.9316711425781,
+     580.7520141601562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What do you think the character will do now?",
+   "es": null
+  },
+  {
+   "id": "p2-25",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     582.1080322265625,
+     479.88287353515625,
+     595.3920288085938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What do you think the character will say when they find out what happened?",
+   "es": null
+  },
+  {
+   "id": "p2-26",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     596.7479858398438,
+     337.6348876953125,
+     610.031982421875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "How do you think they will solve the problem?",
+   "es": null
+  },
+  {
+   "id": "p2-27",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     611.3880004882812,
+     372.6036071777344,
+     624.6719970703125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "What do you think will happen at the end of the story?",
+   "es": null
+  },
+  {
+   "id": "p2-28",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     626.0279541015625,
+     373.27728271484375,
+     639.3119506835938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If the story kept going, what would happen tomorrow?",
+   "es": null
+  }
+ ]
+}

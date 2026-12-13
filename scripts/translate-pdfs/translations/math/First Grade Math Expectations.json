@@ -1,0 +1,676 @@
+{
+ "source": "math/First Grade Math Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     219.1640625,
+     117.57266235351562,
+     396.0758361816406,
+     131.9193878173828
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     219.12,
+     130.56,
+     392.88,
+     131.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>First Grade Math Expectations</u></b>",
+   "es": "<b><u>Expectativas de matemáticas en primer grado</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     148.6680145263672,
+     540.860107421875,
+     161.95201110839844
+    ],
+    [
+     72.0,
+     162.3480224609375,
+     156.65040588378906,
+     175.63201904296875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     191.25265502929688,
+     100.154541015625,
+     205.59938049316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     204.24,
+     93.6,
+     205.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": "<b><u>Otoño</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     207.0926513671875,
+     326.39373779296875,
+     221.4393768310547
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can orally count forwards correctly to 20",
+   "es": "Cuenta en voz alta hacia adelante correctamente hasta 20"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     222.93264770507812,
+     391.412841796875,
+     237.2793731689453
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify which set has more with objects up to 10",
+   "es": "Identifica qué grupo tiene más, con objetos hasta 10"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     239.0126495361328,
+     285.9654846191406,
+     253.359375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Is comfortable with teen numbers",
+   "es": "Se siente cómodo con los números del 11 al 19"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     254.8526611328125,
+     433.6310119628906,
+     269.1993713378906
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can add and subtract numbers within 5 using concrete objects",
+   "es": "Suma y resta números hasta 5 usando objetos concretos"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     270.6926574707031,
+     371.912841796875,
+     285.03936767578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Knows the concept of 1 more and 1 less within 10",
+   "es": "Conoce el concepto de 1 más y 1 menos hasta 10"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     286.53265380859375,
+     239.77371215820312,
+     300.8793640136719
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can write numbers to 20",
+   "es": "Escribe los números hasta 20"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     302.3726501464844,
+     411.2174377441406,
+     316.7193603515625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can represent mathematical ideas with pictures or objects",
+   "es": "Representa ideas matemáticas con dibujos u objetos"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     318.212646484375,
+     526.6759033203125,
+     332.5593566894531
+    ],
+    [
+     108.0,
+     333.3326416015625,
+     150.931884765625,
+     347.6793518066406
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Demonstrates an understanding of the concepts of “more than,” “less than,” and “equal”",
+   "es": "Demuestra que entiende los conceptos de “más que”, “menos que” e “igual”"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     349.17266845703125,
+     533.2230834960938,
+     363.5193786621094
+    ],
+    [
+     108.0,
+     364.0526428222656,
+     250.58999633789062,
+     378.39935302734375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can compare, order and describe objects identifying at least 2 attributes (e.g. sort blocks by color and shape)",
+   "es": "Compara, ordena y describe objetos identificando al menos 2 atributos (p. ej., clasifica bloques por color y forma)"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     379.89263916015625,
+     536.7086181640625,
+     394.2393493652344
+    ],
+    [
+     108.0,
+     395.01263427734375,
+     272.57208251953125,
+     409.3593444824219
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can create a pattern using objects (e.g. blue cube, red cube, green cube, blue cube, red cube, etc.)",
+   "es": "Con ayuda, crea un patrón usando objetos (p. ej., cubo azul, cubo rojo, cubo verde, cubo azul, cubo rojo, etc.)"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     410.8526611328125,
+     521.5894775390625,
+     425.1993713378906
+    ],
+    [
+     108.0,
+     425.732666015625,
+     426.0775146484375,
+     440.0793762207031
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can understand vocabulary describing the location and ordinal position (e.g. the red block is on top, who is last in line, etc.)",
+   "es": "Con ayuda, entiende el vocabulario que describe la ubicación y la posición ordinal (p. ej., el bloque rojo está arriba, quién es el último de la fila, etc.)"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     455.7326354980469,
+     112.81175994873047,
+     470.079345703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     468.72,
+     109.68,
+     469.92
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": "<b><u>Primavera</u></b>"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     471.5726623535156,
+     305.09735107421875,
+     485.91937255859375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can accurately count numbers to 100",
+   "es": "Cuenta con precisión hasta 100"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     487.41265869140625,
+     477.6964416503906,
+     501.7593688964844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can count by 10s and understands the meaning of 10 more and 10 less",
+   "es": "Cuenta de 10 en 10 y entiende el significado de 10 más y 10 menos"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     503.252685546875,
+     369.7418212890625,
+     517.5994262695312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can orally count to 120 starting from any number",
+   "es": "Cuenta en voz alta hasta 120 empezando desde cualquier número"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     519.0926513671875,
+     294.6427001953125,
+     533.4393920898438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can write the numbers from 1-100",
+   "es": "Escribe los números del 1 al 100"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     535.172607421875,
+     236.87916564941406,
+     549.5193481445312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Know the partners to 10",
+   "es": "Conoce las parejas que suman 10"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     551.0126342773438,
+     531.4281005859375,
+     565.359375
+    ],
+    [
+     108.0,
+     565.8926391601562,
+     284.54998779296875,
+     580.2393798828125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can add and subtract numbers within 20 using objects, fingers, mental images or drawings to solve word problems",
+   "es": "Suma y resta números hasta 20 usando objetos, los dedos, imágenes mentales o dibujos para resolver problemas verbales"
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     581.732666015625,
+     337.965576171875,
+     596.0794067382812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Understands the meaning of the equals sign",
+   "es": "Entiende el significado del signo igual"
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     597.5726318359375,
+     539.5164184570312,
+     611.9193725585938
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can work with numbers 11-19 to gain foundation for place value (e.g. 12 = 10 +2)",
+   "es": "Trabaja con los números del 11 al 19 para sentar las bases del valor posicional (p. ej., 12 = 10 + 2)"
+  },
+  {
+   "id": "p1-24",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     613.6526489257812,
+     537.1895751953125,
+     627.9993896484375
+    ],
+    [
+     108.0,
+     628.5326538085938,
+     186.33274841308594,
+     642.87939453125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "More comfortable solve one-step word problems involving situations of adding to or taking from",
+   "es": "Tiene más soltura para resolver problemas verbales de un paso que impliquen agregar o quitar"
+  },
+  {
+   "id": "p1-25",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     644.3726806640625,
+     474.0338134765625,
+     658.7194213867188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can classify objects and count the number of objects in each category",
+   "es": "Clasifica objetos y cuenta cuántos hay en cada categoría"
+  },
+  {
+   "id": "p1-26",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     660.212646484375,
+     515.4873657226562,
+     674.5593872070312
+    ],
+    [
+     108.0,
+     675.0926513671875,
+     263.5773620605469,
+     689.4393920898438
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify and describe shapes (squares, circles, triangles, hexagons, cubes, cones, cylinders and spheres)",
+   "es": "Identifica y describe figuras (cuadrados, círculos, triángulos, hexágonos, cubos, conos, cilindros y esferas)"
+  },
+  {
+   "id": "p1-27",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     691.1726684570312,
+     348.5978088378906,
+     705.5194091796875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With support, can represent and interpret data",
+   "es": "Con apoyo, representa e interpreta datos"
+  }
+ ]
+}

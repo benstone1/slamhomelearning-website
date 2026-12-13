@@ -1,0 +1,596 @@
+{
+ "source": "math/Counting Books.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     136.9420928955078,
+     278.4031066894531,
+     152.76625061035156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     150.72,
+     275.52,
+     151.68
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Ways to Use Counting Books at Home</u></b>",
+   "es": "<b><u>Cómo usar libros para contar en casa</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     153.45602416992188,
+     346.64569091796875,
+     168.10801696777344
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ask your child to count all the objects on a page.",
+   "es": "Pida a su hijo que cuente todos los objetos de una página."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     168.57601928710938,
+     491.57733154296875,
+     183.22801208496094
+    ],
+    [
+     108.0,
+     183.2160186767578,
+     425.5128173828125,
+     197.86801147460938
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count the objects together, then ask your child to count backwards. This is an important under-practiced skills that helps build number sense.",
+   "es": "Cuenten los objetos juntos y luego pida a su hijo que cuente hacia atrás. Es una habilidad importante que se practica poco y que ayuda a desarrollar el sentido numérico."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     198.57601928710938,
+     513.8896484375,
+     213.22801208496094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Invite your child to draw their own picture for one of the numbers from the book.",
+   "es": "Invite a su hijo a hacer su propio dibujo para uno de los números del libro."
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     227.902099609375,
+     180.34446716308594,
+     243.72625732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     241.68,
+     177.36,
+     242.64
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Extension Activities</u></b>",
+   "es": "<b><u>Actividades adicionales</u></b>"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     244.41603088378906,
+     520.4100341796875,
+     259.0680236816406
+    ],
+    [
+     108.0,
+     259.0559997558594,
+     321.2099914550781,
+     273.7080078125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Make your own counting book. Choose a theme, such as items you might find at the park, in your home, or at the grocery store.",
+   "es": "Hagan su propio libro para contar. Elijan un tema, como cosas que podrían encontrar en el parque, en su casa o en el supermercado."
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     274.416015625,
+     477.2568054199219,
+     289.0680236816406
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count real objects you see every day such as snacks, toys, or laundry items.",
+   "es": "Cuenten objetos reales que ven todos los días, como meriendas, juguetes o ropa para lavar."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     289.5360107421875,
+     539.7433471679688,
+     304.1880187988281
+    ],
+    [
+     108.0,
+     304.1759948730469,
+     397.6924743652344,
+     318.8280029296875
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Start counting from a number other than one. This helps your child understand number sequences and strengthens flexible thinking with numbers.",
+   "es": "Empiecen a contar desde un número que no sea el uno. Esto ayuda a su hijo a entender las secuencias numéricas y fortalece el pensamiento flexible con los números."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     348.14208984375,
+     221.00123596191406,
+     363.96624755859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     361.92,
+     218.16,
+     362.88
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Counting Book Suggestions</u></b>",
+   "es": "<b><u>Sugerencias de libros para contar</u></b>"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     364.1759948730469,
+     281.7470397949219,
+     378.8280029296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anno’s Counting book by Mitsumasa Anno",
+   "es": "Anno’s Counting Book, de Mitsumasa Anno"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     393.45599365234375,
+     288.1046447753906,
+     408.1080017089844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anno’s Counting House by Mitsumasa Anno",
+   "es": "Anno’s Counting House, de Mitsumasa Anno"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     422.73602294921875,
+     198.67294311523438,
+     437.3880310058594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1-2-3 Peas by Keith Baker",
+   "es": "1-2-3 Peas, de Keith Baker"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     452.0159912109375,
+     230.76473999023438,
+     466.6679992675781
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ten Black Dots by Donald Crews",
+   "es": "Ten Black Dots, de Donald Crews"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     481.2959899902344,
+     310.8388977050781,
+     495.947998046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     494.16,
+     222.48,
+     494.88
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Crayons’ Book of Numbers by Drew Daywalt</u>",
+   "es": "<u>The Crayons’ Book of Numbers, de Drew Daywalt</u>"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     510.57598876953125,
+     262.37017822265625,
+     525.22802734375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Counting Creatures by Julia Donaldson",
+   "es": "Counting Creatures, de Julia Donaldson"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     539.8560180664062,
+     195.30380249023438,
+     554.508056640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "123 Dream by Kim Drans",
+   "es": "123 Dream, de Kim Drans"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     569.135986328125,
+     223.61630249023438,
+     583.7880249023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I Know Numbers by Taro Gomi",
+   "es": "I Know Numbers, de Taro Gomi"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     598.4159545898438,
+     172.35850524902344,
+     613.0679931640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Splash by Ann Jonas",
+   "es": "Splash, de Ann Jonas"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     627.6959838867188,
+     244.18272399902344,
+     642.3480224609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Follow the Line by Laura Ljungkvist",
+   "es": "Follow the Line, de Laura Ljungkvist"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     656.9760131835938,
+     437.7470397949219,
+     671.6280517578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The M&amp;M Counting Book by Barbara Barbieri McGrath ( more challenging)",
+   "es": "The M&amp;M Counting Book, de Barbara Barbieri McGrath (más difícil)"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     686.2559814453125,
+     356.0851135253906,
+     700.9080200195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     699.12,
+     259.68,
+     699.84
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>One Leaf, Two Leaves, Count with Me! by John Micklos Jr.</u>",
+   "es": "<u>One Leaf, Two Leaves, Count with Me!, de John Micklos Jr.</u>"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.09602355957031,
+     270.0575866699219,
+     86.74801635742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Icky Bug Counting Book by Jerry Pallotta",
+   "es": "Icky Bug Counting Book, de Jerry Pallotta"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     101.37602233886719,
+     302.3193664550781,
+     116.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     114.24,
+     233.28,
+     114.96
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>One Fox A Counting Book Thriller by Kate Read</u>",
+   "es": "<u>One Fox: A Counting Book Thriller, de Kate Read</u>"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.65602111816406,
+     237.53233337402344,
+     145.30801391601562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Mouse Count by Ellen Stall Walsh",
+   "es": "Mouse Count, de Ellen Stoll Walsh"
+  }
+ ]
+}

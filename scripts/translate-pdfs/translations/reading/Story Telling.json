@@ -1,0 +1,843 @@
+{
+ "source": "reading/Story Telling.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     270.0660095214844,
+     133.99058532714844,
+     344.56488037109375,
+     149.8147430419922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     270.0,
+     146.88,
+     342.0,
+     147.12
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Story Telling</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     304.6305847167969,
+     159.48635864257812,
+     320.4547424316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     317.52,
+     156.96,
+     317.76
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Family History</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     320.4119873046875,
+     518.5308227539062,
+     335.0639953613281
+    ],
+    [
+     72.0,
+     335.052001953125,
+     245.14295959472656,
+     349.7040100097656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Children love hearing stories about when they were little. They also love hearing stories about you when you were a child!",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     364.3320007324219,
+     169.02389526367188,
+     378.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Choose a Story</b>",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     378.97198486328125,
+     530.4000854492188,
+     393.6239929199219
+    ],
+    [
+     72.0,
+     393.61199951171875,
+     251.41847229003906,
+     408.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Think of a favorite family story. It could be about a special trip, a family tradition or even a moment that didn’t go as planned.",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     422.89202880859375,
+     191.46530151367188,
+     437.5440368652344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Tell the Story Aloud</b>",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     437.5320129394531,
+     525.0455322265625,
+     452.18402099609375
+    ],
+    [
+     72.0,
+     452.1719970703125,
+     175.92623901367188,
+     466.8240051269531
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Share the story with your child. Make sure to use expression and include small details to make it come alive.",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     496.15057373046875,
+     168.77296447753906,
+     511.9747314453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     509.04,
+     166.08,
+     509.28
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Make up Stories</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     511.9320068359375,
+     492.4176330566406,
+     526.583984375
+    ],
+    [
+     72.0,
+     526.5719604492188,
+     143.75827026367188,
+     541.2239379882812
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Storytelling is a wonderful way to boost your child’s listening skills and foster their imagination.",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     555.8519897460938,
+     205.85006713867188,
+     570.5039672851562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Retell a Favorite Story</b>",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     570.4920043945312,
+     506.2177429199219,
+     585.1439819335938
+    ],
+    [
+     72.0,
+     585.1320190429688,
+     410.19000244140625,
+     599.7839965820312
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Choose a story your child already knows and loves. Add a new character, change the ending or make up a new problem for the main character to solve.",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     614.6520385742188,
+     163.02975463867188,
+     629.3040161132812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Use an Object</b>",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     629.2919921875,
+     517.5067749023438,
+     643.9439697265625
+    ],
+    [
+     72.0,
+     643.9320068359375,
+     117.22701263427734,
+     658.583984375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Pick something from your home, a photo, a shell or stuDed animal and make up a story about it.",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     673.2119750976562,
+     164.58250427246094,
+     687.8639526367188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>3. Story Prompts</b>",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     688.5719604492188,
+     366.35015869140625,
+     703.2239379882812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A mystery box arrived at your door. What’s inside?",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     703.9320068359375,
+     435.54937744140625,
+     718.583984375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Your family has shrunk to the size of ants. What do you do ﬁrst?",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     72.73202514648438,
+     386.61767578125,
+     87.38402557373047
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You found a map under your bed. Where does it lead?",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     88.0920181274414,
+     513.3909301757812,
+     102.7440185546875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You woke up this morning and there is a penguin that can talk in your bedroom.",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     103.69202423095703,
+     441.6136779785156,
+     118.34402465820312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You discovered a special door. What happens when you open it?",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     119.0520248413086,
+     379.33441162109375,
+     133.7040252685547
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A friendly dragon asks you for help. What do you do?",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     134.41201782226562,
+     335.5356140136719,
+     149.06402587890625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You wake up and everything is upside down.",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     163.9320068359375,
+     175.2055206298828,
+     178.58401489257812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>4. To Be Continued</b>",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     178.57200622558594,
+     535.2988891601562,
+     193.22401428222656
+    ],
+    [
+     72.0,
+     193.21200561523438,
+     260.37744140625,
+     207.864013671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Tell a story in parts and end each one with a cliDhanger. Continue the story the next day to build excitement and memory skills.",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     238.3905792236328,
+     168.27783203125,
+     254.21473693847656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     251.28,
+     165.6,
+     251.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Extension Ideas</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     254.1719970703125,
+     137.95750427246094,
+     268.8240051269531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. Act It Out</b>",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     268.81201171875,
+     358.3108825683594,
+     283.4640197753906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Turn a story into a short play and act out what happens.",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     298.0920104980469,
+     149.6645050048828,
+     312.7440185546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. Audio Story</b>",
+   "es": null
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     312.73199462890625,
+     536.0448608398438,
+     327.3840026855469
+    ],
+    [
+     72.0,
+     327.37200927734375,
+     206.8285675048828,
+     342.0240173339844
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Record a family member telling the story. This will be a great way to preserve the story and be able to listen to it later.",
+   "es": null
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     356.6520080566406,
+     160.3285675048828,
+     371.30401611328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>3. Write it Down</b>",
+   "es": null
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     371.2919921875,
+     511.9453430175781,
+     385.9440002441406
+    ],
+    [
+     72.0,
+     386.1719970703125,
+     242.88119506835938,
+     400.8240051269531
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After telling the story, write it together. You can write the words, or your child can help sound out and spell a few words.",
+   "es": null
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     415.4520263671875,
+     525.3301391601562,
+     430.1040344238281
+    ],
+    [
+     72.0,
+     430.0920104980469,
+     236.23092651367188,
+     444.7440185546875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Invite your child to draw pictures to go along with the story. If you like to draw, feel free to draw some illustrations as well.",
+   "es": null
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     459.37200927734375,
+     540.8472290039062,
+     474.0240173339844
+    ],
+    [
+     72.0,
+     474.0119934082031,
+     335.9515075683594,
+     488.66400146484375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Keep the story in a folder or a digital folder. Any new stories you share can be added so that you are creating your own Family Story Collection!",
+   "es": null
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     503.2919921875,
+     509.7109069824219,
+     517.9439697265625
+    ],
+    [
+     72.0,
+     517.9320068359375,
+     190.8266143798828,
+     532.583984375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Every few months, go back and read the stories and see how your child’s drawing and storytelling skills grow.",
+   "es": null
+  }
+ ]
+}

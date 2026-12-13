@@ -1,0 +1,682 @@
+{
+ "source": "math/Second Grade Math Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     219.83493041992188,
+     117.468017578125,
+     395.1650390625,
+     130.75201416015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     219.84,
+     129.36,
+     392.16,
+     130.56
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Second Grade Math Expectations</u></b>",
+   "es": "<b><u>Expectativas de matemáticas en segundo grado</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     147.468017578125,
+     540.860107421875,
+     160.75201416015625
+    ],
+    [
+     72.0,
+     161.14801025390625,
+     156.65040588378906,
+     174.4320068359375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     189.94801330566406,
+     97.998046875,
+     203.2320098876953
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     201.84,
+     91.92,
+     203.04
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": "<b><u>Otoño</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     204.82801818847656,
+     349.61712646484375,
+     218.1120147705078
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can orally count to 120 starting from any number",
+   "es": "Cuenta en voz alta hasta 120 empezando desde cualquier número"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     219.468017578125,
+     449.26751708984375,
+     232.75201416015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can count by 10s and understands the meaning of 10 more and 10 less",
+   "es": "Cuenta de 10 en 10 y entiende el significado de 10 más y 10 menos"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     234.10801696777344,
+     280.2950439453125,
+     247.3920135498047
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can write the numbers from 1-100",
+   "es": "Escribe los números del 1 al 100"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     248.7480010986328,
+     226.97459411621094,
+     262.0320129394531
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Know the partners to 10",
+   "es": "Conoce las parejas que suman 10"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     263.3880310058594,
+     498.90948486328125,
+     276.6720275878906
+    ],
+    [
+     108.0,
+     277.0680236816406,
+     270.9784851074219,
+     290.3520202636719
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can add and subtract numbers within 20 using objects, fingers, mental images or drawings to solve word problems",
+   "es": "Suma y resta números hasta 20 usando objetos, los dedos, imágenes mentales o dibujos para resolver problemas verbales"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     291.9480285644531,
+     315.6151123046875,
+     305.2320251464844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Understands the meaning of the equal sign",
+   "es": "Entiende el significado del signo igual"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     306.5880432128906,
+     506.33209228515625,
+     319.8720397949219
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can work with numbers 11-19 to gain foundation for place value (e.g. 12 = 10 +2)",
+   "es": "Trabaja con los números del 11 al 19 para sentar las bases del valor posicional (p. ej., 12 = 10 + 2)"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     321.22802734375,
+     527.2625732421875,
+     334.51202392578125
+    ],
+    [
+     108.0,
+     334.90802001953125,
+     167.32032775878906,
+     348.1920166015625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "More comfortable solving one-step word problems involving situations of adding to or taking from",
+   "es": "Tiene más soltura para resolver problemas verbales de un paso que impliquen agregar o quitar"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     349.54803466796875,
+     445.8866271972656,
+     362.83203125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can classify objects and count the number of objects in each category",
+   "es": "Clasifica objetos y cuenta cuántos hay en cada categoría"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     364.1880187988281,
+     517.5238037109375,
+     377.4720153808594
+    ],
+    [
+     108.0,
+     378.1080322265625,
+     218.296875,
+     391.39202880859375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify and describe shapes (squares, circles, triangles, hexagons, cubes, cones, cylinders and spheres)",
+   "es": "Identifica y describe figuras (cuadrados, círculos, triángulos, hexágonos, cubos, conos, cilindros y esferas)"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     392.7480163574219,
+     330.099609375,
+     406.0320129394531
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "With support, can represent and interpret data",
+   "es": "Con apoyo, representa e interpreta datos"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     420.3480224609375,
+     109.68163299560547,
+     433.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     432.24,
+     106.8,
+     433.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": "<b><u>Primavera</u></b>"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     434.9880065917969,
+     336.32806396484375,
+     448.2720031738281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can count within 1,000, count by 5s, 10s, 100s",
+   "es": "Cuenta hasta 1,000; cuenta de 5 en 5, de 10 en 10 y de 100 en 100"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     449.6280212402344,
+     288.6211242675781,
+     462.9120178222656
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can read and write numbers to 1,000",
+   "es": "Lee y escribe números hasta 1,000"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     464.2680358886719,
+     428.9354248046875,
+     477.5520324707031
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can fluently add and subtract within 1,000 using mental strategies",
+   "es": "Suma y resta con fluidez hasta 1,000 usando estrategias mentales"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     478.90802001953125,
+     534.5564575195312,
+     492.1920166015625
+    ],
+    [
+     108.0,
+     492.5880126953125,
+     275.9649658203125,
+     505.87200927734375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can mentally add 10 or 100 to a given number 100-900, and can mentally subtract 10 or 100 from a given number 100-900",
+   "es": "Suma mentalmente 10 o 100 a un número dado entre 100 y 900, y resta mentalmente 10 o 100 de un número dado entre 100 y 900"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     507.4680480957031,
+     536.4599609375,
+     520.7520141601562
+    ],
+    [
+     108.0,
+     521.14794921875,
+     526.3355712890625,
+     534.4319458007812
+    ],
+    [
+     108.0,
+     534.8280029296875,
+     276.39263916015625,
+     548.1119995117188
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can add and subtract numbers to 1,000 with and without regrouping (e.g. 56 + 33, 104 + 77, 765-21, 846-379, etc.). There is a huge emphasis on using the vertical algorithm as one of the most efficient strategies",
+   "es": "Suma y resta números hasta 1,000 con y sin reagrupación (p. ej., 56 + 33, 104 + 77, 765 − 21, 846 − 379, etc.). Se pone mucho énfasis en usar el algoritmo vertical como una de las estrategias más eficientes"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     549.7080078125,
+     538.8790283203125,
+     562.9920043945312
+    ],
+    [
+     108.0,
+     563.3880004882812,
+     254.3027801513672,
+     576.6719970703125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Growing more comfortable with comparing numbers using &gt;, &lt;, and = symbols to record the results of the comparisons",
+   "es": "Compara números cada vez con más soltura usando los símbolos &gt;, &lt; e = para anotar los resultados"
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     578.2680053710938,
+     513.9429321289062,
+     591.552001953125
+    ],
+    [
+     108.0,
+     591.947998046875,
+     533.11669921875,
+     605.2319946289062
+    ],
+    [
+     108.0,
+     605.6279907226562,
+     338.6308898925781,
+     618.9119873046875
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Can solve one and two-step word problems involving situations of adding to, taking from, putting together, taking apart and comparing with unknowns in all positions using drawing and symbols to help solve the problem",
+   "es": "Resuelve problemas verbales de uno y dos pasos que impliquen agregar, quitar, juntar, separar y comparar, con incógnitas en cualquier posición, usando dibujos y símbolos como ayuda"
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     620.5079956054688,
+     538.4949951171875,
+     633.7919921875
+    ],
+    [
+     108.0,
+     634.18798828125,
+     265.2890319824219,
+     647.4719848632812
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Using repeated addition to find the total number of objects arranged in rectangular arrays in preparation for multiplication",
+   "es": "Usa la suma repetida para hallar el total de objetos organizados en matrices rectangulares, como preparación para la multiplicación"
+  },
+  {
+   "id": "p1-24",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     648.8280029296875,
+     396.86712646484375,
+     662.1119995117188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a picture graph and a bar graph to represent a data set",
+   "es": "Dibuja una pictografía y una gráfica de barras para representar un conjunto de datos"
+  },
+  {
+   "id": "p1-25",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     663.468017578125,
+     520.06787109375,
+     676.7520141601562
+    ],
+    [
+     108.0,
+     677.14794921875,
+     181.96875,
+     690.4319458007812
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Knows how to measure the length of an object and using appropriate tools (e.g. ruler, yardstick, etc.)",
+   "es": "Sabe medir la longitud de un objeto usando las herramientas adecuadas (p. ej., regla, vara de medir, etc.)"
+  },
+  {
+   "id": "p1-26",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     692.0280151367188,
+     447.9141540527344,
+     705.31201171875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Represent whole numbers as lengths from 0 on a number line diagram",
+   "es": "Representa números enteros como longitudes desde el 0 en un diagrama de recta numérica"
+  }
+ ]
+}

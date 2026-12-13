@@ -1,0 +1,966 @@
+{
+ "source": "reading/Sight Word Games.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     256.99798583984375,
+     130.18801879882812,
+     358.00201416015625,
+     143.47201538085938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     257.04,
+     142.08,
+     354.96,
+     143.28
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Sight Word Games</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     157.7880096435547,
+     157.65235900878906,
+     171.07200622558594
+    ],
+    [
+     72.0,
+     171.70802307128906,
+     198.30467224121094,
+     184.9920196533203
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     169.68,
+     154.56,
+     170.88
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 1 – Got It</u></b> <b>Materials: Turtle Cards</b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     206.02801513671875,
+     127.65235900878906,
+     219.31201171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     217.92,
+     124.56,
+     219.12
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     220.18801879882812,
+     503.88287353515625,
+     233.47201538085938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Have your child choose one word from the turtle word pile. That’s your “Got It” word.",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     240.82801818847656,
+     518.1914672851562,
+     254.1120147705078
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Mix up all the turtle word cards and place them face down in a pile between you and your",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     261.4680480957031,
+     101.994140625,
+     274.7520446777344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "child.",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     281.8680114746094,
+     524.8946533203125,
+     295.1520080566406
+    ],
+    [
+     72.0,
+     295.78802490234375,
+     532.5468139648438,
+     309.072021484375
+    ],
+    [
+     72.0,
+     309.7080383300781,
+     170.625,
+     322.9920349121094
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Take turns with your child picking a word and reading it aloud. And just a reminder if your child doesn’t know the word or doesn’t read it quickly, go ahead and tell them the word. That’s part of the learning!",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     330.5880432128906,
+     487.5410461425781,
+     343.8720397949219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. When someone picks the “Got It” word, and reads it correctly, they win that round!",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     351.22802734375,
+     293.2557678222656,
+     364.51202392578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Select a new “Got It” word and play again.",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     385.5480041503906,
+     169.98634338378906,
+     398.8320007324219
+    ],
+    [
+     72.0,
+     399.22802734375,
+     380.3260803222656,
+     412.51202392578125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     397.44,
+     167.04,
+     398.64
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 2 – Popcorn</u></b> <b>Materials: Sicky notes, or cut up pieces of paper, and a pen.</b>",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     426.8280334472656,
+     127.65235900878906,
+     440.1120300292969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     438.72,
+     124.56,
+     439.92
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     440.7480163574219,
+     527.25,
+     454.0320129394531
+    ],
+    [
+     72.0,
+     454.66802978515625,
+     309.9491882324219,
+     467.9520263671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Choose an odd number of turtle words to play with so you will have a winner. Make sure to include any new turtle words you just introduced",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     475.0680236816406,
+     538.8223266601562,
+     488.3520202636719
+    ],
+    [
+     72.0,
+     489.22802734375,
+     294.6093444824219,
+     502.51202392578125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Write each turtle word on a sticky note or a small piece of paper. Then scrunch up each one in a little ball so it looks like a piece of popcorn.",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     509.8680114746094,
+     290.2442321777344,
+     523.1519775390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Place all the paper “popcorn” on the table.",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     530.5079956054688,
+     433.89263916015625,
+     543.7919921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Take turns picking a piece of popcorn, opening it, and reading the word.",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     551.3880004882812,
+     415.5292663574219,
+     564.6719970703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. If the word is read correctly, that player keeps that piece of popcorn.",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     572.0279541015625,
+     476.9239196777344,
+     585.3119506835938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Keep going until all the popcorn is gone. The player with the most popcorn wins.",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     592.66796875,
+     288.9609680175781,
+     605.9519653320312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. Mix up the words and play another round.",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     170.33203125,
+     85.63201904296875
+    ],
+    [
+     72.0,
+     86.02801513671875,
+     237.64451599121094,
+     99.31201934814453
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     84.24,
+     167.28,
+     85.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 3 – Egg Flip</u></b> <b>Materials: turtle words, spatula</b>",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     113.62801361083984,
+     127.65235900878906,
+     126.91201782226562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     125.52,
+     124.56,
+     126.72
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     127.78800964355469,
+     384.5565490722656,
+     141.07200622558594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Choose 5 turtle words and place each word face up on a table.",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     148.4280242919922,
+     450.580078125,
+     161.71202087402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Hand your child the spatula. This is the flopping tool and they are the cook!",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     169.06800842285156,
+     270.62689208984375,
+     182.3520050048828
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Call out one of the words on the table.",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     189.94801330566406,
+     432.97271728515625,
+     203.2320098876953
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Your child looks for the word you said, points to it, and says it out loud.",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     210.5880126953125,
+     372.580078125,
+     223.87200927734375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. If they get it right, they use the spatula to flip the card over.",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     231.22801208496094,
+     348.25775146484375,
+     244.5120086669922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Keep going until all the words have been flipped over.",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     251.6280059814453,
+     535.8926391601562,
+     264.9120178222656
+    ],
+    [
+     72.0,
+     265.54803466796875,
+     211.61134338378906,
+     278.83203125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. Then pick a new set of turtle words. Be sure to include any words your child had trouble with so, they can keep practicing.",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     306.8280334472656,
+     171.99609375,
+     320.1120300292969
+    ],
+    [
+     72.0,
+     320.7480163574219,
+     508.98046875,
+     334.0320129394531
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     318.72,
+     168.96,
+     319.92
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 4 – Oh, Rats</u></b> <b>Materials: turtle word cards and 1-3 additional index cards for the “Oh, Rats! Cards</b>",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     348.3480224609375,
+     127.65235900878906,
+     361.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     360.24,
+     124.56,
+     361.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     362.0280456542969,
+     537.19921875,
+     375.3120422363281
+    ],
+    [
+     72.0,
+     375.9480285644531,
+     524.2265014648438,
+     389.2320251464844
+    ],
+    [
+     72.0,
+     389.8680114746094,
+     194.958984375,
+     403.1520080566406
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. On 1-3 blank index cards, write “Oh, Rats!” These will be the surprise cards during the game. If you think your child might feel frustrated picking an “Oh, Rats!” card, you might start with just one card in the deck.",
+   "es": null
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     410.7480163574219,
+     480.1991882324219,
+     424.0320129394531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Mix the “Oh, Rats” cards with the turtle cards and place them in a pile face down.",
+   "es": null
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     431.1480407714844,
+     316.58209228515625,
+     444.4320373535156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Take turns picking a card and reading the word.",
+   "es": null
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     79.53516387939453,
+     445.54803466796875,
+     312.08209228515625,
+     458.83203125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If a player reads it correctly, they keep the card.",
+   "es": null
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     79.53516387939453,
+     459.9480285644531,
+     458.4491882324219,
+     473.2320251464844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If they don’t know the word or take too long, the word goes back into the pile.",
+   "es": null
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     480.8280334472656,
+     517.8633422851562,
+     494.1120300292969
+    ],
+    [
+     72.0,
+     494.988037109375,
+     306.25775146484375,
+     508.27203369140625
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. When someone picks the “Oh, Rats!” card, they must return one of their turtle word cards back to the pile. They keep the “Oh, Rats! Card.",
+   "es": null
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     515.6279907226562,
+     437.8593444824219,
+     528.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Keep playing until all the turtle word cards have been read and collected.",
+   "es": null
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     536.2680053710938,
+     537.890625,
+     549.552001953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. The player with the most turtle words at the end wins! winner. And if you have a tie, then you",
+   "es": null
+  }
+ ]
+}

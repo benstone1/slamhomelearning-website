@@ -1,0 +1,933 @@
+{
+ "source": "reading/Second Grade Read Aloud Suggestions.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     187.69871520996094,
+     152.54209899902344,
+     427.230224609375,
+     168.3662567138672
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     187.68,
+     166.32,
+     424.32,
+     167.28
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Second Grade Read Aloud Book Sugges3ons</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     199.1020965576172,
+     148.50462341308594,
+     214.92625427246094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     212.88,
+     145.68,
+     213.84
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Picture Books</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     214.89601135253906,
+     238.24716186523438,
+     229.54800415039062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Big Red Lollipop by Rushana Khan",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     244.17601013183594,
+     318.8193664550781,
+     258.8280029296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     257.04,
+     240.48,
+     257.76
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Cloudy with a Chance of Meatballs by Judy Barre&lt;</u>",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     273.45599365234375,
+     192.53233337402344,
+     288.1080017089844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Dog Vs. Cat by Chris Gall",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     302.7359924316406,
+     188.51278686523438,
+     317.38800048828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     315.6,
+     143.04,
+     316.32
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The Empty Pot by Demi</u>",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     332.0159912109375,
+     214.09481811523438,
+     346.6679992675781
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Enemy Pie by Derek Munson",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     361.2960205078125,
+     229.8096466064453,
+     375.9480285644531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "June 29, 1999 by David Wiesner",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     390.57598876953125,
+     171.25106811523438,
+     405.2279968261719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Kevin Henkes Books",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     419.85601806640625,
+     223.4756622314453,
+     434.5080261230469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Maddie’s Fridge by Lois Brandt",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     449.135986328125,
+     312.9189758300781,
+     463.7879943847656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Manic Panic by Richa Jha and Mithila Ananth",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     478.4159851074219,
+     223.36436462402344,
+     493.0679931640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Strega Nona by Tomie DePaola",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     507.69598388671875,
+     230.96981811523438,
+     522.3480224609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Those Shoes by Maribeth Boelts",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     536.9760131835938,
+     229.61045837402344,
+     551.6280517578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Too Many Tamales by Greg Soto",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     583.5821533203125,
+     221.19798278808594,
+     599.4063110351562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     597.36,
+     218.16,
+     598.32
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fairy Tales &amp; Trickster Tales</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     599.3760375976562,
+     340.1299133300781,
+     614.028076171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Anansi and the Talking Melon retold by Eric A. Kimmel",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     628.656005859375,
+     266.09088134765625,
+     643.3080444335938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Jack and the Beanstalk by Paul Galdone",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     657.9359741210938,
+     264.2685546875,
+     672.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Zomo the Rabbit by Gerald McDermo&lt;",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     687.2160034179688,
+     222.49716186523438,
+     701.8680419921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Monkey by Gerald McDermo&lt;",
+   "es": null
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.09602355957031,
+     331.7570495605469,
+     86.74801635742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Hansel and Gretel by Rika Lesser and Paul O. Zelinsky",
+   "es": null
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     101.37602233886719,
+     211.96200561523438,
+     116.02801513671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Rapunzel by Paul O. Zelinsky",
+   "es": null
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.65602111816406,
+     244.7100067138672,
+     145.30801391601562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Tops and Bo&lt;oms by Janet Stevens",
+   "es": null
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     174.62210083007812,
+     153.16380310058594,
+     190.44625854492188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     188.4,
+     150.24,
+     189.36
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Chapter Books</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     190.416015625,
+     219.91903686523438,
+     205.06800842285156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Charlo&lt;e’s Web by E.B. White",
+   "es": null
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     219.69602966308594,
+     272.74127197265625,
+     234.3480224609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Chocolate Touch by Patrick Skene Catling",
+   "es": null
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     249.2160186767578,
+     242.9112091064453,
+     263.8680114746094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Gooseberry Park by Cynthia Rylant",
+   "es": null
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     278.4960021972656,
+     246.66696166992188,
+     293.14801025390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "InvesVGators by John Patrick Green",
+   "es": null
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     307.7760009765625,
+     161.37216186523438,
+     322.4280090332031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     320.64,
+     158.64,
+     321.36
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Keena Ford Books</u>",
+   "es": null
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     337.0559997558594,
+     231.05184936523438,
+     351.7080078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ranger in Time by Kate Messner",
+   "es": null
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     366.33599853515625,
+     248.82913208007812,
+     380.9880065917969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Tale of Desperaux by Kate DiCamillo",
+   "es": null
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     395.6159973144531,
+     333.0400695800781,
+     410.26800537109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     408.48,
+     243.36,
+     409.2
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>The World According to Humphrey by Be&lt;y G. Birney</u>",
+   "es": null
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     424.89599609375,
+     405.3974304199219,
+     439.5480041503906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     437.76,
+     300.96,
+     438.48
+    ]
+   ],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Zoey and Sassafras Dragons and Marshmallows (series) by Asia Citro</u>",
+   "es": null
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     470.0621032714844,
+     131.607177734375,
+     485.8862609863281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     483.84,
+     128.64,
+     484.8
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Nonﬁc3on</u></b>",
+   "es": null
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     485.8559875488281,
+     217.3526153564453,
+     500.50799560546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Giant Pandas by Gail Gibbons",
+   "es": null
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     515.135986328125,
+     244.31736755371094,
+     529.7880249023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The Honey Makers by Gail Gibbons",
+   "es": null
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     544.4159545898438,
+     147.80770874023438,
+     559.0679931640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I Survive Series",
+   "es": null
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     573.6959838867188,
+     249.1982421875,
+     588.3480224609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Iggy Peck Architect by Andrea Beaty",
+   "es": null
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     603.2160034179688,
+     300.3566589355469,
+     617.8680419921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Snowﬂake Bentley by Jacqueline Briggs MarVn",
+   "es": null
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     632.4960327148438,
+     237.73741149902344,
+     647.1480712890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Volcano Rising by Elizabeth Rusch",
+   "es": null
+  }
+ ]
+}

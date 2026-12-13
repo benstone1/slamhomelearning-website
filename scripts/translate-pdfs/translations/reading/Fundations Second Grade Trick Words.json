@@ -1,0 +1,4159 @@
+{
+ "source": "reading/Fundations Second Grade Trick Words.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     728.2869262695312,
+     382.8479919433594,
+     736.1282348632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com",
+   "es": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     493.14117431640625,
+     729.2100219726562,
+     528.1822509765625,
+     735.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "PAGE 1 of 5",
+   "es": "PAGE 1 of 5"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     448.5,
+     33.11189270019531,
+     497.01947021484375,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>Fundations</b>",
+   "es": "<b>Fundations</b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     497.0398864746094,
+     31.275615692138672,
+     570.9724731445312,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>® Second Edition</b>",
+   "es": "<b>® Second Edition</b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     84.44190216064453,
+     220.5150604248047,
+     102.33624267578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 16.02,
+   "color": 0,
+   "align": "left",
+   "en": "<b>SECOND EDITION</b>",
+   "es": "<b>SECOND EDITION</b>"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     114.92157745361328,
+     265.4574890136719,
+     132.81591796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     70.5,
+     133.8,
+     541.5,
+     134.28
+    ]
+   ],
+   "font": "Arial-BoldMT",
+   "size": 16.02,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>LEVEL 2: TRICK WORDS</u></b>",
+   "es": "<b><u>LEVEL 2: TRICK WORDS</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     396.0108642578125,
+     114.92157745361328,
+     518.972412109375,
+     132.81591796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     70.5,
+     133.8,
+     541.5,
+     134.28
+    ]
+   ],
+   "font": "Arial-BoldMT",
+   "size": 16.02,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total Words: 84</u></b>",
+   "es": "<b><u>Total Words: 84</u></b>"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     146.5649871826172,
+     190.40057373046875,
+     157.54498291015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 1: 0 words</i></b>",
+   "es": "<b><i>Unit 1: 0 words</i></b>"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     230.38499450683594,
+     190.40057373046875,
+     241.364990234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 2: 6 words</i></b>",
+   "es": "<b><i>Unit 2: 6 words</i></b>"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     262.7850341796875,
+     161.00048828125,
+     273.7650146484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     180.00030517578125,
+     262.7850341796875,
+     202.88157653808594,
+     273.7650146484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "shall",
+   "es": "shall"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     254.9398956298828,
+     262.7850341796875,
+     274.0999755859375,
+     273.7650146484375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [
+    [
+     254.46,
+     273.96,
+     341.1,
+     274.44
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>full</u>",
+   "es": "<u>full</u>"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     323.99969482421875,
+     262.7850341796875,
+     343.58148193359375,
+     273.7650146484375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     254.46,
+     273.96,
+     341.1,
+     274.44
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>pull</u>",
+   "es": "<u>pull</u>"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     294.405029296875,
+     161.00048828125,
+     305.385009765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     180.00030517578125,
+     294.405029296875,
+     203.54147338867188,
+     305.385009765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "both",
+   "es": "both"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     254.9398956298828,
+     294.405029296875,
+     276.43988037109375,
+     305.385009765625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [
+    [
+     254.46,
+     305.58,
+     345.12,
+     306.06
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>talk</u>",
+   "es": "<u>talk</u>"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     323.99969482421875,
+     294.405029296875,
+     347.6012878417969,
+     305.385009765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     254.46,
+     305.58,
+     345.12,
+     306.06
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>walk</u>",
+   "es": "<u>walk</u>"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     355.785400390625,
+     190.40057373046875,
+     366.765380859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 3: 3 words</i></b>",
+   "es": "<b><i>Unit 3: 3 words</i></b>"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     387.58502197265625,
+     158.5409698486328,
+     398.56500244140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     179.99920654296875,
+     387.58502197265625,
+     218.4764404296875,
+     398.56500244140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "done",
+   "es": "done"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     251.99949645996094,
+     387.58502197265625,
+     277.7004089355469,
+     398.56500244140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "goes",
+   "es": "goes"
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     323.99969482421875,
+     387.58502197265625,
+     353.9015808105469,
+     398.56500244140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "pretty",
+   "es": "pretty"
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     448.0057067871094,
+     190.40057373046875,
+     458.9856872558594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 4: 6 words</i></b>",
+   "es": "<b><i>Unit 4: 6 words</i></b>"
+  },
+  {
+   "id": "p1-24",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     479.8050231933594,
+     161.00048828125,
+     490.7850036621094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p1-25",
+   "page": 1,
+   "lines": [
+    [
+     180.00030517578125,
+     479.8050231933594,
+     218.48081970214844,
+     490.7850036621094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "again",
+   "es": "again"
+  },
+  {
+   "id": "p1-26",
+   "page": 1,
+   "lines": [
+    [
+     252.00059509277344,
+     479.8050231933594,
+     290.48211669921875,
+     490.7850036621094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "please",
+   "es": "please"
+  },
+  {
+   "id": "p1-27",
+   "page": 1,
+   "lines": [
+    [
+     323.99969482421875,
+     479.8050231933594,
+     356.660888671875,
+     490.7850036621094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "animal",
+   "es": "animal"
+  },
+  {
+   "id": "p1-28",
+   "page": 1,
+   "lines": [
+    [
+     118.79889678955078,
+     510.4644775390625,
+     160.9993896484375,
+     521.4444580078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p1-29",
+   "page": 1,
+   "lines": [
+    [
+     179.99920654296875,
+     510.4644775390625,
+     201.86038208007812,
+     521.4444580078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "sure",
+   "es": "sure"
+  },
+  {
+   "id": "p1-30",
+   "page": 1,
+   "lines": [
+    [
+     252.4792938232422,
+     510.4644775390625,
+     273.0195617675781,
+     521.4444580078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     521.64,
+     345.84,
+     522.12
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>use</u>",
+   "es": "<u>use</u>"
+  },
+  {
+   "id": "p1-31",
+   "page": 1,
+   "lines": [
+    [
+     323.99969482421875,
+     510.4644775390625,
+     348.32147216796875,
+     521.4444580078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     521.64,
+     345.84,
+     522.12
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>used</u>",
+   "es": "<u>used</u>"
+  },
+  {
+   "id": "p1-32",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     571.8453979492188,
+     190.40057373046875,
+     582.8253784179688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 5: 6 words</i></b>",
+   "es": "<b><i>Unit 5: 6 words</i></b>"
+  },
+  {
+   "id": "p1-33",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     604.1849975585938,
+     161.00048828125,
+     615.1649780273438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p1-34",
+   "page": 1,
+   "lines": [
+    [
+     180.00030517578125,
+     604.1849975585938,
+     220.94036865234375,
+     615.1649780273438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "against",
+   "es": "against"
+  },
+  {
+   "id": "p1-35",
+   "page": 1,
+   "lines": [
+    [
+     252.4803924560547,
+     604.1849975585938,
+     279.0816650390625,
+     615.1649780273438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     615.36,
+     351.42,
+     615.84
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>knew</u>",
+   "es": "<u>knew</u>"
+  },
+  {
+   "id": "p1-36",
+   "page": 1,
+   "lines": [
+    [
+     326.4602966308594,
+     604.1849975585938,
+     353.9015808105469,
+     615.1649780273438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [
+    [
+     252.0,
+     615.36,
+     351.42,
+     615.84
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>know</u>",
+   "es": "<u>know</u>"
+  },
+  {
+   "id": "p1-37",
+   "page": 1,
+   "lines": [
+    [
+     118.80000305175781,
+     635.2650146484375,
+     161.00048828125,
+     646.2449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p1-38",
+   "page": 1,
+   "lines": [
+    [
+     180.00030517578125,
+     635.2650146484375,
+     220.9403839111328,
+     646.2449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "always",
+   "es": "always"
+  },
+  {
+   "id": "p1-39",
+   "page": 1,
+   "lines": [
+    [
+     251.99949645996094,
+     635.2650146484375,
+     290.4745178222656,
+     646.2449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "often",
+   "es": "often"
+  },
+  {
+   "id": "p1-40",
+   "page": 1,
+   "lines": [
+    [
+     323.99969482421875,
+     635.2650146484375,
+     348.2007751464844,
+     646.2449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "once",
+   "es": "once"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     728.2869262695312,
+     382.8479919433594,
+     736.1282348632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com",
+   "es": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     493.14117431640625,
+     729.2100219726562,
+     528.1822509765625,
+     735.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "PAGE 2 of 5",
+   "es": "PAGE 2 of 5"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     448.5,
+     33.11189270019531,
+     497.01947021484375,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>Fundations</b>",
+   "es": "<b>Fundations</b>"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     497.0398864746094,
+     31.275615692138672,
+     570.9724731445312,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>® Second Edition</b>",
+   "es": "<b>® Second Edition</b>"
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     74.32499694824219,
+     190.40057373046875,
+     85.30500030517578
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 6: 6 words</i></b>",
+   "es": "<b><i>Unit 6: 6 words</i></b>"
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     106.12498474121094,
+     163.51930236816406,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     106.12498474121094,
+     204.02130126953125,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "only",
+   "es": "only"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     252.00059509277344,
+     106.12498474121094,
+     292.9372863769531,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "house",
+   "es": "house"
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     323.99969482421875,
+     106.12498474121094,
+     354.0201721191406,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "move",
+   "es": "move"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     136.2452850341797,
+     161.00048828125,
+     147.22528076171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     136.2452850341797,
+     203.482177734375,
+     147.22528076171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "right",
+   "es": "right"
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     254.46119689941406,
+     136.2452850341797,
+     290.4821472167969,
+     147.22528076171875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "place",
+   "es": "place"
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     326.4613952636719,
+     136.2452850341797,
+     367.88238525390625,
+     147.22528076171875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "together",
+   "es": "together"
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     118.80110168457031,
+     196.66502380371094,
+     190.40167236328125,
+     207.64501953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 7: 9 words</i></b>",
+   "es": "<b><i>Unit 7: 9 words</i></b>"
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     228.4650115966797,
+     163.51930236816406,
+     239.44500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     228.4650115966797,
+     218.48410034179688,
+     239.44500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "eight",
+   "es": "eight"
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     252.00059509277344,
+     228.4650115966797,
+     290.4755554199219,
+     239.44500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "large",
+   "es": "large"
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     324.00079345703125,
+     228.4650115966797,
+     358.5823669433594,
+     239.44500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "change",
+   "es": "change"
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     118.80110168457031,
+     258.64459228515625,
+     161.0015869140625,
+     269.62457275390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     180.00140380859375,
+     258.64459228515625,
+     198.3226776123047,
+     269.62457275390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "city",
+   "es": "city"
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     254.46119689941406,
+     258.64459228515625,
+     290.48114013671875,
+     269.62457275390625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "every",
+   "es": "every"
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     326.4602966308594,
+     258.64459228515625,
+     356.4214782714844,
+     269.62457275390625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "family",
+   "es": "family"
+  },
+  {
+   "id": "p2-23",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     288.7650146484375,
+     161.00048828125,
+     299.7449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 3:",
+   "es": "WEEK 3:"
+  },
+  {
+   "id": "p2-24",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     288.7650146484375,
+     218.47645568847656,
+     299.7449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "night",
+   "es": "night"
+  },
+  {
+   "id": "p2-25",
+   "page": 2,
+   "lines": [
+    [
+     251.99949645996094,
+     288.7650146484375,
+     277.04046630859375,
+     299.7449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "carry",
+   "es": "carry"
+  },
+  {
+   "id": "p2-26",
+   "page": 2,
+   "lines": [
+    [
+     323.99859619140625,
+     288.7650146484375,
+     373.7599792480469,
+     299.7449951171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "something",
+   "es": "something"
+  },
+  {
+   "id": "p2-27",
+   "page": 2,
+   "lines": [
+    [
+     118.79889678955078,
+     339.7649230957031,
+     190.39947509765625,
+     350.7449035644531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 8: 3 words</i></b>",
+   "es": "<b><i>Unit 8: 3 words</i></b>"
+  },
+  {
+   "id": "p2-28",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     371.56500244140625,
+     163.51930236816406,
+     382.54498291015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p2-29",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     371.56500244140625,
+     220.93922424316406,
+     382.54498291015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "world",
+   "es": "world"
+  },
+  {
+   "id": "p2-30",
+   "page": 2,
+   "lines": [
+    [
+     251.99949645996094,
+     371.56500244140625,
+     291.9743347167969,
+     382.54498291015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "answer",
+   "es": "answer"
+  },
+  {
+   "id": "p2-31",
+   "page": 2,
+   "lines": [
+    [
+     323.99859619140625,
+     371.56500244140625,
+     365.7204895019531,
+     382.54498291015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "different",
+   "es": "different"
+  },
+  {
+   "id": "p2-32",
+   "page": 2,
+   "lines": [
+    [
+     118.79889678955078,
+     422.5649108886719,
+     190.39947509765625,
+     433.5448913574219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 9: 6 words</i></b>",
+   "es": "<b><i>Unit 9: 6 words</i></b>"
+  },
+  {
+   "id": "p2-33",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     454.3650207519531,
+     161.00048828125,
+     465.3450012207031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p2-34",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     454.3650207519531,
+     220.93923950195312,
+     465.3450012207031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "picture",
+   "es": "picture"
+  },
+  {
+   "id": "p2-35",
+   "page": 2,
+   "lines": [
+    [
+     252.00059509277344,
+     454.3650207519531,
+     277.3423767089844,
+     465.3450012207031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "learn",
+   "es": "learn"
+  },
+  {
+   "id": "p2-36",
+   "page": 2,
+   "lines": [
+    [
+     324.00079345703125,
+     454.3650207519531,
+     350.54278564453125,
+     465.3450012207031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "earth",
+   "es": "earth"
+  },
+  {
+   "id": "p2-37",
+   "page": 2,
+   "lines": [
+    [
+     118.80110168457031,
+     485.0245056152344,
+     161.0015869140625,
+     496.0044860839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p2-38",
+   "page": 2,
+   "lines": [
+    [
+     180.00140380859375,
+     485.0245056152344,
+     218.48194885253906,
+     496.0044860839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "father",
+   "es": "father"
+  },
+  {
+   "id": "p2-39",
+   "page": 2,
+   "lines": [
+    [
+     252.48150634765625,
+     485.0245056152344,
+     290.482177734375,
+     496.0044860839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     496.2,
+     357.84,
+     496.68
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>brother</u>",
+   "es": "<u>brother</u>"
+  },
+  {
+   "id": "p2-40",
+   "page": 2,
+   "lines": [
+    [
+     324.00189208984375,
+     485.0245056152344,
+     360.3237609863281,
+     496.0044860839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     496.2,
+     357.84,
+     496.68
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>mother</u>",
+   "es": "<u>mother</u>"
+  },
+  {
+   "id": "p2-41",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     546.405029296875,
+     196.0409698486328,
+     557.385009765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 10: 6 words</i></b>",
+   "es": "<b><i>Unit 10: 6 words</i></b>"
+  },
+  {
+   "id": "p2-42",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     578.2048950195312,
+     161.00048828125,
+     589.1848754882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p2-43",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     578.2048950195312,
+     205.94168090820312,
+     589.1848754882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "great",
+   "es": "great"
+  },
+  {
+   "id": "p2-44",
+   "page": 2,
+   "lines": [
+    [
+     252.00059509277344,
+     578.2048950195312,
+     292.9460754394531,
+     589.1848754882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "country",
+   "es": "country"
+  },
+  {
+   "id": "p2-45",
+   "page": 2,
+   "lines": [
+    [
+     324.00079345703125,
+     578.2048950195312,
+     349.88177490234375,
+     589.1848754882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "away",
+   "es": "away"
+  },
+  {
+   "id": "p2-46",
+   "page": 2,
+   "lines": [
+    [
+     118.80000305175781,
+     608.384521484375,
+     161.00048828125,
+     619.364501953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p2-47",
+   "page": 2,
+   "lines": [
+    [
+     180.00030517578125,
+     608.384521484375,
+     221.90109252929688,
+     619.364501953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "America",
+   "es": "America"
+  },
+  {
+   "id": "p2-48",
+   "page": 2,
+   "lines": [
+    [
+     252.00059509277344,
+     608.384521484375,
+     290.4810791015625,
+     619.364501953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "school",
+   "es": "school"
+  },
+  {
+   "id": "p2-49",
+   "page": 2,
+   "lines": [
+    [
+     324.00079345703125,
+     608.384521484375,
+     362.18267822265625,
+     619.364501953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "thought",
+   "es": "thought"
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     728.2869262695312,
+     382.8479919433594,
+     736.1282348632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com",
+   "es": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com"
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     493.14117431640625,
+     729.2100219726562,
+     528.1822509765625,
+     735.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "PAGE 3 of 5",
+   "es": "PAGE 3 of 5"
+  },
+  {
+   "id": "p3-3",
+   "page": 3,
+   "lines": [
+    [
+     448.5,
+     33.11189270019531,
+     497.01947021484375,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>Fundations</b>",
+   "es": "<b>Fundations</b>"
+  },
+  {
+   "id": "p3-4",
+   "page": 3,
+   "lines": [
+    [
+     497.0398864746094,
+     31.275615692138672,
+     570.9724731445312,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>® Second Edition</b>",
+   "es": "<b>® Second Edition</b>"
+  },
+  {
+   "id": "p3-5",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     74.26499938964844,
+     196.0409698486328,
+     85.24500274658203
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 11: 6 words</i></b>",
+   "es": "<b><i>Unit 11: 6 words</i></b>"
+  },
+  {
+   "id": "p3-6",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     106.66502380371094,
+     161.00048828125,
+     117.64502716064453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p3-7",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     106.66502380371094,
+     218.4808349609375,
+     117.64502716064453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "whose",
+   "es": "whose"
+  },
+  {
+   "id": "p3-8",
+   "page": 3,
+   "lines": [
+    [
+     252.4803924560547,
+     106.66502380371094,
+     274.4019775390625,
+     117.64502716064453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     117.84,
+     340.38,
+     118.32
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>won</u>",
+   "es": "<u>won</u>"
+  },
+  {
+   "id": "p3-9",
+   "page": 3,
+   "lines": [
+    [
+     324.00079345703125,
+     106.66502380371094,
+     342.8622741699219,
+     117.64502716064453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     252.0,
+     117.84,
+     340.38,
+     118.32
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>son</u>",
+   "es": "<u>son</u>"
+  },
+  {
+   "id": "p3-10",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     137.74497985839844,
+     161.00048828125,
+     148.7249755859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p3-11",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     137.74497985839844,
+     224.4220733642578,
+     148.7249755859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "breakfast",
+   "es": "breakfast"
+  },
+  {
+   "id": "p3-12",
+   "page": 3,
+   "lines": [
+    [
+     254.46009826660156,
+     137.74497985839844,
+     292.9383544921875,
+     148.7249755859375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "head",
+   "es": "head"
+  },
+  {
+   "id": "p3-13",
+   "page": 3,
+   "lines": [
+    [
+     323.99969482421875,
+     137.74497985839844,
+     351.80108642578125,
+     148.7249755859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "ready",
+   "es": "ready"
+  },
+  {
+   "id": "p3-14",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     198.1645965576172,
+     196.0409698486328,
+     209.14459228515625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 12: 3 words</i></b>",
+   "es": "<b><i>Unit 12: 3 words</i></b>"
+  },
+  {
+   "id": "p3-15",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     229.9650115966797,
+     161.00048828125,
+     240.94500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p3-16",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     229.9650115966797,
+     220.94361877441406,
+     240.94500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "favorite",
+   "es": "favorite"
+  },
+  {
+   "id": "p3-17",
+   "page": 3,
+   "lines": [
+    [
+     251.99949645996094,
+     229.9650115966797,
+     276.5606689453125,
+     240.94500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "early",
+   "es": "early"
+  },
+  {
+   "id": "p3-18",
+   "page": 3,
+   "lines": [
+    [
+     323.99859619140625,
+     229.9650115966797,
+     353.47998046875,
+     240.94500732421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "ocean",
+   "es": "ocean"
+  },
+  {
+   "id": "p3-19",
+   "page": 3,
+   "lines": [
+    [
+     118.79889678955078,
+     290.3846130371094,
+     196.0398712158203,
+     301.3645935058594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 13: 6 words</i></b>",
+   "es": "<b><i>Unit 13: 6 words</i></b>"
+  },
+  {
+   "id": "p3-20",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     322.1850280761719,
+     161.00048828125,
+     333.1650085449219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p3-21",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     322.1850280761719,
+     221.96038818359375,
+     333.1650085449219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "Monday",
+   "es": "Monday"
+  },
+  {
+   "id": "p3-22",
+   "page": 3,
+   "lines": [
+    [
+     252.00059509277344,
+     322.1850280761719,
+     291.4418640136719,
+     333.1650085449219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "Tuesday",
+   "es": "Tuesday"
+  },
+  {
+   "id": "p3-23",
+   "page": 3,
+   "lines": [
+    [
+     324.00079345703125,
+     322.1850280761719,
+     355.3421630859375,
+     333.1650085449219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "cousin",
+   "es": "cousin"
+  },
+  {
+   "id": "p3-24",
+   "page": 3,
+   "lines": [
+    [
+     118.80110168457031,
+     352.3646240234375,
+     161.0015869140625,
+     363.3446044921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p3-25",
+   "page": 3,
+   "lines": [
+    [
+     180.00140380859375,
+     352.3646240234375,
+     200.60317993164062,
+     363.3446044921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "lose",
+   "es": "lose"
+  },
+  {
+   "id": "p3-26",
+   "page": 3,
+   "lines": [
+    [
+     254.46119689941406,
+     352.3646240234375,
+     307.3365478515625,
+     363.3446044921875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "tomorrow",
+   "es": "tomorrow"
+  },
+  {
+   "id": "p3-27",
+   "page": 3,
+   "lines": [
+    [
+     324.00079345703125,
+     352.3646240234375,
+     366.62188720703125,
+     363.3446044921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "beautiful",
+   "es": "beautiful"
+  },
+  {
+   "id": "p3-28",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     412.7250061035156,
+     196.0409698486328,
+     423.7049865722656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 14: 6 words</i></b>",
+   "es": "<b><i>Unit 14: 6 words</i></b>"
+  },
+  {
+   "id": "p3-29",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     444.5250244140625,
+     161.00048828125,
+     455.5050048828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p3-30",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     444.5250244140625,
+     235.1023712158203,
+     455.5050048828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "Wednesday",
+   "es": "Wednesday"
+  },
+  {
+   "id": "p3-31",
+   "page": 3,
+   "lines": [
+    [
+     252.00059509277344,
+     444.5250244140625,
+     298.040771484375,
+     455.5050048828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "Thursday",
+   "es": "Thursday"
+  },
+  {
+   "id": "p3-32",
+   "page": 3,
+   "lines": [
+    [
+     324.00079345703125,
+     444.5250244140625,
+     366.14208984375,
+     455.5050048828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "Saturday",
+   "es": "Saturday"
+  },
+  {
+   "id": "p3-33",
+   "page": 3,
+   "lines": [
+    [
+     118.80110168457031,
+     475.24481201171875,
+     161.0015869140625,
+     486.22479248046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p3-34",
+   "page": 3,
+   "lines": [
+    [
+     180.481201171875,
+     475.24481201171875,
+     218.48191833496094,
+     486.22479248046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     180.0,
+     486.42,
+     288.3,
+     486.9
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>bought</u>",
+   "es": "<u>bought</u>"
+  },
+  {
+   "id": "p3-35",
+   "page": 3,
+   "lines": [
+    [
+     252.00169372558594,
+     475.24481201171875,
+     290.7830810546875,
+     486.22479248046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     180.0,
+     486.42,
+     288.3,
+     486.9
+    ]
+   ],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<u>brought</u>",
+   "es": "<u>brought</u>"
+  },
+  {
+   "id": "p3-36",
+   "page": 3,
+   "lines": [
+    [
+     324.00189208984375,
+     475.24481201171875,
+     350.36376953125,
+     486.22479248046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "piece",
+   "es": "piece"
+  },
+  {
+   "id": "p3-37",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     536.56494140625,
+     196.0409698486328,
+     547.544921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 15: 6 words</i></b>",
+   "es": "<b><i>Unit 15: 6 words</i></b>"
+  },
+  {
+   "id": "p3-38",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     568.4249267578125,
+     161.00048828125,
+     579.4049072265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p3-39",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     568.4249267578125,
+     218.4808349609375,
+     579.4049072265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "January",
+   "es": "January"
+  },
+  {
+   "id": "p3-40",
+   "page": 3,
+   "lines": [
+    [
+     252.00059509277344,
+     568.4249267578125,
+     299.47918701171875,
+     579.4049072265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "February",
+   "es": "February"
+  },
+  {
+   "id": "p3-41",
+   "page": 3,
+   "lines": [
+    [
+     323.99969482421875,
+     568.4249267578125,
+     343.28167724609375,
+     579.4049072265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "July",
+   "es": "July"
+  },
+  {
+   "id": "p3-42",
+   "page": 3,
+   "lines": [
+    [
+     118.80000305175781,
+     598.5452270507812,
+     161.00048828125,
+     609.5252075195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 2:",
+   "es": "WEEK 2:"
+  },
+  {
+   "id": "p3-43",
+   "page": 3,
+   "lines": [
+    [
+     180.00030517578125,
+     598.5452270507812,
+     218.4808349609375,
+     609.5252075195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "enough",
+   "es": "enough"
+  },
+  {
+   "id": "p3-44",
+   "page": 3,
+   "lines": [
+    [
+     252.00059509277344,
+     598.5452270507812,
+     290.4833068847656,
+     609.5252075195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "special",
+   "es": "special"
+  },
+  {
+   "id": "p3-45",
+   "page": 3,
+   "lines": [
+    [
+     324.00079345703125,
+     598.5452270507812,
+     372.7421875,
+     609.5252075195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "December",
+   "es": "December"
+  },
+  {
+   "id": "p4-1",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     728.2869262695312,
+     382.8479919433594,
+     736.1282348632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com",
+   "es": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com"
+  },
+  {
+   "id": "p4-2",
+   "page": 4,
+   "lines": [
+    [
+     493.14117431640625,
+     729.2100219726562,
+     528.1822509765625,
+     735.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "PAGE 4 of 5",
+   "es": "PAGE 4 of 5"
+  },
+  {
+   "id": "p4-3",
+   "page": 4,
+   "lines": [
+    [
+     448.5,
+     33.11189270019531,
+     497.01947021484375,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>Fundations</b>",
+   "es": "<b>Fundations</b>"
+  },
+  {
+   "id": "p4-4",
+   "page": 4,
+   "lines": [
+    [
+     497.0398864746094,
+     31.275615692138672,
+     570.9724731445312,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>® Second Edition</b>",
+   "es": "<b>® Second Edition</b>"
+  },
+  {
+   "id": "p4-5",
+   "page": 4,
+   "lines": [
+    [
+     118.80000305175781,
+     74.26499938964844,
+     196.0409698486328,
+     85.24500274658203
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 16: 3 words</i></b>",
+   "es": "<b><i>Unit 16: 3 words</i></b>"
+  },
+  {
+   "id": "p4-6",
+   "page": 4,
+   "lines": [
+    [
+     118.80000305175781,
+     106.12498474121094,
+     161.00048828125,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p4-7",
+   "page": 4,
+   "lines": [
+    [
+     180.00030517578125,
+     106.12498474121094,
+     218.48081970214844,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "August",
+   "es": "August"
+  },
+  {
+   "id": "p4-8",
+   "page": 4,
+   "lines": [
+    [
+     252.00059509277344,
+     106.12498474121094,
+     279.0223693847656,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "laugh",
+   "es": "laugh"
+  },
+  {
+   "id": "p4-9",
+   "page": 4,
+   "lines": [
+    [
+     324.00079345703125,
+     106.12498474121094,
+     367.2828674316406,
+     117.10498809814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "daughter",
+   "es": "daughter"
+  },
+  {
+   "id": "p4-10",
+   "page": 4,
+   "lines": [
+    [
+     118.80110168457031,
+     157.1249237060547,
+     196.0420684814453,
+     168.10491943359375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri-BoldItalic",
+   "size": 10.98,
+   "color": 5210813,
+   "align": "left",
+   "en": "<b><i>Unit 17: 3 words</i></b>",
+   "es": "<b><i>Unit 17: 3 words</i></b>"
+  },
+  {
+   "id": "p4-11",
+   "page": 4,
+   "lines": [
+    [
+     118.80000305175781,
+     188.9249725341797,
+     161.00048828125,
+     199.90496826171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "WEEK 1:",
+   "es": "WEEK 1:"
+  },
+  {
+   "id": "p4-12",
+   "page": 4,
+   "lines": [
+    [
+     180.00030517578125,
+     188.9249725341797,
+     218.4807891845703,
+     199.90496826171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "trouble",
+   "es": "trouble"
+  },
+  {
+   "id": "p4-13",
+   "page": 4,
+   "lines": [
+    [
+     251.99949645996094,
+     188.9249725341797,
+     290.4799499511719,
+     199.90496826171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "couple",
+   "es": "couple"
+  },
+  {
+   "id": "p4-14",
+   "page": 4,
+   "lines": [
+    [
+     323.99859619140625,
+     188.9249725341797,
+     354.0201721191406,
+     199.90496826171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "young",
+   "es": "young"
+  },
+  {
+   "id": "p5-1",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     728.2869262695312,
+     382.8479919433594,
+     736.1282348632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com",
+   "es": "© 2012 WILSON LANGUAGE TRAINING. ALL RIGHTS RESERVED. (091112) | www.wilsonlanguage.com"
+  },
+  {
+   "id": "p5-2",
+   "page": 5,
+   "lines": [
+    [
+     493.14117431640625,
+     729.2100219726562,
+     528.1822509765625,
+     735.9119873046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "ArialMT",
+   "size": 6.0,
+   "color": 0,
+   "align": "left",
+   "en": "PAGE 5 of 5",
+   "es": "PAGE 5 of 5"
+  },
+  {
+   "id": "p5-3",
+   "page": 5,
+   "lines": [
+    [
+     448.5,
+     33.11189270019531,
+     497.01947021484375,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>Fundations</b>",
+   "es": "<b>Fundations</b>"
+  },
+  {
+   "id": "p5-4",
+   "page": 5,
+   "lines": [
+    [
+     497.0398864746094,
+     31.275615692138672,
+     570.9724731445312,
+     44.30423355102539
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Arial-BoldMT",
+   "size": 9.51,
+   "color": 16777215,
+   "align": "left",
+   "en": "<b>® Second Edition</b>",
+   "es": "<b>® Second Edition</b>"
+  },
+  {
+   "id": "p5-5",
+   "page": 5,
+   "lines": [
+    [
+     72.0,
+     74.20500183105469,
+     153.26077270507812,
+     85.18500518798828
+    ],
+    [
+     71.9989013671875,
+     89.68461608886719,
+     290.47784423828125,
+     100.66461944580078
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     70.5,
+     103.92,
+     541.5,
+     104.4
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<b>SECOND EDITION</b> <b><u>LEVEL 2: TRICK WORDS (in alphabetical order)</u></b>",
+   "es": "<b>SECOND EDITION</b> <b><u>LEVEL 2: TRICK WORDS (in alphabetical order)</u></b>"
+  },
+  {
+   "id": "p5-6",
+   "page": 5,
+   "lines": [
+    [
+     431.99688720703125,
+     89.68461608886719,
+     509.4772033691406,
+     100.66461944580078
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     70.5,
+     103.92,
+     541.5,
+     104.4
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 10.98,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Total Words: 84</u></b>",
+   "es": "<b><u>Total Words: 84</u></b>"
+  },
+  {
+   "id": "p5-7",
+   "page": 5,
+   "lines": [
+    [
+     90.0,
+     121.44000244140625,
+     121.63079833984375,
+     133.44000244140625
+    ],
+    [
+     90.0,
+     136.08001708984375,
+     130.33079528808594,
+     148.08001708984375
+    ],
+    [
+     90.0,
+     150.719970703125,
+     128.35079956054688,
+     162.719970703125
+    ],
+    [
+     90.0,
+     165.3599853515625,
+     135.67080688476562,
+     177.3599853515625
+    ],
+    [
+     90.0,
+     180.0,
+     125.59199523925781,
+     192.0
+    ],
+    [
+     90.0,
+     194.70001220703125,
+     130.8708038330078,
+     206.70001220703125
+    ],
+    [
+     90.0,
+     209.34002685546875,
+     132.06961059570312,
+     221.34002685546875
+    ],
+    [
+     90.0,
+     223.97998046875,
+     118.21199798583984,
+     235.97998046875
+    ],
+    [
+     90.0,
+     238.6199951171875,
+     136.5120086669922,
+     250.6199951171875
+    ],
+    [
+     90.0,
+     253.260009765625,
+     115.69200134277344,
+     265.260009765625
+    ],
+    [
+     90.0,
+     267.9000244140625,
+     130.33079528808594,
+     279.9000244140625
+    ],
+    [
+     90.0,
+     282.5400085449219,
+     143.88958740234375,
+     294.5400085449219
+    ],
+    [
+     90.0,
+     297.239990234375,
+     132.73080444335938,
+     309.239990234375
+    ],
+    [
+     90.0,
+     311.8800048828125,
+     139.92962646484375,
+     323.8800048828125
+    ],
+    [
+     90.0,
+     326.5199890136719,
+     120.07080078125,
+     338.5199890136719
+    ],
+    [
+     90.0,
+     341.1600036621094,
+     127.75199890136719,
+     353.1600036621094
+    ],
+    [
+     90.0,
+     355.79998779296875,
+     112.6907958984375,
+     367.79998779296875
+    ],
+    [
+     90.0,
+     370.44000244140625,
+     133.09080505371094,
+     382.44000244140625
+    ],
+    [
+     90.0,
+     385.0799865722656,
+     128.17080688476562,
+     397.0799865722656
+    ],
+    [
+     90.0,
+     399.7799987792969,
+     124.1520004272461,
+     411.7799987792969
+    ],
+    [
+     90.0,
+     414.4200134277344,
+     137.17201232910156,
+     426.4200134277344
+    ],
+    [
+     90.0,
+     429.05999755859375,
+     143.17201232910156,
+     441.05999755859375
+    ],
+    [
+     90.0,
+     443.70001220703125,
+     135.552001953125,
+     455.70001220703125
+    ],
+    [
+     90.0,
+     458.3399963378906,
+     120.31079864501953,
+     470.3399963378906
+    ],
+    [
+     90.0,
+     472.9800109863281,
+     119.53079986572266,
+     484.9800109863281
+    ],
+    [
+     90.0,
+     487.6199951171875,
+     118.93199920654297,
+     499.6199951171875
+    ],
+    [
+     90.0,
+     502.32000732421875,
+     120.13079833984375,
+     514.3200073242188
+    ],
+    [
+     90.0,
+     516.9599609375,
+     132.31080627441406,
+     528.9599609375
+    ],
+    [
+     90.0,
+     531.5999755859375,
+     122.41079711914062,
+     543.5999755859375
+    ],
+    [
+     90.0,
+     546.239990234375,
+     122.6520004272461,
+     558.239990234375
+    ],
+    [
+     90.0,
+     560.8800048828125,
+     125.29080200195312,
+     572.8800048828125
+    ],
+    [
+     90.0,
+     575.52001953125,
+     133.5108184814453,
+     587.52001953125
+    ],
+    [
+     90.0,
+     590.1600341796875,
+     141.78961181640625,
+     602.1600341796875
+    ],
+    [
+     90.0,
+     604.8599853515625,
+     110.89080047607422,
+     616.8599853515625
+    ],
+    [
+     90.0,
+     619.5,
+     118.0907974243164,
+     631.5
+    ],
+    [
+     90.0,
+     634.1400146484375,
+     120.9708023071289,
+     646.1400146484375
+    ],
+    [
+     90.0,
+     648.780029296875,
+     119.77079772949219,
+     660.780029296875
+    ],
+    [
+     90.0,
+     663.4199829101562,
+     125.05079650878906,
+     675.4199829101562
+    ],
+    [
+     90.0,
+     678.0599975585938,
+     132.97080993652344,
+     690.0599975585938
+    ],
+    [
+     90.0,
+     692.7000122070312,
+     111.01200103759766,
+     704.7000122070312
+    ],
+    [
+     90.0,
+     707.3399658203125,
+     121.75079345703125,
+     719.3399658203125
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "again against always America animal answer August away beautiful both bought breakfast brother brought carry change city country couple cousin daughter December different done early earth eight enough every family father favorite February full goes great head house January July knew",
+   "es": "again against always America animal answer August away beautiful both bought breakfast brother brought carry change city country couple cousin daughter December different done early earth eight enough every family father favorite February full goes great head house January July knew"
+  },
+  {
+   "id": "p5-8",
+   "page": 5,
+   "lines": [
+    [
+     246.0,
+     121.44000244140625,
+     275.3520202636719,
+     133.44000244140625
+    ],
+    [
+     246.0,
+     136.08001708984375,
+     275.7107849121094,
+     148.08001708984375
+    ],
+    [
+     246.0,
+     150.719970703125,
+     280.8695983886719,
+     162.719970703125
+    ],
+    [
+     246.0,
+     165.3599853515625,
+     276.37078857421875,
+     177.3599853515625
+    ],
+    [
+     246.0,
+     180.0,
+     271.1520080566406,
+     192.0
+    ],
+    [
+     246.0,
+     194.70001220703125,
+     291.7908020019531,
+     206.70001220703125
+    ],
+    [
+     246.0,
+     209.34002685546875,
+     285.13201904296875,
+     221.34002685546875
+    ],
+    [
+     246.0,
+     223.97998046875,
+     278.7107849121094,
+     235.97998046875
+    ],
+    [
+     246.0,
+     238.6199951171875,
+     276.4307861328125,
+     250.6199951171875
+    ],
+    [
+     246.0,
+     253.2598876953125,
+     278.11199951171875,
+     265.2598876953125
+    ],
+    [
+     246.0,
+     267.89990234375,
+     277.6907958984375,
+     279.89990234375
+    ],
+    [
+     246.0,
+     282.5398864746094,
+     272.4120178222656,
+     294.5398864746094
+    ],
+    [
+     246.0,
+     297.2398986816406,
+     272.2308044433594,
+     309.2398986816406
+    ],
+    [
+     246.0,
+     311.8799133300781,
+     286.0307922363281,
+     323.8799133300781
+    ],
+    [
+     246.0,
+     326.5198974609375,
+     274.81201171875,
+     338.5198974609375
+    ],
+    [
+     246.0,
+     341.159912109375,
+     277.27081298828125,
+     353.159912109375
+    ],
+    [
+     246.0,
+     355.7998962402344,
+     282.8507995605469,
+     367.7998962402344
+    ],
+    [
+     246.0,
+     370.4399108886719,
+     278.6520080566406,
+     382.4399108886719
+    ],
+    [
+     246.0,
+     385.07989501953125,
+     266.8320007324219,
+     397.07989501953125
+    ],
+    [
+     246.0,
+     399.7799072265625,
+     276.37200927734375,
+     411.7799072265625
+    ],
+    [
+     246.0,
+     414.4198913574219,
+     274.330810546875,
+     426.4198913574219
+    ],
+    [
+     246.0,
+     429.0599060058594,
+     291.9720153808594,
+     441.0599060058594
+    ],
+    [
+     246.0,
+     443.69989013671875,
+     282.9107971191406,
+     455.69989013671875
+    ],
+    [
+     246.0,
+     458.33990478515625,
+     273.6708068847656,
+     470.33990478515625
+    ],
+    [
+     246.0,
+     472.9798889160156,
+     300.31201171875,
+     484.9798889160156
+    ],
+    [
+     246.0,
+     487.6199035644531,
+     266.052001953125,
+     499.6199035644531
+    ],
+    [
+     246.0,
+     502.31988525390625,
+     284.7107849121094,
+     514.3198852539062
+    ],
+    [
+     246.0,
+     516.9598999023438,
+     272.5907897949219,
+     528.9598999023438
+    ],
+    [
+     246.0,
+     531.5999145507812,
+     269.4107971191406,
+     543.5999145507812
+    ],
+    [
+     246.0,
+     546.2398681640625,
+     287.6520080566406,
+     558.2398681640625
+    ],
+    [
+     246.0,
+     560.8798828125,
+     296.2308044433594,
+     572.8798828125
+    ],
+    [
+     246.0,
+     575.5198974609375,
+     291.13201904296875,
+     587.5198974609375
+    ],
+    [
+     246.0,
+     590.159912109375,
+     303.6695861816406,
+     602.159912109375
+    ],
+    [
+     246.0,
+     604.85986328125,
+     287.2908020019531,
+     616.85986328125
+    ],
+    [
+     246.0,
+     619.4998779296875,
+     291.7308044433594,
+     631.4998779296875
+    ],
+    [
+     246.0,
+     634.139892578125,
+     268.39080810546875,
+     646.139892578125
+    ],
+    [
+     246.0,
+     648.7799072265625,
+     271.99200439453125,
+     660.7799072265625
+    ],
+    [
+     246.0,
+     663.419921875,
+     271.2720031738281,
+     675.419921875
+    ],
+    [
+     246.0,
+     678.0598754882812,
+     311.52960205078125,
+     690.0598754882812
+    ],
+    [
+     246.0,
+     692.6998901367188,
+     283.2707824707031,
+     704.6998901367188
+    ],
+    [
+     246.0,
+     707.3399047851562,
+     272.6507873535156,
+     719.3399047851562
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "know large laugh learn lose Monday mother move night ocean often once only picture piece place please pretty pull ready right Saturday school shall something son special sure talk thought Thursday together tomorrow trouble Tuesday use used walk Wednesday whose won",
+   "es": "know large laugh learn lose Monday mother move night ocean often once only picture piece place please pretty pull ready right Saturday school shall something son special sure talk thought Thursday together tomorrow trouble Tuesday use used walk Wednesday whose won"
+  },
+  {
+   "id": "p5-9",
+   "page": 5,
+   "lines": [
+    [
+     402.0,
+     121.43988037109375,
+     435.5508117675781,
+     133.43988037109375
+    ],
+    [
+     402.0,
+     136.07989501953125,
+     434.7120056152344,
+     148.07989501953125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "world young",
+   "es": "world young"
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "source": "reading/Kindergarten Reading Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     198.27931213378906,
+     134.95729064941406,
+     417.2006530761719,
+     150.36672973632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     198.24,
+     148.8,
+     413.76,
+     150.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Kindergarten Reading Expectations</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     167.11729431152344,
+     532.4706420898438,
+     182.5267333984375
+    ],
+    [
+     72.0,
+     183.19729614257812,
+     257.4321594238281,
+     198.6067352294922
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": null
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     231.6772918701172,
+     102.31106567382812,
+     247.08673095703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     245.52,
+     95.28,
+     246.96
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     248.95729064941406,
+     350.9702453613281,
+     264.3667297363281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can listen attentively when hearing a story",
+   "es": null
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     265.997314453125,
+     254.95269775390625,
+     281.40673828125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can follow 1-2 directions",
+   "es": null
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     283.03729248046875,
+     532.7552490234375,
+     298.44671630859375
+    ],
+    [
+     108.0,
+     299.1173095703125,
+     183.79052734375,
+     314.5267333984375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can interact with a book (knows where the first page is, words go from left to right, etc.)",
+   "es": null
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     316.3973083496094,
+     535.1104736328125,
+     331.8067321777344
+    ],
+    [
+     108.0,
+     332.2373046875,
+     167.84912109375,
+     347.646728515625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can recognize some letters, especially the letter names of the letters in their first name",
+   "es": null
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     349.5173034667969,
+     535.3455810546875,
+     364.9267272949219
+    ],
+    [
+     108.0,
+     365.3572998046875,
+     173.29736328125,
+     380.7667236328125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Knows all of the letter/sound matches taught at this point in their classroom (e.g. h, /h/)",
+   "es": null
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     382.6372985839844,
+     450.9117431640625,
+     398.0467224121094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can begin to isolate the first sound in a word (e.g. mat - /m/)",
+   "es": null
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     430.8773193359375,
+     115.9419174194336,
+     446.2867431640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     444.72,
+     112.56,
+     446.16
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": null
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     448.15728759765625,
+     476.4712829589844,
+     463.56671142578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can recognize all uppercase and lowercase letters of the alphabet",
+   "es": null
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     465.1972961425781,
+     401.91839599609375,
+     480.6067199707031
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can isolate the first sound in a word (e.g. mat - /m/)",
+   "es": null
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     482.2373046875,
+     387.1528625488281,
+     497.646728515625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can isolate the last sound in a word (e.g. top - /p/",
+   "es": null
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     499.5173034667969,
+     502.04449462890625,
+     514.9267578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can isolate the middle sound in a word (e.g. win - /ï/)",
+   "es": null
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     516.5573120117188,
+     523.8367919921875,
+     531.9667358398438
+    ],
+    [
+     108.0,
+     532.3973388671875,
+     194.79638671875,
+     547.8067626953125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can blend sounds (phonemes) in one-syllable words (e.g. cat = /k/ /a/ /t/)",
+   "es": null
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     549.6773071289062,
+     544.65283203125,
+     565.0867309570312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can read some CVC words with short vowel sounds (bat, him, pen, rug, job)",
+   "es": null
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     566.71728515625,
+     517.2817993164062,
+     582.126708984375
+    ],
+    [
+     108.0,
+     582.7973022460938,
+     135.95948791503906,
+     598.2067260742188
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can read Kindergarten high frequency words by sight (e.g. I, a, the, and, etc.)",
+   "es": null
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     600.0772705078125,
+     308.5670471191406,
+     615.4866943359375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Can correctly write their first name",
+   "es": null
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     617.1173095703125,
+     529.5380859375,
+     632.5267333984375
+    ],
+    [
+     108.0,
+     632.957275390625,
+     329.95654296875,
+     648.36669921875
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "Using their knowledge of letter/sound correspondence when writing (e.g. I can laugh might be written as “i cn lf”)",
+   "es": null
+  }
+ ]
+}

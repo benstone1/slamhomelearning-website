@@ -1,0 +1,1217 @@
+{
+ "source": "math/Yahtzee Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     268.5146484375,
+     119.14802551269531,
+     346.4853515625,
+     132.43202209472656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     268.56,
+     131.04,
+     343.44,
+     132.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Yahtzee Game</u></b>",
+   "es": "<b><u>Juego de Yahtzee</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     146.74801635742188,
+     124.31251525878906,
+     160.03201293945312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     158.64,
+     121.2,
+     159.84
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     160.4280242919922,
+     531.8445434570312,
+     173.71202087402344
+    ],
+    [
+     72.0,
+     174.3480224609375,
+     518.5780639648438,
+     187.63201904296875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Players roll dice to see how many matching numbers they can collect in each round. This game helps children strengthen their number sense, counting, and addition skills while having fun.",
+   "es": "Los jugadores lanzan dados para ver cuántos números iguales pueden juntar en cada ronda. Este juego ayuda a los niños a fortalecer el sentido numérico, el conteo y la suma mientras se divierten."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     201.94801330566406,
+     167.666015625,
+     215.2320098876953
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     213.84,
+     164.64,
+     215.04
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     215.6280059814453,
+     119.32032012939453,
+     228.91200256347656
+    ],
+    [
+     72.0,
+     229.5480194091797,
+     358.5760803222656,
+     242.83201599121094
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Five dice Yahtzee Game Scorecard (PDF to download from website)",
+   "es": "Cinco dados Hoja de puntos de Yahtzee (PDF para descargar del sitio web)"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     257.1480407714844,
+     127.65235900878906,
+     270.4320373535156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     269.04,
+     124.56,
+     270.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     270.8280334472656,
+     416.57232666015625,
+     284.1120300292969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Each player rolls one die. The player with the highest roll goes first.",
+   "es": "1. Cada jugador lanza un dado. Empieza el jugador con el número más alto."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     298.42803955078125,
+     361.24224853515625,
+     311.7120361328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. On their turn, a player takes all five dice and rolls them.",
+   "es": "2. En su turno, el jugador toma los cinco dados y los lanza."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     326.9880065917969,
+     532.5360107421875,
+     340.2720031738281
+    ],
+    [
+     108.0,
+     340.90802001953125,
+     280.9451904296875,
+     354.1920166015625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A player can roll some, or all the dice, up to two more times, setting aside any dice they want to keep and rerolling the rest.",
+   "es": "El jugador puede volver a lanzar algunos dados, o todos, hasta dos veces más, apartando los que quiera conservar y lanzando de nuevo los demás."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     369.22802734375,
+     521.5064697265625,
+     382.51202392578125
+    ],
+    [
+     108.0,
+     383.1480407714844,
+     332.9414367675781,
+     396.4320373535156
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Once a player decides on a category (for example, Threes or Sixes), they try to roll as many dice as possible that match that number.",
+   "es": "Cuando el jugador elige una categoría (por ejemplo, Treses o Seises), intenta sacar la mayor cantidad posible de dados con ese número."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     144.0,
+     396.8280334472656,
+     540.2079467773438,
+     410.1120300292969
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Example: If a player chooses to go for Threes, they want as many dice as possible",
+   "es": "Ejemplo: si un jugador elige Treses, quiere que la mayor cantidad posible de dados caigan en 3."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     144.0,
+     410.7480163574219,
+     221.32032775878906,
+     424.0320129394531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "to land on a 3.",
+   "es": " "
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     439.3080139160156,
+     534.8553466796875,
+     452.5920104980469
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A player gets Yahtzee when all five dice show the same number (for example, 3, 3, 3, 3,",
+   "es": "Un jugador hace Yahtzee cuando los cinco dados muestran el mismo número (por ejemplo, 3, 3, 3, 3, 3) y todos gritan: “¡Yahtzee!”."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     452.988037109375,
+     272.91790771484375,
+     466.27203369140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3) and everyone yells, “Yahtzee.”",
+   "es": " "
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     481.54803466796875,
+     501.4947509765625,
+     494.83203125
+    ],
+    [
+     108.0,
+     495.22802734375,
+     266.26751708984375,
+     508.51202392578125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A player MUST record a score on their final round on the Yahtzee scorecard (see Yahtzee Score Card worksheet)",
+   "es": "El jugador DEBE anotar un puntaje en su última tirada en la hoja de puntos de Yahtzee (ver la hoja de puntos de Yahtzee)"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     144.0,
+     508.9079895019531,
+     528.8848876953125,
+     522.1919555664062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Example: If a player rolled a 2, 4, 5, 6 and 6 while trying for Ones, they score 0",
+   "es": "Ejemplo: si un jugador sacó 2, 4, 5, 6 y 6 buscando Unos, obtiene 0 puntos en esa categoría."
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     144.0,
+     522.8280029296875,
+     264.63287353515625,
+     536.1119995117188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "points for that category.",
+   "es": " "
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     144.0,
+     550.427978515625,
+     416.9589538574219,
+     563.7119750976562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Once a category is filled, <b>it may not be changed again.</b>",
+   "es": "Una vez que se llena una categoría, <b>no se puede volver a cambiar.</b>"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     578.988037109375,
+     442.21295166015625,
+     592.2720336914062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After writing their score on their score card, the player’s turn is over.",
+   "es": "Después de anotar el puntaje en su hoja, termina el turno del jugador."
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     606.3480224609375,
+     383.5548095703125,
+     619.6320190429688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. When all players have filled all six categories, the game ends.",
+   "es": "3. Cuando todos los jugadores han llenado las seis categorías, termina el juego."
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     633.947998046875,
+     202.962890625,
+     647.2319946289062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Players total their score.",
+   "es": "4. Los jugadores suman su puntaje."
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     648.8280029296875,
+     428.9061584472656,
+     662.1119995117188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If a player has more than 63 points, they receive a 35-point bonus.",
+   "es": "Si un jugador tiene más de 63 puntos, recibe un bono de 35 puntos."
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     677.14794921875,
+     324.6093444824219,
+     690.4319458007812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The player with the highest total score wins!",
+   "es": "¡Gana el jugador con el puntaje total más alto!"
+  },
+  {
+   "id": "p1-24",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     705.7080078125,
+     330.25201416015625,
+     718.9920043945312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If there is a tie, the tied players win the game.",
+   "es": "Si hay empate, los jugadores empatados ganan el juego."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     215.59140014648438,
+     12.058517456054688,
+     439.79931640625,
+     48.40251922607422
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "GurmukhiSangamMN",
+   "size": 28.0,
+   "color": 275455,
+   "align": "left",
+   "en": "Yahtzee Scorecard",
+   "es": "Hoja de puntos de Yahtzee"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     74.09156799316406,
+     54.81911087036133,
+     126.10030364990234,
+     80.8191146850586
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Dice",
+   "es": "Dados"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     65.92154693603516,
+     414.8191223144531,
+     128.03970336914062,
+     440.8191223144531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Fives",
+   "es": "Cincos"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     65.92154693603516,
+     342.8191223144531,
+     132.38150024414062,
+     368.8191223144531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Fours",
+   "es": "Cuatros"
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     58.69791030883789,
+     270.8191223144531,
+     139.6177978515625,
+     296.8191223144531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Threes",
+   "es": "Treses"
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     69.03883361816406,
+     198.81910705566406,
+     131.15699768066406,
+     224.81910705566406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Twos",
+   "es": "Doses"
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     69.02613830566406,
+     126.81910705566406,
+     131.16970825195312,
+     152.81910705566406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Ones",
+   "es": "Unos"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     69.81120300292969,
+     630.8189697265625,
+     132.02499389648438,
+     650.8189697265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica-Bold",
+   "size": 20.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Bonus</b>",
+   "es": "<b>Bono</b>"
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     58.69791030883789,
+     653.2188110351562,
+     136.0592041015625,
+     665.2188110351562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If total score is",
+   "es": "Si el puntaje total es"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     68.69986724853516,
+     667.6188354492188,
+     122.7291030883789,
+     679.6188354492188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "63 or over",
+   "es": "63 o más"
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     64.53238677978516,
+     702.8190307617188,
+     126.3770980834961,
+     723.8190307617188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica-Bold",
+   "size": 21.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Grand</b>",
+   "es": "<b>Gran</b>"
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     70.36685943603516,
+     732.2190551757812,
+     120.53250122070312,
+     753.2190551757812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica-Bold",
+   "size": 21.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Total</b>",
+   "es": "<b>total</b>"
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     173.8625946044922,
+     54.819095611572266,
+     242.32989501953125,
+     76.819091796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "How to",
+   "es": "Cómo"
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     179.3625946044922,
+     81.2191162109375,
+     236.82989501953125,
+     103.2191162109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "Score",
+   "es": "anotar"
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     276.9695129394531,
+     75.2191162109375,
+     355.2229919433594,
+     97.2191162109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "center",
+   "en": "Game 1",
+   "es": "Juego 1"
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     384.9695129394531,
+     75.2191162109375,
+     463.2229919433594,
+     97.2191162109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "Game 2",
+   "es": "Juego 2"
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     492.9695129394531,
+     75.2191162109375,
+     571.2230224609375,
+     97.2191162109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "Game 3",
+   "es": "Juego 3"
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     182.15390014648438,
+     643.7194213867188,
+     235.49630737304688,
+     658.7194213867188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica-Bold",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>SCORE</b>",
+   "es": "<b>PUNTAJE</b>"
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     67.20604705810547,
+     485.8273010253906,
+     130.78421020507812,
+     511.8273010253906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 0,
+   "align": "left",
+   "en": "Sixes",
+   "es": "Seises"
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     169.70970153808594,
+     139.4161834716797,
+     238.9285888671875,
+     154.4161834716797
+    ],
+    [
+     169.70970153808594,
+     157.4161834716797,
+     249.29469299316406,
+     172.4161834716797
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count and add only 1's",
+   "es": "Suma solo los 1"
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     168.6558074951172,
+     498.6767272949219,
+     237.87469482421875,
+     513.6766967773438
+    ],
+    [
+     168.6558074951172,
+     516.6766967773438,
+     248.2407989501953,
+     531.6766967773438
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count and add only 6's",
+   "es": "Suma solo los 6"
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     168.08700561523438,
+     427.13232421875,
+     237.30589294433594,
+     442.13232421875
+    ],
+    [
+     168.08700561523438,
+     445.13232421875,
+     247.6719970703125,
+     460.13232421875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count and add only 5's",
+   "es": "Suma solo los 5"
+  },
+  {
+   "id": "p2-23",
+   "page": 2,
+   "lines": [
+    [
+     167.32150268554688,
+     356.0215148925781,
+     236.54039001464844,
+     371.0215148925781
+    ],
+    [
+     167.32150268554688,
+     374.0215148925781,
+     246.90640258789062,
+     389.0215148925781
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count and add only 4's",
+   "es": "Suma solo los 4"
+  },
+  {
+   "id": "p2-24",
+   "page": 2,
+   "lines": [
+    [
+     167.95460510253906,
+     208.09910583496094,
+     237.17349243164062,
+     223.09910583496094
+    ],
+    [
+     167.95460510253906,
+     226.09910583496094,
+     247.5395965576172,
+     241.09910583496094
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count and add only 2's",
+   "es": "Suma solo los 2"
+  },
+  {
+   "id": "p2-25",
+   "page": 2,
+   "lines": [
+    [
+     166.75070190429688,
+     284.1924133300781,
+     235.96958923339844,
+     299.1924133300781
+    ],
+    [
+     166.75070190429688,
+     302.1924133300781,
+     246.33560180664062,
+     317.1924133300781
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "Count and add only 3's",
+   "es": "Suma solo los 3"
+  },
+  {
+   "id": "p2-26",
+   "page": 2,
+   "lines": [
+    [
+     75.20059204101562,
+     565.02197265625,
+     122.9773941040039,
+     585.02197265625
+    ],
+    [
+     71.29434204101562,
+     593.4219970703125,
+     126.87720489501953,
+     613.4219970703125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica-Bold",
+   "size": 20.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Total</b> <b>Score</b>",
+   "es": "<b>Puntaje</b> <b>total</b>"
+  }
+ ]
+}

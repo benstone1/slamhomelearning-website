@@ -1,0 +1,2011 @@
+{
+ "source": "math/Math Games.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     272.8389587402344,
+     124.66801452636719,
+     342.1610412597656,
+     137.95201110839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     272.88,
+     136.56,
+     339.12,
+     137.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Math Games</u></b>",
+   "es": "<b><u>Juegos de matemáticas</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     152.8920135498047,
+     168.02780151367188,
+     167.5440216064453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     164.64,
+     163.2,
+     164.88
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>1. Concentration</u></b>",
+   "es": "<b><u>1. Memoria</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     167.53201293945312,
+     542.03759765625,
+     182.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Concentration is a classic game that builds memory, attention and number matching skills.",
+   "es": "Memoria es un juego clásico que desarrolla la memoria, la atención y la capacidad de emparejar números."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     196.81201171875,
+     125.65863800048828,
+     211.46401977539062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Materials</b>",
+   "es": "<b>Materiales</b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     212.17201232910156,
+     349.21728515625,
+     226.8240203857422
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A deck of cards (remove face cards and jokers)",
+   "es": "Una baraja de cartas (sin figuras ni comodines)"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     241.45201110839844,
+     153.6605987548828,
+     256.10400390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How to Adjust:</b>",
+   "es": "<b>Cómo adaptarlo:</b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     256.81201171875,
+     507.7965393066406,
+     271.4640197753906
+    ],
+    [
+     108.0,
+     271.4520263671875,
+     254.28359985351562,
+     286.1040344238281
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Kindergarteners – Start with 6 matches and increase the number as your child becomes more comfortable",
+   "es": "Kínder: empiecen con 6 parejas y aumenten la cantidad a medida que su hijo se sienta más cómodo"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     301.6920166015625,
+     293.0292053222656,
+     316.3440246582031
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1st Graders – Start with 6-8 matches",
+   "es": "1.er grado: empiecen con 6 a 8 parejas"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     331.6920166015625,
+     300.69720458984375,
+     346.3440246582031
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2nd Graders – Start with 8-10 matches",
+   "es": "2.º grado: empiecen con 8 a 10 parejas"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     360.97198486328125,
+     138.19772338867188,
+     375.6239929199219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How to Play</b>",
+   "es": "<b>Cómo se juega</b>"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     375.61199951171875,
+     344.9985656738281,
+     390.2640075683594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. ShuHle the cards and lay them face down in a grid.",
+   "es": "1. Barajen las cartas y colóquenlas boca abajo en filas y columnas."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     404.89202880859375,
+     311.0904235839844,
+     419.5440368652344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. On their turn, a player ﬂips over two cards.",
+   "es": "2. En su turno, el jugador voltea dos cartas."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     420.25201416015625,
+     530.0897216796875,
+     434.9040222167969
+    ],
+    [
+     108.0,
+     435.13201904296875,
+     431.2660827636719,
+     449.7840270996094
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If they match, the player keeps the pair. Those two spots stay empty-<b>do not move</b> <b>the cards</b> or rearrange the grid. The player gets one more turn.",
+   "es": "Si son iguales, el jugador se queda con la pareja. Esos dos lugares quedan vacíos: <b>no muevan</b> <b>las cartas</b> ni reorganicen la cuadrícula. El jugador tiene un turno más."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     465.13201904296875,
+     545.6997680664062,
+     479.7840270996094
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If the cards do not match, turn them back face down and move on to the next player.",
+   "es": "Si las cartas no son iguales, se vuelven a poner boca abajo y le toca al siguiente jugador."
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     494.4120178222656,
+     534.6697387695312,
+     509.06402587890625
+    ],
+    [
+     72.0,
+     509.052001953125,
+     102.93013763427734,
+     523.7039794921875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. All players try to remember where they saw certain numbers so they can make matches later.",
+   "es": "3. Todos los jugadores intentan recordar dónde vieron ciertos números para formar parejas más adelante."
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     538.3319702148438,
+     527.8740844726562,
+     552.9839477539062
+    ],
+    [
+     72.0,
+     552.9719848632812,
+     101.91059875488281,
+     567.6239624023438
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. When all the cards have been matched, the game ends. The player with the most pairs wins!",
+   "es": "4. Cuando se hayan emparejado todas las cartas, termina el juego. ¡Gana el jugador con más parejas!"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     582.2520141601562,
+     199.09420776367188,
+     596.9039916992188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     594.0,
+     196.56,
+     594.24
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>2. Top It (Basic Version)</u></b>",
+   "es": "<b><u>2. ¡Supéralo! (versión básica)</u></b>"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     597.1320190429688,
+     460.0356140136719,
+     611.7839965820312
+    ],
+    [
+     72.0,
+     611.7720336914062,
+     530.2020263671875,
+     626.4240112304688
+    ],
+    [
+     72.0,
+     626.4119873046875,
+     379.4339904785156,
+     641.06396484375
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Top It is favorite game because you can easily adjust it as your child grows. The simplest version is geared for Kindergarteners and is a fast-paced and exciting way to help your child compare numbers and understand quantity.",
+   "es": "¡Supéralo! es un juego favorito porque se puede adaptar fácilmente a medida que su hijo crece. La versión más sencilla está pensada para kínder y es una forma rápida y emocionante de ayudar a su hijo a comparar números y entender las cantidades."
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     655.6919555664062,
+     125.65863800048828,
+     670.3439331054688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Materials</b>",
+   "es": "<b>Materiales</b>"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     671.052001953125,
+     349.21728515625,
+     685.7039794921875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A deck of cards (remove face cards and jokers)",
+   "es": "Una baraja de cartas (sin figuras ni comodines)"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     686.4119873046875,
+     158.48287963867188,
+     701.06396484375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Counters",
+   "es": "Fichas"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     274.8163146972656,
+     717.1231079101562,
+     320.79144287109375,
+     726.79345703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": "©SLAM 2025"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     138.19772338867188,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How to Play</b>",
+   "es": "<b>Cómo se juega</b>"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.65202331542969,
+     514.631103515625,
+     101.30402374267578
+    ],
+    [
+     72.0,
+     101.29202270507812,
+     304.5218505859375,
+     115.94402313232422
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. ShuHle the cards and deal them face down evenly between the players. Each player keeps their stack face down in front of them.",
+   "es": "1. Barajen las cartas y repártanlas boca abajo en partes iguales entre los jugadores. Cada jugador deja su pila boca abajo frente a él."
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.572021484375,
+     418.8091125488281,
+     145.22402954101562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Each player ﬂips over the top card of their deck at the same time.",
+   "es": "2. Todos los jugadores voltean al mismo tiempo la carta de arriba de su pila."
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     159.85202026367188,
+     540.0997924804688,
+     174.5040283203125
+    ],
+    [
+     72.0,
+     174.49200439453125,
+     148.42819213867188,
+     189.14401245117188
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Compare the numbers. The player with the higher number wins the cards and adds them to a “win” pile.",
+   "es": "3. Comparen los números. El jugador con el número más alto gana las cartas y las agrega a su pila de “ganadas”."
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     203.77200317382812,
+     532.928466796875,
+     218.42401123046875
+    ],
+    [
+     72.0,
+     218.41201782226562,
+     237.70750427246094,
+     233.06402587890625
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. If there is a tie, each player lays two cards face down and one card face up. The highest face-up card wins all the cards.",
+   "es": "4. Si hay empate, cada jugador pone dos cartas boca abajo y una boca arriba. La carta boca arriba más alta gana todas las cartas."
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     247.6920166015625,
+     354.6254577636719,
+     262.3440246582031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Continue playing until all the cards have been used.",
+   "es": "5. Sigan jugando hasta que se hayan usado todas las cartas."
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     276.9720153808594,
+     394.1820068359375,
+     291.6240234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. The player with the most cards in their win pile is the winner.",
+   "es": "6. Gana el jugador con más cartas en su pila de ganadas."
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     306.49200439453125,
+     316.07666015625,
+     321.1440124511719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You can easily take this game to the next level.",
+   "es": "Pueden llevar este juego fácilmente al siguiente nivel."
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     335.7720031738281,
+     535.9153442382812,
+     350.42401123046875
+    ],
+    [
+     72.0,
+     350.4119873046875,
+     540.2808227539062,
+     365.0639953613281
+    ],
+    [
+     72.0,
+     365.052001953125,
+     326.7933654785156,
+     379.7040100097656
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "For ﬁrst and second graders, Top It can become a great way to build math fact ﬂuency with just a few tweaks. These versions keep the game familiar and fun but now your child will be adding or subtracting numbers to ﬁnd the winner.",
+   "es": "Para primero y segundo grado, ¡Supéralo! puede convertirse en una excelente forma de practicar las operaciones básicas con solo unos cambios. Estas versiones mantienen el juego conocido y divertido, pero ahora su hijo sumará o restará números para saber quién gana."
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     394.3320007324219,
+     537.6563720703125,
+     408.9840087890625
+    ],
+    [
+     72.0,
+     408.97198486328125,
+     537.4044189453125,
+     423.6239929199219
+    ],
+    [
+     72.0,
+     423.61199951171875,
+     272.0258483886719,
+     438.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Don’t worry if your child needs a little support! Feel free to use counters or even paper and pencil to help them ﬁgure out the answer. What matters most is that they’re practicing in a way that feel like play, not schoolwork.",
+   "es": "¡No se preocupe si su hijo necesita un poco de apoyo! Pueden usar fichas o incluso papel y lápiz para ayudarle a encontrar la respuesta. Lo más importante es que practique de una manera que se sienta como un juego y no como una tarea escolar."
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     452.8919982910156,
+     168.29148864746094,
+     467.54400634765625
+    ],
+    [
+     72.0,
+     467.5320129394531,
+     125.65863800048828,
+     482.18402099609375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     85.68,
+     464.64,
+     163.44,
+     464.88
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>A. Top It Addition</u></b> <b>Materials</b>",
+   "es": "<b><u>A. ¡Supéralo! con sumas</u></b> <b>Materiales</b>"
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     482.8919982910156,
+     357.61968994140625,
+     497.54400634765625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A deck of Cards (remove Jokers, face cards = 10)",
+   "es": "Una baraja de cartas (sin comodines; las figuras valen 10)"
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     498.25201416015625,
+     156.47311401367188,
+     512.9039916992188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "counters",
+   "es": "fichas"
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     513.8519897460938,
+     297.1860046386719,
+     528.5039672851562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "paper and pencil to help with adding",
+   "es": "papel y lápiz para ayudar a sumar"
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     543.1320190429688,
+     138.19772338867188,
+     557.7839965820312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How to Play</b>",
+   "es": "<b>Cómo se juega</b>"
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     557.7720336914062,
+     360.80712890625,
+     572.4240112304688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Each players draws two cards and adds the numbers.",
+   "es": "1. Cada jugador saca dos cartas y suma los números."
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     587.052001953125,
+     244.9320068359375,
+     601.7039794921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Players say their total out loud.",
+   "es": "2. Los jugadores dicen su total en voz alta."
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     616.3319702148438,
+     267.1624755859375,
+     630.9839477539062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. The highest total wins all the cards.",
+   "es": "3. El total más alto gana todas las cartas."
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     645.6119995117188,
+     513.4237670898438,
+     660.2639770507812
+    ],
+    [
+     72.0,
+     660.2520141601562,
+     529.884033203125,
+     674.9039916992188
+    ],
+    [
+     72.0,
+     674.8920288085938,
+     128.40084838867188,
+     689.5440063476562
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. In a tie, each player takes two more cards and puts them face down. They draw two more cards and add those together. They say the total aloud and the higher sum takes all the cards.",
+   "es": "4. Si hay empate, cada jugador toma dos cartas más y las pone boca abajo. Luego saca otras dos cartas y las suma. Dice el total en voz alta y la suma más alta se lleva todas las cartas."
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     274.8163146972656,
+     717.1231079101562,
+     320.79144287109375,
+     726.79345703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": "©SLAM 2025"
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     217.39889526367188,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>B. Top It Addition – 3 Cards</b>",
+   "es": "<b>B. ¡Supéralo! con sumas: 3 cartas</b>"
+  },
+  {
+   "id": "p3-3",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     86.65202331542969,
+     522.76123046875,
+     101.30402374267578
+    ],
+    [
+     72.0,
+     101.29202270507812,
+     276.1039123535156,
+     115.94402313232422
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Same rules as Top It Addition except players draw three cards and add them together. A great way to stretch mental math skills!",
+   "es": "Las mismas reglas que ¡Supéralo! con sumas, pero los jugadores sacan tres cartas y las suman. ¡Una excelente forma de desarrollar el cálculo mental!"
+  },
+  {
+   "id": "p3-4",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     130.572021484375,
+     187.00633239746094,
+     145.22402954101562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     86.4,
+     142.32,
+     182.16,
+     142.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>C. Top It Subtraction</u></b>",
+   "es": "<b><u>C. ¡Supéralo! con restas</u></b>"
+  },
+  {
+   "id": "p3-5",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     145.21200561523438,
+     517.81494140625,
+     159.864013671875
+    ],
+    [
+     72.0,
+     159.85202026367188,
+     384.56689453125,
+     174.5040283203125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This game is best for end of 1st grade and 2nd grade. It is fun way to practice subtraction math facts which many children ﬁnd to be more challenging<b>.</b>",
+   "es": "Este juego es ideal para el final de primer grado y para segundo grado. Es una forma divertida de practicar las restas básicas, que a muchos niños les resultan más difíciles<b>.</b>"
+  },
+  {
+   "id": "p3-6",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     189.13201904296875,
+     138.19772338867188,
+     203.78402709960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How to Play</b>",
+   "es": "<b>Cómo se juega</b>"
+  },
+  {
+   "id": "p3-7",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     203.77200317382812,
+     236.81686401367188,
+     218.42401123046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Each player draws two cards.",
+   "es": "1. Cada jugador saca dos cartas."
+  },
+  {
+   "id": "p3-8",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     233.052001953125,
+     525.7753295898438,
+     247.70401000976562
+    ],
+    [
+     72.0,
+     247.6920166015625,
+     146.98678588867188,
+     262.3440246582031
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Subtract the smaller number from the larger (always subtract to get a positive number (e.g. 9 – 6 = 3).",
+   "es": "2. Resten el número menor del mayor (siempre resten de modo que el resultado sea positivo; p. ej., 9 – 6 = 3)."
+  },
+  {
+   "id": "p3-9",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     276.9720153808594,
+     458.1136779785156,
+     291.6240234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Say the answer aloud. The player with the higher answer wins the round.",
+   "es": "3. Digan la respuesta en voz alta. El jugador con la respuesta más alta gana la ronda."
+  },
+  {
+   "id": "p3-10",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     306.49200439453125,
+     368.15472412109375,
+     321.1440124511719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. In a tie, play again following the same tie-breaker rules.",
+   "es": "4. Si hay empate, vuelvan a jugar siguiendo las mismas reglas de desempate."
+  },
+  {
+   "id": "p3-11",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     335.7720031738281,
+     133.8734893798828,
+     350.42401123046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     347.52,
+     129.12,
+     347.76
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>3. Make 10</u></b>",
+   "es": "<b><u>3. Forma 10</u></b>"
+  },
+  {
+   "id": "p3-12",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     350.4119873046875,
+     475.736572265625,
+     365.0639953613281
+    ],
+    [
+     72.0,
+     365.052001953125,
+     341.81689453125,
+     379.7040100097656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This game helps your child learn all the diHerent ways to make 10, an essential foundational math skill for addition and subtraction.",
+   "es": "Este juego ayuda a su hijo a aprender todas las maneras de formar 10, una habilidad matemática fundamental para la suma y la resta."
+  },
+  {
+   "id": "p3-13",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     394.3320007324219,
+     125.65863800048828,
+     408.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Materials</b>",
+   "es": "<b>Materiales</b>"
+  },
+  {
+   "id": "p3-14",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     409.6920166015625,
+     375.6489562988281,
+     424.3440246582031
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A deck of Cards (remove 10s, face cards and jokers)",
+   "es": "Una baraja de cartas (sin dieces, figuras ni comodines)"
+  },
+  {
+   "id": "p3-15",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     438.9720153808594,
+     138.19772338867188,
+     453.6240234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>How to Play</b>",
+   "es": "<b>Cómo se juega</b>"
+  },
+  {
+   "id": "p3-16",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     453.61199951171875,
+     539.8029174804688,
+     468.2640075683594
+    ],
+    [
+     72.0,
+     468.25201416015625,
+     143.62937927246094,
+     482.9040222167969
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. ShuHle the cards and lay 12 cards face up in a grid. (2x6 or 3x4). The remaining cards are the draw pile.",
+   "es": "1. Barajen las cartas y coloquen 12 cartas boca arriba en una cuadrícula (2x6 o 3x4). Las cartas restantes son la pila para robar."
+  },
+  {
+   "id": "p3-17",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     497.5320129394531,
+     442.40472412109375,
+     512.1840209960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Players take turns ﬁnding a pair that adds up to 10. (like 8 + 2 or 6 + 4).",
+   "es": "2. Los jugadores se turnan para encontrar una pareja que sume 10 (como 8 + 2 o 6 + 4)."
+  },
+  {
+   "id": "p3-18",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     526.81201171875,
+     538.5565185546875,
+     541.4639892578125
+    ],
+    [
+     72.0,
+     541.4519653320312,
+     172.8266143798828,
+     556.1039428710938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. If a pair is found, the player keeps those two cards and reﬁlls the grid with two new cards from the draw pile.",
+   "es": "3. Si encuentra una pareja, el jugador se queda con esas dos cartas y llena la cuadrícula con dos cartas nuevas de la pila para robar."
+  },
+  {
+   "id": "p3-19",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     570.9719848632812,
+     287.0726318359375,
+     585.6239624023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. If no pairs are available, the player can:",
+   "es": "4. Si no hay parejas disponibles, el jugador puede:"
+  },
+  {
+   "id": "p3-20",
+   "page": 3,
+   "lines": [
+    [
+     108.0,
+     586.3319702148438,
+     397.65673828125,
+     600.9839477539062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove and replace two cards or refresh the entire grid.",
+   "es": "Quitar y reemplazar dos cartas o renovar toda la cuadrícula."
+  },
+  {
+   "id": "p3-21",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     615.6119995117188,
+     406.1409606933594,
+     630.2639770507812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Continue play until no more pairs remain or all cards are used.",
+   "es": "5. Sigan jugando hasta que no queden parejas o se usen todas las cartas."
+  },
+  {
+   "id": "p3-22",
+   "page": 3,
+   "lines": [
+    [
+     72.0,
+     644.8920288085938,
+     320.15472412109375,
+     659.5440063476562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. The player with the most pairs wins the game.",
+   "es": "6. Gana el jugador con más parejas."
+  },
+  {
+   "id": "p4-1",
+   "page": 4,
+   "lines": [
+    [
+     274.8163146972656,
+     717.1231079101562,
+     320.79144287109375,
+     726.79345703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": "©SLAM 2025"
+  },
+  {
+   "id": "p4-2",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     137.56491088867188,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     84.48,
+     83.76,
+     132.72,
+     84.0
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>4. Target 30</u></b>",
+   "es": "<b><u>4. Meta 30</u></b>"
+  },
+  {
+   "id": "p4-3",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     86.65202331542969,
+     532.0548706054688,
+     101.30402374267578
+    ],
+    [
+     72.0,
+     101.29202270507812,
+     532.2010498046875,
+     115.94402313232422
+    ],
+    [
+     72.0,
+     115.93202209472656,
+     228.94772338867188,
+     130.58401489257812
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "As your child gets more conﬁdent with adding numbers, Target 30 is a great way to stretch their thinking and build mental math skills. It also introduces decision-making and a little bit of risk and reward thinking.",
+   "es": "A medida que su hijo gana confianza al sumar, Meta 30 es una excelente forma de ampliar su razonamiento y desarrollar el cálculo mental. También introduce la toma de decisiones y un poco de pensamiento sobre riesgo y recompensa."
+  },
+  {
+   "id": "p4-4",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     145.21200561523438,
+     125.65863800048828,
+     159.864013671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Materials</b>",
+   "es": "<b>Materiales</b>"
+  },
+  {
+   "id": "p4-5",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     160.57200622558594,
+     356.5120849609375,
+     175.22401428222656
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A deck of Cards (remove jokers, face cards = 10)",
+   "es": "Una baraja de cartas (sin comodines; las figuras valen 10)"
+  },
+  {
+   "id": "p4-6",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     176.17201232910156,
+     161.7465362548828,
+     190.8240203857422
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Counters,",
+   "es": "Fichas,"
+  },
+  {
+   "id": "p4-7",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     191.53201293945312,
+     369.00433349609375,
+     206.18402099609375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Paper and pencil for support and for keeping score",
+   "es": "Papel y lápiz como apoyo y para anotar los puntos"
+  },
+  {
+   "id": "p4-8",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     220.81201171875,
+     132.59030151367188,
+     235.46401977539062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Game Play</b>",
+   "es": "<b>Cómo se juega</b>"
+  },
+  {
+   "id": "p4-9",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     235.45201110839844,
+     292.1937561035156,
+     250.10401916503906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. ShuHle the deck and place it face down.",
+   "es": "1. Barajen las cartas y pónganlas boca abajo."
+  },
+  {
+   "id": "p4-10",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     264.73199462890625,
+     421.87945556640625,
+     279.3840026855469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Each player draws one card and places it face up in front of them.",
+   "es": "2. Cada jugador saca una carta y la pone boca arriba frente a él."
+  },
+  {
+   "id": "p4-11",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     294.01202392578125,
+     327.4790344238281,
+     308.6640319824219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. After the draw, each player decides whether to",
+   "es": "3. Después de sacar, cada jugador decide si quiere"
+  },
+  {
+   "id": "p4-12",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     309.61199951171875,
+     180.80123901367188,
+     324.2640075683594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw again or",
+   "es": "Sacar otra carta o"
+  },
+  {
+   "id": "p4-13",
+   "page": 4,
+   "lines": [
+    [
+     108.0,
+     324.9720153808594,
+     236.26608276367188,
+     339.6240234375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Stop and keep their total",
+   "es": "Detenerse y quedarse con su total"
+  },
+  {
+   "id": "p4-14",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     354.25201416015625,
+     349.3226318359375,
+     368.9040222167969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. A player may keep drawing until they decide to stop",
+   "es": "4. Un jugador puede seguir sacando cartas hasta que decida detenerse"
+  },
+  {
+   "id": "p4-15",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     383.5320129394531,
+     404.6937561035156,
+     398.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. The goal is to get as close to 30 as possible without going over.",
+   "es": "5. El objetivo es acercarse lo más posible a 30 sin pasarse."
+  },
+  {
+   "id": "p4-16",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     412.81201171875,
+     429.12744140625,
+     427.4640197753906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. If a a player goes over 30, they “bust” and score zero for that round.",
+   "es": "6. Si un jugador pasa de 30, “se pasa” y obtiene cero puntos en esa ronda."
+  },
+  {
+   "id": "p4-17",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     442.0920104980469,
+     540.7388305664062,
+     456.7440185546875
+    ],
+    [
+     72.0,
+     456.9720153808594,
+     153.95945739746094,
+     471.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. Once everyone has stopped or busted, players compare scores. The player closest to 30 wins the round.",
+   "es": "7. Cuando todos se hayan detenido o se hayan pasado, comparen los puntajes. El jugador más cercano a 30 gana la ronda."
+  },
+  {
+   "id": "p4-18",
+   "page": 4,
+   "lines": [
+    [
+     72.0,
+     486.25201416015625,
+     413.9985656738281,
+     500.9040222167969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Optional: Play multiple rounds. The highest combined score wins!",
+   "es": "Opcional: jueguen varias rondas. ¡Gana el puntaje combinado más alto!"
+  }
+ ]
+}
