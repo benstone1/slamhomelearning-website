@@ -21,7 +21,7 @@
    "color": 0,
    "align": "center",
    "en": "<b>Summer Reading Bookmark</b>",
-   "es": null
+   "es": "<b>Separador de lectura de verano</b>"
   },
   {
    "id": "p1-2",
@@ -50,7 +50,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p1-3",
@@ -72,7 +72,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Take a piece of paper and fold it into thirds and then cut the paper into 3 pieces.",
-   "es": null
+   "es": "1. Tome una hoja de papel, dóblela en tres partes y córtela en 3 pedazos."
   },
   {
    "id": "p1-4",
@@ -94,7 +94,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Now, you have 3 bookmarks!",
-   "es": null
+   "es": "2. ¡Ahora tiene 3 separadores!"
   },
   {
    "id": "p1-5",
@@ -116,7 +116,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Have your child draw the number of books they plan to read over the summer.",
-   "es": null
+   "es": "3. Pida a su hijo que dibuje la cantidad de libros que piensa leer durante el verano."
   },
   {
    "id": "p1-6",
@@ -138,7 +138,7 @@
    "color": 0,
    "align": "left",
    "en": "4. Each time your child ﬁnishes a book, they can color in a book on their bookmark.",
-   "es": null
+   "es": "4. Cada vez que su hijo termine un libro, puede colorear un libro en su separador."
   },
   {
    "id": "p1-7",
@@ -160,7 +160,7 @@
    "color": 0,
    "align": "left",
    "en": "5. Once the bookmark is completed, your child will have a record of their reading success.",
-   "es": null
+   "es": "5. Cuando termine el separador, su hijo tendrá un registro de sus logros de lectura."
   }
  ]
 }

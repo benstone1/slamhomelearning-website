@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Family Animal Charades</u></b>",
-   "es": null
+   "es": "<b><u>Charadas de animales en familia</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "Children love to act things out and playing animal charades is a fun way to get your child moving and using their imagination!",
-   "es": null
+   "es": "¡A los niños les encanta actuar, y jugar charadas de animales es una forma divertida de que su hijo se mueva y use su imaginación!"
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>What You Need</u></b>",
-   "es": null
+   "es": "<b><u>Qué necesitan</u></b>"
   },
   {
    "id": "p1-4",
@@ -115,7 +115,7 @@
    "color": 0,
    "align": "left",
    "en": "Animal Charade Cards (included in this game) or draw your own pictures Bowl or small container",
-   "es": null
+   "es": "Tarjetas de charadas de animales (incluidas en este juego) o sus propios dibujos<br>Un tazón o recipiente pequeño"
   },
   {
    "id": "p1-5",
@@ -144,7 +144,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p1-6",
@@ -173,7 +173,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Cut tout the Animal Charde Cards from this game sheet, or make your own by drawing and writing the names of diAerent animals on small pieces of paper.",
-   "es": null
+   "es": "1. Recorten las tarjetas de charadas de animales de esta hoja, o hagan las suyas dibujando y escribiendo nombres de distintos animales en pedacitos de papel."
   },
   {
    "id": "p1-7",
@@ -195,7 +195,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Fold each card and place them in a bowl.",
-   "es": null
+   "es": "2. Doblen cada tarjeta y pónganlas en un tazón."
   },
   {
    "id": "p1-8",
@@ -224,7 +224,7 @@
    "color": 0,
    "align": "left",
    "en": "2. The ﬁrst player picks one card from the bowl. This is the animal they must act out for the rest of the group.",
-   "es": null
+   "es": "2. El primer jugador saca una tarjeta del tazón. Ese es el animal que debe actuar para el resto del grupo."
   },
   {
    "id": "p1-9",
@@ -246,7 +246,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Try to act out the animal without making any sounds if possible.",
-   "es": null
+   "es": "3. Intenten actuar el animal sin hacer ningún sonido, si es posible."
   },
   {
    "id": "p1-10",
@@ -275,7 +275,7 @@
    "color": 0,
    "align": "left",
    "en": "4. The ﬁrst person to guess the animal correctly takes the next turn and picks a new card from the bowl.",
-   "es": null
+   "es": "4. La primera persona que adivine el animal correctamente juega el siguiente turno y saca una tarjeta nueva del tazón."
   },
   {
    "id": "p1-11",
@@ -304,7 +304,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Extensions Ideas</u></b>",
-   "es": null
+   "es": "<b><u>Ideas adicionales</u></b>"
   },
   {
    "id": "p1-12",
@@ -326,7 +326,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Team Play</b>",
-   "es": null
+   "es": "<b>1. Jueguen en equipos</b>"
   },
   {
    "id": "p1-13",
@@ -348,7 +348,7 @@
    "color": 0,
    "align": "left",
    "en": "Divide into teams and take turns acting and guessing.",
-   "es": null
+   "es": "Divídanse en equipos y túrnense para actuar y adivinar."
   },
   {
    "id": "p1-14",
@@ -370,7 +370,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Everyday Action Cards</b>",
-   "es": null
+   "es": "<b>2. Tarjetas de acciones cotidianas</b>"
   },
   {
    "id": "p1-15",
@@ -406,7 +406,7 @@
    "color": 0,
    "align": "left",
    "en": "Use clip art, magazine cutouts or stickers, or make your own drawing of everyday actions. Everyday actions to include could be brushing teeth, eating an ice cream cone, sleeping, taking a bath or reading a book. Use the same directions for Animal Charades.",
-   "es": null
+   "es": "Usen imágenes prediseñadas, recortes de revistas o calcomanías, o hagan sus propios dibujos de acciones cotidianas, como cepillarse los dientes, comer un helado, dormir, bañarse o leer un libro. Sigan las mismas instrucciones de las charadas de animales."
   },
   {
    "id": "p2-1",
@@ -428,7 +428,7 @@
    "color": 0,
    "align": "left",
    "en": "lion",
-   "es": null
+   "es": "león"
   },
   {
    "id": "p2-2",
@@ -450,7 +450,7 @@
    "color": 0,
    "align": "left",
    "en": "giraffe",
-   "es": null
+   "es": "jirafa"
   },
   {
    "id": "p2-3",
@@ -472,7 +472,7 @@
    "color": 0,
    "align": "left",
    "en": "elephant",
-   "es": null
+   "es": "elefante"
   },
   {
    "id": "p2-4",
@@ -494,7 +494,7 @@
    "color": 0,
    "align": "left",
    "en": "bear",
-   "es": null
+   "es": "oso"
   },
   {
    "id": "p2-5",
@@ -516,7 +516,7 @@
    "color": 0,
    "align": "left",
    "en": "snake",
-   "es": null
+   "es": "serpiente"
   },
   {
    "id": "p2-6",
@@ -538,7 +538,7 @@
    "color": 0,
    "align": "left",
    "en": "monkey",
-   "es": null
+   "es": "mono"
   },
   {
    "id": "p3-1",
@@ -560,7 +560,7 @@
    "color": 0,
    "align": "left",
    "en": "chicken",
-   "es": null
+   "es": "gallina"
   },
   {
    "id": "p3-2",
@@ -582,7 +582,7 @@
    "color": 0,
    "align": "left",
    "en": "horse",
-   "es": null
+   "es": "caballo"
   },
   {
    "id": "p3-3",
@@ -604,7 +604,7 @@
    "color": 0,
    "align": "left",
    "en": "sheep",
-   "es": null
+   "es": "oveja"
   },
   {
    "id": "p3-4",
@@ -626,7 +626,7 @@
    "color": 0,
    "align": "left",
    "en": "dog",
-   "es": null
+   "es": "perro"
   },
   {
    "id": "p3-5",
@@ -648,7 +648,7 @@
    "color": 0,
    "align": "left",
    "en": "pig",
-   "es": null
+   "es": "cerdo"
   },
   {
    "id": "p3-6",
@@ -670,7 +670,7 @@
    "color": 0,
    "align": "left",
    "en": "cow",
-   "es": null
+   "es": "vaca"
   }
  ]
 }

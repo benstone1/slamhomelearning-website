@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Second Grade Reading: Literature Expectations</u></b>",
-   "es": null
+   "es": "<b><u>Lectura en segundo grado: expectativas de literatura</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
-   "es": null
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fall</u></b>",
-   "es": null
+   "es": "<b><u>Otoño</u></b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "Acquires new vocabulary words through conversations, reading and being read to",
-   "es": null
+   "es": "Aprende vocabulario nuevo por medio de conversaciones, la lectura y cuando le leen"
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "Participates in a collaborative discussion of a story and responds to comments of others",
-   "es": null
+   "es": "Participa en conversaciones en grupo sobre un cuento y responde a los comentarios de los demás"
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands the difference between fiction &amp; nonfiction",
-   "es": null
+   "es": "Entiende la diferencia entre ficción y no ficción"
   },
   {
    "id": "p1-7",
@@ -181,7 +181,7 @@
    "color": 0,
    "align": "left",
    "en": "Can Identify main characters, settings and key events in a story",
-   "es": null
+   "es": "Identifica los personajes principales, el escenario y los sucesos clave de un cuento"
   },
   {
    "id": "p1-8",
@@ -203,7 +203,7 @@
    "color": 0,
    "align": "left",
    "en": "Can retell key details in a story",
-   "es": null
+   "es": "Vuelve a contar los detalles clave de un cuento"
   },
   {
    "id": "p1-9",
@@ -225,7 +225,7 @@
    "color": 0,
    "align": "left",
    "en": "Can answer factual and inferential questions",
-   "es": null
+   "es": "Responde preguntas literales y de inferencia"
   },
   {
    "id": "p1-10",
@@ -254,7 +254,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting, can make connections and explain differences between characters in the same or different stories with similar themes",
-   "es": null
+   "es": "Con indicaciones, hace conexiones y explica las diferencias entre personajes del mismo cuento o de cuentos distintos con temas parecidos"
   },
   {
    "id": "p1-11",
@@ -276,7 +276,7 @@
    "color": 0,
    "align": "left",
    "en": "Can identify the main topic in a nonfiction text",
-   "es": null
+   "es": "Identifica el tema principal de un texto informativo"
   },
   {
    "id": "p1-12",
@@ -298,7 +298,7 @@
    "color": 0,
    "align": "left",
    "en": "Able to identify key facts in nonfiction sources",
-   "es": null
+   "es": "Identifica datos clave en fuentes informativas"
   },
   {
    "id": "p1-13",
@@ -327,7 +327,7 @@
    "color": 0,
    "align": "left",
    "en": "Confirms understanding of read aloud through conversation or expressing ideas in an illustration or in writing",
-   "es": null
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas con un dibujo o por escrito"
   },
   {
    "id": "p1-14",
@@ -356,7 +356,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Spring</u></b>",
-   "es": null
+   "es": "<b><u>Primavera</u></b>"
   },
   {
    "id": "p1-15",
@@ -378,7 +378,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands the difference between Fiction &amp; Nonfiction",
-   "es": null
+   "es": "Entiende la diferencia entre ficción y no ficción"
   },
   {
    "id": "p1-16",
@@ -407,7 +407,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to explore that there are sub genres of fiction and nonfiction (e.g. realistic fiction, fantasy, narrative nonfiction, expository nonfiction)",
-   "es": null
+   "es": "Empieza a explorar que hay subgéneros de ficción y no ficción (p. ej., ficción realista, fantasía, no ficción narrativa, no ficción expositiva)"
   },
   {
    "id": "p1-17",
@@ -436,7 +436,7 @@
    "color": 0,
    "align": "left",
    "en": "Describe how the main character in a story responds to major events and challenges",
-   "es": null
+   "es": "Describe cómo el personaje principal de un cuento reacciona ante sucesos y retos importantes"
   },
   {
    "id": "p1-18",
@@ -465,7 +465,7 @@
    "color": 0,
    "align": "left",
    "en": "Describe the overall structure of a story, including describing how the beginning introduces the story, and the ending concludes the action.",
-   "es": null
+   "es": "Describe la estructura general de un cuento, incluido cómo el principio presenta el cuento y el final concluye la acción."
   },
   {
    "id": "p1-19",
@@ -487,7 +487,7 @@
    "color": 0,
    "align": "left",
    "en": "Identify key elements at the beginning, middle and end of a story",
-   "es": null
+   "es": "Identifica elementos clave del principio, el desarrollo y el final de un cuento"
   },
   {
    "id": "p1-20",
@@ -509,7 +509,7 @@
    "color": 0,
    "align": "left",
    "en": "Compare and contrast characters and stories with similar themes",
-   "es": null
+   "es": "Compara y contrasta personajes y cuentos con temas parecidos"
   },
   {
    "id": "p1-21",
@@ -538,7 +538,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to acknowledge the differences in points of view of the characters in a story",
-   "es": null
+   "es": "Empieza a reconocer las diferencias en los puntos de vista de los personajes de un cuento"
   },
   {
    "id": "p1-22",
@@ -567,7 +567,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to be able to go back into a text and use that information to give a more in-depth answer to a question",
-   "es": null
+   "es": "Empieza a poder volver al texto y usar esa información para dar una respuesta más completa a una pregunta"
   },
   {
    "id": "p1-23",
@@ -589,7 +589,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to use context clues to help figure out the meaning of unfamiliar words",
-   "es": null
+   "es": "Empieza a usar pistas del contexto para descubrir el significado de palabras desconocidas"
   },
   {
    "id": "p1-24",
@@ -611,7 +611,7 @@
    "color": 0,
    "align": "left",
    "en": "Can answer factual and inferential questions",
-   "es": null
+   "es": "Responde preguntas literales y de inferencia"
   },
   {
    "id": "p1-25",
@@ -640,7 +640,7 @@
    "color": 0,
    "align": "left",
    "en": "Able to find connections between Characters, Stories, and make text-to-self connections",
-   "es": null
+   "es": "Encuentra conexiones entre personajes y cuentos, y hace conexiones entre el texto y su propia vida"
   },
   {
    "id": "p2-1",
@@ -669,7 +669,7 @@
    "color": 0,
    "align": "left",
    "en": "Extends the story to the author thinking about the purpose of the story and why the author may have written the story",
-   "es": null
+   "es": "Amplía el cuento pensando en el autor: el propósito del cuento y por qué el autor pudo haberlo escrito"
   },
   {
    "id": "p2-2",
@@ -698,7 +698,7 @@
    "color": 0,
    "align": "left",
    "en": "Confirms understanding of read aloud through conversation or expressing ideas in writing",
-   "es": null
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas por escrito"
   },
   {
    "id": "p2-3",
@@ -727,7 +727,7 @@
    "color": 0,
    "align": "left",
    "en": "Able to identify key facts and utilize text features in nonfiction sources (looking at charts, using the map or reading the captions)",
-   "es": null
+   "es": "Identifica datos clave y usa las características del texto en fuentes informativas (mira tablas, usa el mapa o lee los pies de foto)"
   },
   {
    "id": "p2-4",
@@ -756,7 +756,7 @@
    "color": 0,
    "align": "left",
    "en": "Can explain how a nonfiction text is organized (organized by headings, by a cycle or told as a narrative story)",
-   "es": null
+   "es": "Explica cómo está organizado un texto informativo (por encabezados, por un ciclo o como un relato narrativo)"
   },
   {
    "id": "p2-5",
@@ -792,7 +792,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to be able to identify a subtopic (identify a page with facts and how it is related to the main topic- facts about where giraffes live and connect to the main topic which is habitat)",
-   "es": null
+   "es": "Empieza a identificar un subtema (identifica una página con datos y cómo se relaciona con el tema principal; p. ej., datos sobre dónde viven las jirafas y su relación con el tema principal, que es el hábitat)"
   }
  ]
 }

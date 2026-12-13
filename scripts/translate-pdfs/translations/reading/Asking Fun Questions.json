@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Asking Fun Questions</u></b>",
-   "es": null
+   "es": "<b><u>Preguntas divertidas</u></b>"
   },
   {
    "id": "p1-2",
@@ -78,7 +78,7 @@
    "color": 0,
    "align": "left",
    "en": "You might be used to your child asking lots of questions every day. While this may be frustrating at times, answering your child’s questions helps them know that their curiosity is valued. We want to continue to motivate this curiosity by turning the tables and asking them questions! We hope these questions will lead to some engaging conversations.",
-   "es": null
+   "es": "Tal vez esté acostumbrado a que su hijo haga muchas preguntas todos los días. Aunque a veces puede ser frustrante, responder sus preguntas le muestra que su curiosidad es valorada. ¡Queremos seguir motivando esa curiosidad invirtiendo los papeles y haciéndole preguntas a él! Esperamos que estas preguntas den lugar a conversaciones muy interesantes."
   },
   {
    "id": "p1-3",
@@ -107,7 +107,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Possible Questions</u></b>",
-   "es": null
+   "es": "<b><u>Preguntas posibles</u></b>"
   },
   {
    "id": "p1-4",
@@ -129,7 +129,7 @@
    "color": 0,
    "align": "left",
    "en": "1. What movie, TV, or book character makes you laugh the most?",
-   "es": null
+   "es": "1. ¿Qué personaje de una película, programa de televisión o libro te hace reír más?"
   },
   {
    "id": "p1-5",
@@ -151,7 +151,7 @@
    "color": 0,
    "align": "left",
    "en": "2. If you opened a store, what would you sell?",
-   "es": null
+   "es": "2. Si abrieras una tienda, ¿qué venderías?"
   },
   {
    "id": "p1-6",
@@ -173,7 +173,7 @@
    "color": 0,
    "align": "left",
    "en": "3. What's your superhero name, and what powers do you have?",
-   "es": null
+   "es": "3. ¿Cuál es tu nombre de superhéroe y qué poderes tienes?"
   },
   {
    "id": "p1-7",
@@ -195,7 +195,7 @@
    "color": 0,
    "align": "left",
    "en": "4. If you could grow anything in the yard, what would it be?",
-   "es": null
+   "es": "4. Si pudieras sembrar cualquier cosa en el jardín, ¿qué sería?"
   },
   {
    "id": "p1-8",
@@ -217,7 +217,7 @@
    "color": 0,
    "align": "left",
    "en": "5. Did you smile or laugh extra today? What did you laugh about?",
-   "es": null
+   "es": "5. ¿Sonreíste o te reíste mucho hoy? ¿De qué te reíste?"
   },
   {
    "id": "p1-9",
@@ -239,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "6. Pretend you're a chef and tell me about your restaurant. What foods do you serve?",
-   "es": null
+   "es": "6. Imagina que eres chef y cuéntame sobre tu restaurante. ¿Qué comidas sirves?"
   },
   {
    "id": "p1-10",
@@ -261,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "7. Where would you like to travel and why? How would you get there?",
-   "es": null
+   "es": "7. ¿A dónde te gustaría viajar y por qué? ¿Cómo llegarías?"
   },
   {
    "id": "p1-11",
@@ -283,7 +283,7 @@
    "color": 0,
    "align": "left",
    "en": "8. If you could ask a wild animal any question, what would you ask?",
-   "es": null
+   "es": "8. Si pudieras hacerle cualquier pregunta a un animal salvaje, ¿qué le preguntarías?"
   },
   {
    "id": "p1-12",
@@ -305,7 +305,7 @@
    "color": 0,
    "align": "left",
    "en": "9. If you could make up a new holiday, what would it be?",
-   "es": null
+   "es": "9. Si pudieras inventar un día festivo nuevo, ¿cuál sería?"
   },
   {
    "id": "p1-13",
@@ -327,7 +327,7 @@
    "color": 0,
    "align": "left",
    "en": "10. If you could ﬂy anywhere for a day, where would you go and what would you do?",
-   "es": null
+   "es": "10. Si pudieras volar a cualquier lugar por un día, ¿a dónde irías y qué harías?"
   },
   {
    "id": "p1-14",
@@ -349,7 +349,7 @@
    "color": 0,
    "align": "left",
    "en": "11. If you found a magic door, where would it lead?",
-   "es": null
+   "es": "11. Si encontraras una puerta mágica, ¿a dónde llevaría?"
   }
  ]
 }

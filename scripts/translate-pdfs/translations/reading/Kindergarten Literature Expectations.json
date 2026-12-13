@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Kindergarten Reading: Literature Expectations</u></b>",
-   "es": null
+   "es": "<b><u>Lectura en kínder: expectativas de literatura</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
-   "es": null
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fall</u></b>",
-   "es": null
+   "es": "<b><u>Otoño</u></b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "Can describe what they see while looking at pictures in a book",
-   "es": null
+   "es": "Describe lo que ve al mirar las ilustraciones de un libro"
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands that there are main characters in a story, and with teacher assistance, can identify the main characters",
-   "es": null
+   "es": "Entiende que un cuento tiene personajes principales y, con ayuda del maestro, los identifica"
   },
   {
    "id": "p1-6",
@@ -154,17 +154,10 @@
      300.9326477050781,
      301.4983215332031,
      315.27935791015625
-    ],
-    [
-     90.0,
-     316.05267333984375,
-     441.8279724121094,
-     330.3993835449219
     ]
    ],
    "bullets": [
     true,
-    false,
     false
    ],
    "underlines": [],
@@ -172,8 +165,30 @@
    "size": 12.96,
    "color": 0,
    "align": "left",
-   "en": "With prompting, can discuss the illustrations in a book and make personal connections to the pictures and story With assistance, can ask and answer questions in a nonfiction book",
-   "es": null
+   "en": "With prompting, can discuss the illustrations in a book and make personal connections to the pictures and story",
+   "es": "Con indicaciones, conversa sobre las ilustraciones de un libro y hace conexiones personales con las imágenes y el cuento"
+  },
+  {
+   "id": "p1-6b",
+   "page": 1,
+   "lines": [
+    [
+     90,
+     316.0,
+     442.0,
+     330.5
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can ask and answer questions in a nonfiction book",
+   "es": "Con ayuda, hace y responde preguntas sobre un libro informativo"
   },
   {
    "id": "p1-7",
@@ -202,7 +217,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Spring</u></b>",
-   "es": null
+   "es": "<b><u>Primavera</u></b>"
   },
   {
    "id": "p1-8",
@@ -224,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "Participates in discussion with adults and peers",
-   "es": null
+   "es": "Participa en conversaciones con adultos y compañeros"
   },
   {
    "id": "p1-9",
@@ -246,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "Can actively engage in reading group activities with purpose and understanding",
-   "es": null
+   "es": "Participa activamente en las actividades de lectura en grupo, con propósito y comprensión"
   },
   {
    "id": "p1-10",
@@ -275,7 +290,7 @@
    "color": 0,
    "align": "left",
    "en": "Confirms understanding of read aloud through conversation or expressing ideas in drawing",
-   "es": null
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas con un dibujo"
   },
   {
    "id": "p1-11",
@@ -297,7 +312,7 @@
    "color": 0,
    "align": "left",
    "en": "Learn new vocabulary words used in the classroom and apply them",
-   "es": null
+   "es": "Aprende palabras nuevas que se usan en el salón y las aplica"
   },
   {
    "id": "p1-12",
@@ -319,7 +334,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands the meaning of author and illustrator",
-   "es": null
+   "es": "Entiende qué es un autor y qué es un ilustrador"
   },
   {
    "id": "p1-13",
@@ -341,7 +356,7 @@
    "color": 0,
    "align": "left",
    "en": "Knows that a story has a beginning, middle and end",
-   "es": null
+   "es": "Sabe que un cuento tiene un principio, un desarrollo y un final"
   },
   {
    "id": "p1-14",
@@ -363,7 +378,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and support, can identify main characters and setting",
-   "es": null
+   "es": "Con indicaciones y apoyo, identifica a los personajes principales y el escenario"
   },
   {
    "id": "p1-15",
@@ -385,7 +400,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and support, can retell parts of a story (beginning, middle or end)",
-   "es": null
+   "es": "Con indicaciones y apoyo, vuelve a contar partes de un cuento (principio, desarrollo o final)"
   },
   {
    "id": "p1-16",
@@ -407,7 +422,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and support, can answer oral factual and inferential questions",
-   "es": null
+   "es": "Con indicaciones y apoyo, responde oralmente preguntas literales y de inferencia"
   },
   {
    "id": "p1-17",
@@ -436,7 +451,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and support, can explain the relationship between the pictures and the text that appear in the book",
-   "es": null
+   "es": "Con indicaciones y apoyo, explica la relación entre las ilustraciones y el texto del libro"
   },
   {
    "id": "p1-18",
@@ -458,7 +473,7 @@
    "color": 0,
    "align": "left",
    "en": "Can connect the text to prior experiences and knowledge",
-   "es": null
+   "es": "Relaciona el texto con experiencias y conocimientos previos"
   },
   {
    "id": "p1-19",
@@ -487,7 +502,7 @@
    "color": 0,
    "align": "left",
    "en": "Can identify the main topic of a nonfiction book and identify a key fact in nonfiction sources",
-   "es": null
+   "es": "Identifica el tema principal de un libro informativo y un dato clave en fuentes informativas"
   },
   {
    "id": "p1-20",
@@ -516,7 +531,7 @@
    "color": 0,
    "align": "left",
    "en": "Can use a combination of drawing, dictating and writing to answer reading comprehension questions",
-   "es": null
+   "es": "Usa una combinación de dibujo, dictado y escritura para responder preguntas de comprensión lectora"
   }
  ]
 }

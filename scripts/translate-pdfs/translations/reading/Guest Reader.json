@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Guest Reader</u></b>",
-   "es": null
+   "es": "<b><u>Lector invitado</u></b>"
   },
   {
    "id": "p1-2",
@@ -64,7 +64,7 @@
    "color": 0,
    "align": "left",
    "en": "Make reading time extra special by inviting a special guest to share a favorite book with your child. Having a grandparent, aunt or uncle, cousin or close family friend read aloud helps your child see that reading is something everyone enjoys.",
-   "es": null
+   "es": "Haga que la hora de lectura sea aún más especial invitando a alguien a compartir un libro favorito con su hijo. Cuando un abuelo, una tía o un tío, un primo o un amigo cercano de la familia lee en voz alta, su hijo ve que la lectura es algo que todos disfrutan."
   },
   {
    "id": "p1-3",
@@ -93,7 +93,7 @@
    "color": 0,
    "align": "left",
    "en": "If a family member or special friend lives far away, you can set up a virtual reading visit using FaceTime, Zoom or another video call app.",
-   "es": null
+   "es": "Si un familiar o un amigo especial vive lejos, pueden organizar una lectura virtual por FaceTime, Zoom u otra aplicación de videollamadas."
   },
   {
    "id": "p1-4",
@@ -122,7 +122,7 @@
    "color": 0,
    "align": "left",
    "en": "Encourage your special guest to think of some fun questions to ask after reading the book to help your child engage more deeply with the story. For example:",
-   "es": null
+   "es": "Anime a su invitado especial a pensar en algunas preguntas divertidas para hacer después de leer el libro, para que su hijo se involucre más con el cuento. Por ejemplo:"
   },
   {
    "id": "p1-5",
@@ -144,7 +144,7 @@
    "color": 0,
    "align": "left",
    "en": "What was each person’s favorite part of the story? Why?",
-   "es": null
+   "es": "¿Cuál fue la parte favorita de cada uno? ¿Por qué?"
   },
   {
    "id": "p1-6",
@@ -166,7 +166,7 @@
    "color": 0,
    "align": "left",
    "en": "Who was your favorite character?",
-   "es": null
+   "es": "¿Quién fue tu personaje favorito?"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you like about this character?",
-   "es": null
+   "es": "¿Qué te gusta de este personaje?"
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "Would they want to be friends with this character? Why or why not?",
-   "es": null
+   "es": "¿Te gustaría ser amigo de este personaje? ¿Por qué sí o por qué no?"
   },
   {
    "id": "p1-9",
@@ -232,7 +232,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think will happen next in the story?",
-   "es": null
+   "es": "¿Qué crees que pasará después en el cuento?"
   }
  ]
 }

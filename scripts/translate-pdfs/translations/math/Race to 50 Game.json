@@ -151,7 +151,7 @@
    "color": 0,
    "align": "left",
    "en": "2 Dice Race to 50 Scoresheet or paper to record each round’s totals Pencil",
-   "es": "2 dados Hoja de puntos de Carrera al 50 o papel para anotar los totales de cada ronda Lápiz"
+   "es": "2 dados<br>Hoja de puntos de Carrera al 50 o papel para anotar los totales de cada ronda<br>Lápiz"
   },
   {
    "id": "p1-6",
@@ -427,7 +427,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game Variations</u></b> <b><u>Easier</u></b>",
-   "es": "<b><u>Variantes del juego</u></b> <b><u>Más fácil</u></b>"
+   "es": "<b><u>Variantes del juego</u></b><br><b><u>Más fácil</u></b>"
   },
   {
    "id": "p1-17",
@@ -587,7 +587,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Record your score at the end of each turn. The first player to score 50 or more wins the</b> <b>game!</b> <b><u>Game 1</u></b>",
-   "es": "<b>Anota tu puntaje al final de cada turno. ¡El primer jugador en llegar a 50 o más gana el</b> <b>juego!</b> <b><u>Juego 1</u></b>"
+   "es": "<b>Anota tu puntaje al final de cada turno. ¡El primer jugador en llegar a 50 o más gana el juego!</b><br><b><u>Juego 1</u></b>"
   },
   {
    "id": "p2-4",

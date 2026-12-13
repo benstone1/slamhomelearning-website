@@ -21,7 +21,7 @@
    "color": 36608,
    "align": "left",
    "en": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWw",
-   "es": null
+   "es": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWw"
   },
   {
    "id": "p1-2",
@@ -43,7 +43,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Alphabet Book</b>",
-   "es": null
+   "es": "<b>Libro del alfabeto</b>"
   },
   {
    "id": "p1-3",
@@ -65,7 +65,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>by</b>",
-   "es": null
+   "es": "<b>de</b>"
   },
   {
    "id": "p1-4",
@@ -87,7 +87,7 @@
    "color": 9720320,
    "align": "left",
    "en": "XxYyZzAaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUu",
-   "es": null
+   "es": "XxYyZzAaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUu"
   },
   {
    "id": "p1-5",
@@ -109,7 +109,7 @@
    "color": 0,
    "align": "left",
    "en": "©SLAM 2021",
-   "es": null
+   "es": "©SLAM 2021"
   },
   {
    "id": "p2-1",
@@ -131,7 +131,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">A</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">A</span> de"
   },
   {
    "id": "p2-2",
@@ -153,7 +153,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">Z</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">Z</span> de"
   },
   {
    "id": "p3-1",
@@ -175,7 +175,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">Y</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">Y</span> de"
   },
   {
    "id": "p3-2",
@@ -197,7 +197,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">B</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">B</span> de"
   },
   {
    "id": "p4-1",
@@ -219,7 +219,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">X</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">X</span> de"
   },
   {
    "id": "p4-2",
@@ -241,7 +241,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">C</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">C</span> de"
   },
   {
    "id": "p5-1",
@@ -263,7 +263,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">W</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">W</span> de"
   },
   {
    "id": "p5-2",
@@ -285,7 +285,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">D</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">D</span> de"
   },
   {
    "id": "p6-1",
@@ -307,7 +307,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">E</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">E</span> de"
   },
   {
    "id": "p6-2",
@@ -329,7 +329,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">V</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">V</span> de"
   },
   {
    "id": "p7-1",
@@ -351,7 +351,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">F</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">F</span> de"
   },
   {
    "id": "p7-2",
@@ -373,7 +373,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">U</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">U</span> de"
   },
   {
    "id": "p8-1",
@@ -395,7 +395,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">G</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">G</span> de"
   },
   {
    "id": "p8-2",
@@ -417,7 +417,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">T</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">T</span> de"
   },
   {
    "id": "p9-1",
@@ -439,7 +439,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">H</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">H</span> de"
   },
   {
    "id": "p9-2",
@@ -461,7 +461,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">S</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">S</span> de"
   },
   {
    "id": "p10-1",
@@ -483,7 +483,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">I</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">I</span> de"
   },
   {
    "id": "p10-2",
@@ -505,7 +505,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">R</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">R</span> de"
   },
   {
    "id": "p11-1",
@@ -527,7 +527,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">J</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">J</span> de"
   },
   {
    "id": "p11-2",
@@ -549,7 +549,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">Q</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">Q</span> de"
   },
   {
    "id": "p12-1",
@@ -571,7 +571,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">K</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">K</span> de"
   },
   {
    "id": "p12-2",
@@ -593,7 +593,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">P</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">P</span> de"
   },
   {
    "id": "p13-1",
@@ -615,7 +615,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">L</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">L</span> de"
   },
   {
    "id": "p13-2",
@@ -637,7 +637,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">O</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">O</span> de"
   },
   {
    "id": "p14-1",
@@ -659,7 +659,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">M</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">M</span> de"
   },
   {
    "id": "p14-2",
@@ -681,7 +681,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">N</span> is for",
-   "es": null
+   "es": "<span style=\"font-size:42px\">N</span> de"
   }
  ]
 }

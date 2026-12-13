@@ -151,7 +151,7 @@
    "color": 0,
    "align": "left",
    "en": "One deck of playing cards Paper and pencil for keeping score and drawing pictures to figure out the total",
-   "es": "Una baraja de cartas Papel y lápiz para anotar los puntos y hacer dibujos para calcular el total"
+   "es": "Una baraja de cartas<br>Papel y lápiz para anotar los puntos y hacer dibujos para calcular el total"
   },
   {
    "id": "p1-6",
@@ -616,7 +616,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game Variations</u></b> <b><u>Easier</u></b>",
-   "es": "<b><u>Variantes del juego</u></b> <b><u>Más fácil</u></b>"
+   "es": "<b><u>Variantes del juego</u></b><br><b><u>Más fácil</u></b>"
   },
   {
    "id": "p2-7",

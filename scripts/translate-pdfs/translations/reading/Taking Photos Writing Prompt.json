@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Taking Photos Writing Prompt</u></b>",
-   "es": null
+   "es": "<b><u>Escribir a partir de fotos</u></b>"
   },
   {
    "id": "p1-2",
@@ -64,7 +64,7 @@
    "color": 0,
    "align": "left",
    "en": "Taking photos can become an exciting storytelling adventure! This activity helps your child notice details and use their imagination to create captions or stories inspired by their own photographs",
-   "es": null
+   "es": "¡Tomar fotos puede convertirse en una emocionante aventura para contar historias! Esta actividad ayuda a su hijo a fijarse en los detalles y a usar su imaginación para crear pies de foto o cuentos inspirados en sus propias fotografías."
   },
   {
    "id": "p1-3",
@@ -93,7 +93,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>What You’ll Need</u></b>",
-   "es": null
+   "es": "<b><u>Qué necesitan</u></b>"
   },
   {
    "id": "p1-4",
@@ -136,7 +136,7 @@
    "color": 0,
    "align": "left",
    "en": "Phone or camera Paper and pencil or a notebook Colored pencils or markers (optional) Stapler (if making a book)",
-   "es": null
+   "es": "Teléfono o cámara<br>Papel y lápiz o un cuaderno<br>Lápices de colores o marcadores (opcional)<br>Engrapadora (si van a hacer un libro)"
   },
   {
    "id": "p1-5",
@@ -165,7 +165,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Here’s How</u></b>",
-   "es": null
+   "es": "<b><u>Cómo hacerlo</u></b>"
   },
   {
    "id": "p1-6",
@@ -187,7 +187,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Go for a Walk</b>",
-   "es": null
+   "es": "<b>1. Salgan a caminar</b>"
   },
   {
    "id": "p1-7",
@@ -216,7 +216,7 @@
    "color": 0,
    "align": "left",
    "en": "Take a short walk around your neighborhood or nearby park. Bring your phone or a camera and let your child take pictures of things that catch their attention.",
-   "es": null
+   "es": "Den un paseo corto por el vecindario o un parque cercano. Lleven el teléfono o una cámara y deje que su hijo tome fotos de lo que le llame la atención."
   },
   {
    "id": "p1-8",
@@ -238,7 +238,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Choose a Photo</b>",
-   "es": null
+   "es": "<b>2. Elijan una foto</b>"
   },
   {
    "id": "p1-9",
@@ -260,7 +260,7 @@
    "color": 0,
    "align": "left",
    "en": "Have your child look through the photos and decide if they want to:",
-   "es": null
+   "es": "Pida a su hijo que mire las fotos y decida si quiere:"
   },
   {
    "id": "p1-10",
@@ -282,7 +282,7 @@
    "color": 0,
    "align": "left",
    "en": "Make a book about all the photos",
-   "es": null
+   "es": "Hacer un libro con todas las fotos"
   },
   {
    "id": "p1-11",
@@ -304,7 +304,7 @@
    "color": 0,
    "align": "left",
    "en": "Select a few favorites",
-   "es": null
+   "es": "Elegir algunas favoritas"
   },
   {
    "id": "p1-12",
@@ -326,7 +326,7 @@
    "color": 0,
    "align": "left",
    "en": "Choose just one photo",
-   "es": null
+   "es": "Elegir solo una foto"
   },
   {
    "id": "p1-13",
@@ -348,7 +348,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Print Your Selected Photo(s)</b>",
-   "es": null
+   "es": "<b>3. Impriman la foto o las fotos elegidas</b>"
   },
   {
    "id": "p1-14",
@@ -370,7 +370,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>4. Brainstorm what to Write</b>",
-   "es": null
+   "es": "<b>4. Piensen qué escribir</b>"
   },
   {
    "id": "p1-15",
@@ -392,7 +392,7 @@
    "color": 0,
    "align": "left",
    "en": "Help your child think aloud about what to write.",
-   "es": null
+   "es": "Ayude a su hijo a pensar en voz alta sobre qué escribir."
   },
   {
    "id": "p2-1",
@@ -414,7 +414,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>If Writing Captions</b>",
-   "es": null
+   "es": "<b>Si van a escribir pies de foto</b>"
   },
   {
    "id": "p2-2",
@@ -443,7 +443,7 @@
    "color": 0,
    "align": "left",
    "en": "Choose one or two questions to guide their thinking. You can even use a question as a sentence starter. For example, “I found this photo interesting because…”",
-   "es": null
+   "es": "Elijan una o dos preguntas para guiar su razonamiento. Incluso pueden usar una pregunta para empezar la oración. Por ejemplo: “Esta foto me pareció interesante porque…”"
   },
   {
    "id": "p2-3",
@@ -465,7 +465,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Questions to Consider:</b>",
-   "es": null
+   "es": "<b>Preguntas para pensar:</b>"
   },
   {
    "id": "p2-4",
@@ -487,7 +487,7 @@
    "color": 0,
    "align": "left",
    "en": "Why did you select this photo?",
-   "es": null
+   "es": "¿Por qué elegiste esta foto?"
   },
   {
    "id": "p2-5",
@@ -509,7 +509,7 @@
    "color": 0,
    "align": "left",
    "en": "What is happening in the photo?",
-   "es": null
+   "es": "¿Qué está pasando en la foto?"
   },
   {
    "id": "p2-6",
@@ -531,7 +531,7 @@
    "color": 0,
    "align": "left",
    "en": "Who or what is in the photo?",
-   "es": null
+   "es": "¿Quién o qué aparece en la foto?"
   },
   {
    "id": "p2-7",
@@ -553,7 +553,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you ﬁnd interesting about the photo?",
-   "es": null
+   "es": "¿Qué te parece interesante de la foto?"
   },
   {
    "id": "p2-8",
@@ -575,7 +575,7 @@
    "color": 0,
    "align": "left",
    "en": "What’s in the background?",
-   "es": null
+   "es": "¿Qué hay en el fondo?"
   },
   {
    "id": "p2-9",
@@ -597,7 +597,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>5. Write the Captions</b>",
-   "es": null
+   "es": "<b>5. Escriban los pies de foto</b>"
   },
   {
    "id": "p2-10",
@@ -640,7 +640,7 @@
    "color": 0,
    "align": "left",
    "en": "Writing is a complex task for young learners. It asks them to think of an idea, hold it in their memory and use their knowledge of letter/sound correspondence to put their thoughts on paper. The goal of this activity is to make writing fun, meaningful and imaginative, not stressful.",
-   "es": null
+   "es": "Escribir es una tarea compleja para los niños pequeños. Requiere pensar en una idea, mantenerla en la memoria y usar lo que saben de la correspondencia entre letras y sonidos para poner sus ideas en papel. El objetivo de esta actividad es que escribir sea divertido, significativo e imaginativo, no estresante."
   },
   {
    "id": "p2-11",
@@ -669,7 +669,7 @@
    "color": 0,
    "align": "left",
    "en": "If your child doesn’t want to write, let them tell you what they want to say and you be the writer.",
-   "es": null
+   "es": "Si su hijo no quiere escribir, deje que le diga lo que quiere expresar y usted escriba."
   },
   {
    "id": "p2-12",
@@ -698,7 +698,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>For Kindergarteners</u></b>",
-   "es": null
+   "es": "<b><u>Para niños de kínder</u></b>"
   },
   {
    "id": "p2-13",
@@ -734,7 +734,7 @@
    "color": 0,
    "align": "left",
    "en": "Kindergarteners are still learning letter/sound correspondence, so writing is especially challenging. If they want to write, help them by asking for the beginning and ending sounds of a word.",
-   "es": null
+   "es": "Los niños de kínder todavía están aprendiendo la correspondencia entre letras y sonidos, por lo que escribir les resulta especialmente difícil. Si quieren escribir, ayúdelos preguntándoles por los sonidos inicial y final de cada palabra."
   },
   {
    "id": "p2-14",
@@ -763,7 +763,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>For First Graders</u></b>",
-   "es": null
+   "es": "<b><u>Para niños de primer grado</u></b>"
   },
   {
    "id": "p2-15",
@@ -799,7 +799,7 @@
    "color": 0,
    "align": "left",
    "en": "Encourage your child to do some of the writing using the skills they are learning in school. If at any point they become overwhelmed, switch roles and to you can write while they share ideas.",
-   "es": null
+   "es": "Anime a su hijo a escribir una parte usando las habilidades que está aprendiendo en la escuela. Si en algún momento se siente abrumado, cambien de papel y usted escriba mientras él comparte sus ideas."
   },
   {
    "id": "p2-16",
@@ -828,7 +828,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>For Second Graders</u></b>",
-   "es": null
+   "es": "<b><u>Para niños de segundo grado</u></b>"
   },
   {
    "id": "p2-17",
@@ -871,7 +871,7 @@
    "color": 0,
    "align": "left",
    "en": "Your child can take a more active role in writing. Encourage them to use their skills to sound unfamiliar words. Don’t worry about perfect spelling. If they can read it back, it’s successful! If they ﬁnd writing challenging, feel free to let them dictate what they want to write.",
-   "es": null
+   "es": "Su hijo puede tener un papel más activo al escribir. Anímelo a usar sus habilidades para descifrar los sonidos de palabras desconocidas. No se preocupe por la ortografía perfecta. Si puede volver a leer lo que escribió, ¡es un éxito! Si escribir le resulta difícil, deje que le dicte lo que quiere escribir."
   },
   {
    "id": "p2-18",
@@ -893,7 +893,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>6. Add a Title Page</b>",
-   "es": null
+   "es": "<b>6. Agreguen una portada</b>"
   },
   {
    "id": "p2-19",
@@ -922,7 +922,7 @@
    "color": 0,
    "align": "left",
    "en": "Encourage your child to make a title page. Possible titles could be “Photos from My Neighborhood” or “What Caught My Eye.”",
-   "es": null
+   "es": "Anime a su hijo a hacer una portada. Algunos títulos posibles son “Fotos de mi vecindario” o “Lo que me llamó la atención”."
   },
   {
    "id": "p3-1",
@@ -944,7 +944,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>7. Read</b>",
-   "es": null
+   "es": "<b>7. Lean</b>"
   },
   {
    "id": "p3-2",
@@ -973,7 +973,7 @@
    "color": 0,
    "align": "left",
    "en": "Children love reading what they’ve written. Depending on your child’s reading level, you can read it aloud or take turns.",
-   "es": null
+   "es": "A los niños les encanta leer lo que escribieron. Según el nivel de lectura de su hijo, usted puede leerlo en voz alta o pueden turnarse."
   },
   {
    "id": "p3-3",
@@ -995,7 +995,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>8. Save and Share</b>",
-   "es": null
+   "es": "<b>8. Guarden y compartan</b>"
   },
   {
    "id": "p3-4",
@@ -1031,7 +1031,7 @@
    "color": 0,
    "align": "left",
    "en": "Keep the ﬁnished writing in a safe place so your child can read it again. Encourage them to share their work with family or close friends. They will also love seeing the photos your child took and reading what they’ve written!",
-   "es": null
+   "es": "Guarden el trabajo terminado en un lugar seguro para que su hijo pueda volver a leerlo. Anímelo a compartirlo con familiares o amigos cercanos. ¡A ellos también les encantará ver las fotos que tomó su hijo y leer lo que escribió!"
   },
   {
    "id": "p3-5",
@@ -1067,7 +1067,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Extension Activity</u></b> <b>Writing a Story</b>",
-   "es": null
+   "es": "<b><u>Actividad adicional</u></b><br><b>Escribir un cuento</b>"
   },
   {
    "id": "p3-6",
@@ -1089,7 +1089,7 @@
    "color": 0,
    "align": "left",
    "en": "If your child is ready for an extra challenge, turn one of their photos into a story!",
-   "es": null
+   "es": "Si su hijo está listo para un desafío adicional, ¡conviertan una de sus fotos en un cuento!"
   },
   {
    "id": "p3-7",
@@ -1125,7 +1125,7 @@
    "color": 0,
    "align": "left",
    "en": "Have your child choose one photo and work together to imagine what could be happening in the picture. Talk through ideas before writing. Remind your child that every story has a beginning, middle and end.",
-   "es": null
+   "es": "Pida a su hijo que elija una foto e imaginen juntos qué podría estar pasando en ella. Conversen sobre las ideas antes de escribir. Recuérdele que todo cuento tiene un principio, un desarrollo y un final."
   },
   {
    "id": "p3-8",
@@ -1147,7 +1147,7 @@
    "color": 0,
    "align": "left",
    "en": "Questions to consider before writing the story are:",
-   "es": null
+   "es": "Algunas preguntas para pensar antes de escribir el cuento:"
   },
   {
    "id": "p3-9",
@@ -1169,7 +1169,7 @@
    "color": 0,
    "align": "left",
    "en": "Who are the main characters?",
-   "es": null
+   "es": "¿Quiénes son los personajes principales?"
   },
   {
    "id": "p3-10",
@@ -1191,7 +1191,7 @@
    "color": 0,
    "align": "left",
    "en": "Where does the story take place?",
-   "es": null
+   "es": "¿Dónde sucede el cuento?"
   },
   {
    "id": "p3-11",
@@ -1213,7 +1213,7 @@
    "color": 0,
    "align": "left",
    "en": "What change or surprise happens to the main character?",
-   "es": null
+   "es": "¿Qué cambio o sorpresa le pasa al personaje principal?"
   },
   {
    "id": "p3-12",
@@ -1235,7 +1235,7 @@
    "color": 0,
    "align": "left",
    "en": "How does the story end?",
-   "es": null
+   "es": "¿Cómo termina el cuento?"
   },
   {
    "id": "p3-13",
@@ -1285,7 +1285,7 @@
    "color": 0,
    "align": "left",
    "en": "For this activity, it’s recommended that you be the writer. Story writing is complex and requires your child to organize many ideas at once. By writing down what your child says, you allow them to focus on the story without the challenge of getting the words on the page. When you are ﬁnished, read the story back to your child so they can hear their words come to life.",
-   "es": null
+   "es": "Para esta actividad, se recomienda que usted escriba. Escribir un cuento es complejo y requiere que su hijo organice muchas ideas a la vez. Al escribir lo que su hijo dice, le permite concentrarse en el cuento sin el desafío de poner las palabras en el papel. Al terminar, léale el cuento para que escuche cómo cobran vida sus palabras."
   }
  ]
 }

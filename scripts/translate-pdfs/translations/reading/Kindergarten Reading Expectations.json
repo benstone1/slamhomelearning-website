@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Kindergarten Reading Expectations</u></b>",
-   "es": null
+   "es": "<b><u>Expectativas de lectura en kínder</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
-   "es": null
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fall</u></b>",
-   "es": null
+   "es": "<b><u>Otoño</u></b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "Can listen attentively when hearing a story",
-   "es": null
+   "es": "Escucha con atención cuando le leen un cuento"
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "Can follow 1-2 directions",
-   "es": null
+   "es": "Sigue 1 o 2 instrucciones"
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "Can interact with a book (knows where the first page is, words go from left to right, etc.)",
-   "es": null
+   "es": "Interactúa con un libro (sabe dónde está la primera página, que las palabras van de izquierda a derecha, etc.)"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "Can recognize some letters, especially the letter names of the letters in their first name",
-   "es": null
+   "es": "Reconoce algunas letras, sobre todo los nombres de las letras de su nombre"
   },
   {
    "id": "p1-8",
@@ -217,7 +217,7 @@
    "color": 0,
    "align": "left",
    "en": "Knows all of the letter/sound matches taught at this point in their classroom (e.g. h, /h/)",
-   "es": null
+   "es": "Conoce todas las correspondencias entre letras y sonidos enseñadas hasta ese momento en su clase (p. ej., h, /h/)"
   },
   {
    "id": "p1-9",
@@ -239,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "Can begin to isolate the first sound in a word (e.g. mat - /m/)",
-   "es": null
+   "es": "Empieza a aislar el primer sonido de una palabra (p. ej., mat: /m/)"
   },
   {
    "id": "p1-10",
@@ -268,7 +268,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Spring</u></b>",
-   "es": null
+   "es": "<b><u>Primavera</u></b>"
   },
   {
    "id": "p1-11",
@@ -290,7 +290,7 @@
    "color": 0,
    "align": "left",
    "en": "Can recognize all uppercase and lowercase letters of the alphabet",
-   "es": null
+   "es": "Reconoce todas las letras mayúsculas y minúsculas del alfabeto"
   },
   {
    "id": "p1-12",
@@ -312,7 +312,7 @@
    "color": 0,
    "align": "left",
    "en": "Can isolate the first sound in a word (e.g. mat - /m/)",
-   "es": null
+   "es": "Aísla el primer sonido de una palabra (p. ej., mat: /m/)"
   },
   {
    "id": "p1-13",
@@ -334,7 +334,7 @@
    "color": 0,
    "align": "left",
    "en": "Can isolate the last sound in a word (e.g. top - /p/",
-   "es": null
+   "es": "Aísla el último sonido de una palabra (p. ej., top: /p/)"
   },
   {
    "id": "p1-14",
@@ -356,7 +356,7 @@
    "color": 0,
    "align": "left",
    "en": "With assistance, can isolate the middle sound in a word (e.g. win - /ï/)",
-   "es": null
+   "es": "Con ayuda, aísla el sonido del medio de una palabra (p. ej., win: /ĭ/)"
   },
   {
    "id": "p1-15",
@@ -385,7 +385,7 @@
    "color": 0,
    "align": "left",
    "en": "With assistance, can blend sounds (phonemes) in one-syllable words (e.g. cat = /k/ /a/ /t/)",
-   "es": null
+   "es": "Con ayuda, une sonidos (fonemas) en palabras de una sílaba (p. ej., cat = /k/ /a/ /t/)"
   },
   {
    "id": "p1-16",
@@ -407,7 +407,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read some CVC words with short vowel sounds (bat, him, pen, rug, job)",
-   "es": null
+   "es": "Lee algunas palabras CVC con vocales cortas (bat, him, pen, rug, job)"
   },
   {
    "id": "p1-17",
@@ -436,7 +436,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read Kindergarten high frequency words by sight (e.g. I, a, the, and, etc.)",
-   "es": null
+   "es": "Lee a simple vista palabras de uso frecuente de kínder (p. ej., I, a, the, and, etc.)"
   },
   {
    "id": "p1-18",
@@ -458,7 +458,7 @@
    "color": 0,
    "align": "left",
    "en": "Can correctly write their first name",
-   "es": null
+   "es": "Escribe correctamente su nombre"
   },
   {
    "id": "p1-19",
@@ -487,7 +487,7 @@
    "color": 0,
    "align": "left",
    "en": "Using their knowledge of letter/sound correspondence when writing (e.g. I can laugh might be written as “i cn lf”)",
-   "es": null
+   "es": "Usa lo que sabe de la correspondencia entre letras y sonidos al escribir (p. ej., “I can laugh” podría escribirse “i cn lf”)"
   }
  ]
 }

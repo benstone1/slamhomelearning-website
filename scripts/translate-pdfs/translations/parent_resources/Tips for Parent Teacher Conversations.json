@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Tips for Parent Teacher Conversations</u></b>",
-   "es": null
+   "es": "<b><u>Consejos para conversar con el maestro</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>1) Getting Ready</u></b>",
-   "es": null
+   "es": "<b><u>1) Cómo prepararse</u></b>"
   },
   {
    "id": "p1-3",
@@ -79,7 +79,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Think about your goals</b>",
-   "es": null
+   "es": "<b>1. Piense en sus objetivos</b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "What are you most interested in wanting to learn about your child (e.g. their math progress, attention, friendships).",
-   "es": null
+   "es": "¿Qué es lo que más le interesa saber sobre su hijo? (p. ej., su progreso en matemáticas, su atención, sus amistades)."
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "Write down 2-3 main questions so you don’t forget to ask them during your conversation.",
-   "es": null
+   "es": "Anote 2 o 3 preguntas principales para no olvidar hacerlas durante la conversación."
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Gather what you’ve noticed at home</b>",
-   "es": null
+   "es": "<b>2. Reúna lo que ha observado en casa</b>"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "Share your observations on what you are seeing (e.g. your child avoids reading but enjoys working on math homework or gets discouraged when writing).",
-   "es": null
+   "es": "Comparta lo que ha observado (p. ej., su hijo evita leer pero disfruta la tarea de matemáticas, o se desanima al escribir)."
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "Give speciﬁc examples to help illustrate your points",
-   "es": null
+   "es": "Dé ejemplos concretos para ilustrar lo que quiere decir."
   },
   {
    "id": "p1-9",
@@ -232,7 +232,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Talk with your child</b>",
-   "es": null
+   "es": "<b>3. Hable con su hijo</b>"
   },
   {
    "id": "p1-10",
@@ -268,7 +268,7 @@
    "color": 0,
    "align": "left",
    "en": "In a relaxed way, check in with your child to learn how they are feeling about school or a speciﬁc subject. This helps you understand your child’s perspective and prepares you for the conversation with their teacher.",
-   "es": null
+   "es": "De manera relajada, pregúntele a su hijo cómo se siente con la escuela o con una materia en particular. Esto le ayuda a entender el punto de vista de su hijo y lo prepara para la conversación con el maestro."
   },
   {
    "id": "p1-11",
@@ -297,7 +297,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>2) During the Conversation</u></b>",
-   "es": null
+   "es": "<b><u>2) Durante la conversación</u></b>"
   },
   {
    "id": "p1-12",
@@ -319,7 +319,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Come with an open mind</b>",
-   "es": null
+   "es": "<b>1. Llegue con la mente abierta</b>"
   },
   {
    "id": "p1-13",
@@ -348,7 +348,7 @@
    "color": 0,
    "align": "left",
    "en": "Teachers want to support your child. Approaching the conversation positively helps set a collaborative tone",
-   "es": null
+   "es": "Los maestros quieren apoyar a su hijo. Abordar la conversación de forma positiva ayuda a crear un ambiente de colaboración."
   },
   {
    "id": "p1-14",
@@ -377,7 +377,7 @@
    "color": 0,
    "align": "left",
    "en": "You might begin by sharing something your child is enjoying about school. Teachers are at their best when they feel you’re working together as a team.",
-   "es": null
+   "es": "Puede empezar contando algo que a su hijo le gusta de la escuela. Los maestros dan lo mejor de sí cuando sienten que trabajan juntos como equipo."
   },
   {
    "id": "p1-15",
@@ -399,7 +399,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Ask open-ended questions</b>",
-   "es": null
+   "es": "<b>2. Haga preguntas abiertas</b>"
   },
   {
    "id": "p1-16",
@@ -428,7 +428,7 @@
    "color": 0,
    "align": "left",
    "en": "Open-ended questions encourage more thoughtful, detailed responses. Instead of asking “Are they doing ok in school?“ Try:",
-   "es": null
+   "es": "Las preguntas abiertas invitan a respuestas más pensadas y detalladas. En lugar de preguntar “¿Le va bien en la escuela?”, pruebe con:"
   },
   {
    "id": "p1-17",
@@ -450,7 +450,7 @@
    "color": 0,
    "align": "left",
    "en": "“What are some of their strengths in math?”",
-   "es": null
+   "es": "“¿Cuáles son sus fortalezas en matemáticas?”"
   },
   {
    "id": "p1-18",
@@ -472,7 +472,7 @@
    "color": 0,
    "align": "left",
    "en": "“What skills should we focus on at home?”",
-   "es": null
+   "es": "“¿En qué habilidades debemos enfocarnos en casa?”"
   },
   {
    "id": "p1-19",
@@ -494,7 +494,7 @@
    "color": 0,
    "align": "left",
    "en": "“What challenges are you noticing with their reading?”",
-   "es": null
+   "es": "“¿Qué dificultades nota en su lectura?”"
   },
   {
    "id": "p1-20",
@@ -516,7 +516,7 @@
    "color": 0,
    "align": "left",
    "en": "How do they handle new or diQicult tasks?”",
-   "es": null
+   "es": "“¿Cómo maneja las tareas nuevas o difíciles?”"
   },
   {
    "id": "p1-21",
@@ -538,7 +538,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Listen and take notes</b>",
-   "es": null
+   "es": "<b>3. Escuche y tome notas</b>"
   },
   {
    "id": "p1-22",
@@ -567,7 +567,7 @@
    "color": 0,
    "align": "left",
    "en": "Your child’s teacher spends many hours observing your child and has valuable insights into their academic, emotional and social growth. Take time to listen fully.",
-   "es": null
+   "es": "El maestro de su hijo pasa muchas horas observándolo y tiene información valiosa sobre su desarrollo académico, emocional y social. Tómese el tiempo de escuchar con atención."
   },
   {
    "id": "p1-23",
@@ -596,7 +596,7 @@
    "color": 0,
    "align": "left",
    "en": "Taking notes helps you remember important points. This will be particularly helpful if one parent can’t attend the meeting.",
-   "es": null
+   "es": "Tomar notas le ayuda a recordar los puntos importantes. Esto es especialmente útil si uno de los padres no puede asistir a la reunión."
   },
   {
    "id": "p2-1",
@@ -618,7 +618,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>4. Share your thoughts</b>",
-   "es": null
+   "es": "<b>4. Comparta sus ideas</b>"
   },
   {
    "id": "p2-2",
@@ -654,7 +654,7 @@
    "color": 0,
    "align": "left",
    "en": "It’s helpful for your child’s teacher to hear what is happening at home. Children sometimes act diQerently at home than in school and your perspective can oQer important context.",
-   "es": null
+   "es": "Al maestro le sirve saber lo que pasa en casa. A veces los niños se comportan de manera diferente en casa que en la escuela, y su punto de vista puede aportar contexto importante."
   },
   {
    "id": "p2-3",
@@ -683,7 +683,7 @@
    "color": 0,
    "align": "left",
    "en": "Speciﬁc examples make your insights more useful and help the teacher see the full picture.",
-   "es": null
+   "es": "Los ejemplos concretos hacen que sus observaciones sean más útiles y ayudan al maestro a ver el panorama completo."
   },
   {
    "id": "p2-4",
@@ -705,7 +705,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>5. Ask for next steps</b>",
-   "es": null
+   "es": "<b>5. Pregunte por los próximos pasos</b>"
   },
   {
    "id": "p2-5",
@@ -734,7 +734,7 @@
    "color": 0,
    "align": "left",
    "en": "Leave with a clear understanding of what comes next. What will the teacher do? What can you be doing at home?",
-   "es": null
+   "es": "Salga con una idea clara de lo que sigue. ¿Qué hará el maestro? ¿Qué puede hacer usted en casa?"
   },
   {
    "id": "p2-6",
@@ -763,7 +763,7 @@
    "color": 0,
    "align": "left",
    "en": "Ask what will be the best way to check-in again: by email, phone, or another meeting? And when will that happen: in a few days, a week, a month?",
-   "es": null
+   "es": "Pregunte cuál será la mejor manera de volver a comunicarse: ¿por correo electrónico, por teléfono o en otra reunión? ¿Y cuándo: en unos días, en una semana, en un mes?"
   },
   {
    "id": "p2-7",
@@ -792,7 +792,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>3) After the Conversation</u></b>",
-   "es": null
+   "es": "<b><u>3) Después de la conversación</u></b>"
   },
   {
    "id": "p2-8",
@@ -814,7 +814,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Follow up</b>",
-   "es": null
+   "es": "<b>1. Dé seguimiento</b>"
   },
   {
    "id": "p2-9",
@@ -843,7 +843,7 @@
    "color": 0,
    "align": "left",
    "en": "Teachers appreciate a brief note or email thanking them for their time and suggestions. If you’ve already tried something at home, share how it’s going.",
-   "es": null
+   "es": "Los maestros agradecen una nota breve o un correo para darles las gracias por su tiempo y sus sugerencias. Si ya probó algo en casa, cuénteles cómo va."
   },
   {
    "id": "p2-10",
@@ -865,7 +865,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Stay in touch</b>",
-   "es": null
+   "es": "<b>2. Manténgase en contacto</b>"
   },
   {
    "id": "p2-11",
@@ -894,7 +894,7 @@
    "color": 0,
    "align": "left",
    "en": "You don’t need to wait for the teacher to reach out. Send a quick update after the time you agreed upon and share progress or ask follow-up questions.",
-   "es": null
+   "es": "No tiene que esperar a que el maestro se comunique con usted. Envíe una actualización breve después del tiempo que acordaron y comparta el progreso o haga preguntas de seguimiento."
   }
  ]
 }

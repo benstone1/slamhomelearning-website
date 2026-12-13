@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Key Reading Terms</u></b>",
-   "es": null
+   "es": "<b><u>Términos clave de lectura</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Phonics Instruc6on</u></b>",
-   "es": null
+   "es": "<b><u>Enseñanza de la fonética (phonics)</u></b>"
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "Teaches children the rela.onship between the le3ers (graphemes) of wri3en language and the individual sounds (phonemes) of spoken language.",
-   "es": null
+   "es": "Enseña a los niños la relación entre las letras (grafemas) del lenguaje escrito y los sonidos individuales (fonemas) del lenguaje hablado."
   },
   {
    "id": "p1-4",
@@ -122,7 +122,7 @@
    "color": 0,
    "align": "left",
    "en": "These programs follow the direct teaching of a set of le3er-sound rela.onships in a clearly deﬁned sequence. Direct Instruc.on is a hallmark of this kind of program with a belief that all concepts must be explicitly taught, nothing is leE to guess work.",
-   "es": null
+   "es": "Estos programas enseñan directamente un conjunto de relaciones entre letras y sonidos en una secuencia claramente definida. La enseñanza directa es característica de este tipo de programa, que parte de la idea de que todos los conceptos deben enseñarse de forma explícita y nada se deja a la adivinanza."
   },
   {
    "id": "p1-5",
@@ -158,7 +158,7 @@
    "color": 0,
    "align": "left",
    "en": "Research has shown that a systema.c program that follows the direct teaching of le3er/sound rela.onships in a clearly deﬁned sequence that is explicitly taught is the most eﬀec.ve way to learn how to read.",
-   "es": null
+   "es": "Las investigaciones han demostrado que un programa sistemático, que enseña de forma directa y explícita las relaciones entre letras y sonidos en una secuencia claramente definida, es la forma más eficaz de aprender a leer."
   },
   {
    "id": "p1-6",
@@ -187,7 +187,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>CVC Word</u></b>",
-   "es": null
+   "es": "<b><u>Palabra CVC</u></b>"
   },
   {
    "id": "p1-7",
@@ -209,7 +209,7 @@
    "color": 0,
    "align": "left",
    "en": "A word that has a consonant-vowel-consonant.",
-   "es": null
+   "es": "Una palabra formada por consonante-vocal-consonante."
   },
   {
    "id": "p1-8",
@@ -238,7 +238,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Base Word or Root Word</u></b>",
-   "es": null
+   "es": "<b><u>Palabra base o raíz</u></b>"
   },
   {
    "id": "p1-9",
@@ -267,7 +267,7 @@
    "color": 0,
    "align": "left",
    "en": "The main part of a word in which a preﬁx and/or suﬃx may be added (e.g. <b>write</b>, <b>re</b>write, writ<b>ing</b>).",
-   "es": null
+   "es": "La parte principal de una palabra a la que se le puede agregar un prefijo o un sufijo (p. ej., <b>write</b>, <b>re</b>write, writ<b>ing</b>)."
   },
   {
    "id": "p1-10",
@@ -296,7 +296,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Blend</u></b>",
-   "es": null
+   "es": "<b><u>Grupo consonántico (blend)</u></b>"
   },
   {
    "id": "p1-11",
@@ -325,7 +325,7 @@
    "color": 0,
    "align": "left",
    "en": "Two consonant sounds commonly found together in words, with the consonants retaining their separate sounds (e.g. <b>fr</b>og or la<b>st</b>).",
-   "es": null
+   "es": "Dos sonidos consonantes que suelen aparecer juntos en las palabras, y cada consonante conserva su propio sonido (p. ej., <b>fr</b>og o la<b>st</b>)."
   },
   {
    "id": "p1-12",
@@ -354,7 +354,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Digraph</u></b>",
-   "es": null
+   "es": "<b><u>Dígrafo</u></b>"
   },
   {
    "id": "p1-13",
@@ -376,7 +376,7 @@
    "color": 0,
    "align": "left",
    "en": "Two consonants represent one single speech sound (<b>ch</b>op, wi<b>sh</b>, <b>th</b>at, <b>wh</b>en, ba<b>ck</b>).",
-   "es": null
+   "es": "Dos consonantes que representan un solo sonido (<b>ch</b>op, wi<b>sh</b>, <b>th</b>at, <b>wh</b>en, ba<b>ck</b>)."
   },
   {
    "id": "p1-14",
@@ -405,7 +405,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Syllable</u></b>",
-   "es": null
+   "es": "<b><u>Sílaba</u></b>"
   },
   {
    "id": "p1-15",
@@ -441,7 +441,7 @@
    "color": 0,
    "align": "left",
    "en": "A word or a part of a word with a talking vowel. There are six syllable types: 1. Closed Syllable (e.g. c<b>a</b>t), 2. Vowel-Consonant-e (e.g. m<b>ake</b>), 3. Open Syllable (e.g. g<b>o</b>), 4. Vowel Team (e.g. r<b>ai</b>n, m<b>ee</b>t, c<b>oi</b>n), 5. R-Controlled (e.g. b<b>ar</b>n, c<b>or</b>n), 6. Consonant-le (e.g. ta<b>ble</b>)",
-   "es": null
+   "es": "Una palabra o parte de una palabra con un sonido vocal. Hay seis tipos de sílabas: 1. Sílaba cerrada (p. ej., c<b>a</b>t), 2. Vocal-consonante-e (p. ej., m<b>ake</b>), 3. Sílaba abierta (p. ej., g<b>o</b>), 4. Combinación de vocales (p. ej., r<b>ai</b>n, m<b>ee</b>t, c<b>oi</b>n), 5. Vocal con r (p. ej., b<b>ar</b>n, c<b>or</b>n), 6. Consonante + le (p. ej., ta<b>ble</b>)"
   },
   {
    "id": "p1-16",
@@ -470,7 +470,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Consonants</u></b>",
-   "es": null
+   "es": "<b><u>Consonantes</u></b>"
   },
   {
    "id": "p1-17",
@@ -499,7 +499,7 @@
    "color": 0,
    "align": "left",
    "en": "These are le3ers that represent certain speech sounds. They are made when our vocal tract is par.ally open or closed. They are all the le3ers of the English alphabet except a, e, i, o, and u.",
-   "es": null
+   "es": "Son letras que representan ciertos sonidos del habla. Se producen cuando el tracto vocal está parcialmente abierto o cerrado. Son todas las letras del alfabeto inglés excepto a, e, i, o y u."
   },
   {
    "id": "p2-1",
@@ -528,7 +528,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Vowels</u></b>",
-   "es": null
+   "es": "<b><u>Vocales</u></b>"
   },
   {
    "id": "p2-2",
@@ -571,7 +571,7 @@
    "color": 0,
    "align": "left",
    "en": "They are what give the rhythm to the English language. When we say a vowel, our mouth opens in a way that consonants do not. Vowels play an essen.al role in reading and are challenging for early readers because a variety of le3er combina.ons can make up addi.onal vowel sounds (e.g. ea says /ē/ such as heat and ay says /ā/ such as day).",
-   "es": null
+   "es": "Son las que dan ritmo al idioma inglés. Al decir una vocal, la boca se abre de una manera distinta que con las consonantes. Las vocales tienen un papel esencial en la lectura y son difíciles para los lectores principiantes, porque distintas combinaciones de letras pueden formar otros sonidos vocales (p. ej., ea suena /ē/ como en heat y ay suena /ā/ como en day)."
   },
   {
    "id": "p2-3",
@@ -600,7 +600,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Decoding</u></b>",
-   "es": null
+   "es": "<b><u>Decodificación</u></b>"
   },
   {
    "id": "p2-4",
@@ -629,7 +629,7 @@
    "color": 0,
    "align": "left",
    "en": "This is the process that occurs in reading. It is segmen.ng the sounds represented by the le3ers in a word and then blending the sounds to make a meaningful word.",
-   "es": null
+   "es": "Es el proceso que ocurre al leer. Consiste en separar los sonidos que representan las letras de una palabra y luego unirlos para formar una palabra con significado."
   },
   {
    "id": "p2-5",
@@ -658,7 +658,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Sight Words/Trick Words/Dolch Words</u></b>",
-   "es": null
+   "es": "<b><u>Palabras de uso frecuente (sight words, trick words, palabras Dolch)</u></b>"
   },
   {
    "id": "p2-6",
@@ -687,7 +687,7 @@
    "color": 0,
    "align": "left",
    "en": "Words that do not follow the rules and are pronounced diﬀerently (e.g. was, said), OR are words that have spelling pa3erns that students have not learned yet (e.g. me, for).",
-   "es": null
+   "es": "Palabras que no siguen las reglas y se pronuncian de otra forma (p. ej., was, said), O palabras con patrones de ortografía que los alumnos todavía no han aprendido (p. ej., me, for)."
   },
   {
    "id": "p2-7",
@@ -716,7 +716,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fluency</u></b>",
-   "es": null
+   "es": "<b><u>Fluidez</u></b>"
   },
   {
    "id": "p2-8",
@@ -738,7 +738,7 @@
    "color": 0,
    "align": "left",
    "en": "The ability to read accurately, quickly and with expression.",
-   "es": null
+   "es": "La capacidad de leer con precisión, rapidez y expresión."
   },
   {
    "id": "p2-9",
@@ -767,7 +767,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Encoding</u></b>",
-   "es": null
+   "es": "<b><u>Codificación</u></b>"
   },
   {
    "id": "p2-10",
@@ -796,7 +796,7 @@
    "color": 0,
    "align": "left",
    "en": "This is the process that occurs in spelling. It is segmen.ng the sounds of a word, transla.ng each phoneme into its corresponding le3er and then spelling the word.",
-   "es": null
+   "es": "Es el proceso que ocurre al escribir (deletrear). Consiste en separar los sonidos de una palabra, convertir cada fonema en la letra correspondiente y luego escribir la palabra."
   },
   {
    "id": "p2-11",
@@ -825,7 +825,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Sentence</u></b>",
-   "es": null
+   "es": "<b><u>Oración</u></b>"
   },
   {
    "id": "p2-12",
@@ -847,7 +847,7 @@
    "color": 0,
    "align": "left",
    "en": "A sentence is about somebody or something doing something.",
-   "es": null
+   "es": "Una oración trata de alguien o algo que hace algo."
   },
   {
    "id": "p2-13",
@@ -869,7 +869,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Example 1</b>: Alex (somebody) sat (doing something) in a chair.",
-   "es": null
+   "es": "<b>Ejemplo 1</b>: Alex (alguien) se sentó (hace algo) en una silla."
   },
   {
    "id": "p2-14",
@@ -891,7 +891,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Example 2</b>: The dish (something) fell (doing something) oﬀ the table.",
-   "es": null
+   "es": "<b>Ejemplo 2</b>: El plato (algo) se cayó (hace algo) de la mesa."
   }
  ]
 }

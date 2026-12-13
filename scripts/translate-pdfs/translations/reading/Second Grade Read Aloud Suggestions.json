@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Second Grade Read Aloud Book Sugges3ons</u></b>",
-   "es": null
+   "es": "<b><u>Sugerencias de libros para leer en voz alta en segundo grado</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Picture Books</u></b>",
-   "es": null
+   "es": "<b><u>Libros ilustrados</u></b>"
   },
   {
    "id": "p1-3",
@@ -79,7 +79,7 @@
    "color": 0,
    "align": "left",
    "en": "Big Red Lollipop by Rushana Khan",
-   "es": null
+   "es": "Big Red Lollipop, de Rushana Khan"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>Cloudy with a Chance of Meatballs by Judy Barre&lt;</u>",
-   "es": null
+   "es": "<u>Cloudy with a Chance of Meatballs</u>, de Judy Barrett"
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "Dog Vs. Cat by Chris Gall",
-   "es": null
+   "es": "Dog Vs. Cat, de Chris Gall"
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>The Empty Pot by Demi</u>",
-   "es": null
+   "es": "<u>The Empty Pot</u>, de Demi"
   },
   {
    "id": "p1-7",
@@ -181,7 +181,7 @@
    "color": 0,
    "align": "left",
    "en": "Enemy Pie by Derek Munson",
-   "es": null
+   "es": "Enemy Pie, de Derek Munson"
   },
   {
    "id": "p1-8",
@@ -203,7 +203,7 @@
    "color": 0,
    "align": "left",
    "en": "June 29, 1999 by David Wiesner",
-   "es": null
+   "es": "June 29, 1999, de David Wiesner"
   },
   {
    "id": "p1-9",
@@ -225,7 +225,7 @@
    "color": 0,
    "align": "left",
    "en": "Kevin Henkes Books",
-   "es": null
+   "es": "Libros de Kevin Henkes"
   },
   {
    "id": "p1-10",
@@ -247,7 +247,7 @@
    "color": 0,
    "align": "left",
    "en": "Maddie’s Fridge by Lois Brandt",
-   "es": null
+   "es": "Maddie’s Fridge, de Lois Brandt"
   },
   {
    "id": "p1-11",
@@ -269,7 +269,7 @@
    "color": 0,
    "align": "left",
    "en": "The Manic Panic by Richa Jha and Mithila Ananth",
-   "es": null
+   "es": "The Manic Panic, de Richa Jha y Mithila Ananth"
   },
   {
    "id": "p1-12",
@@ -291,7 +291,7 @@
    "color": 0,
    "align": "left",
    "en": "Strega Nona by Tomie DePaola",
-   "es": null
+   "es": "Strega Nona, de Tomie DePaola"
   },
   {
    "id": "p1-13",
@@ -313,7 +313,7 @@
    "color": 0,
    "align": "left",
    "en": "Those Shoes by Maribeth Boelts",
-   "es": null
+   "es": "Those Shoes, de Maribeth Boelts"
   },
   {
    "id": "p1-14",
@@ -335,7 +335,7 @@
    "color": 0,
    "align": "left",
    "en": "Too Many Tamales by Greg Soto",
-   "es": null
+   "es": "Too Many Tamales, de Gary Soto"
   },
   {
    "id": "p1-15",
@@ -364,7 +364,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fairy Tales &amp; Trickster Tales</u></b>",
-   "es": null
+   "es": "<b><u>Cuentos de hadas y cuentos de embaucadores</u></b>"
   },
   {
    "id": "p1-16",
@@ -386,7 +386,7 @@
    "color": 0,
    "align": "left",
    "en": "Anansi and the Talking Melon retold by Eric A. Kimmel",
-   "es": null
+   "es": "Anansi and the Talking Melon, versión de Eric A. Kimmel"
   },
   {
    "id": "p1-17",
@@ -408,7 +408,7 @@
    "color": 0,
    "align": "left",
    "en": "Jack and the Beanstalk by Paul Galdone",
-   "es": null
+   "es": "Jack and the Beanstalk, de Paul Galdone"
   },
   {
    "id": "p1-18",
@@ -430,7 +430,7 @@
    "color": 0,
    "align": "left",
    "en": "Zomo the Rabbit by Gerald McDermo&lt;",
-   "es": null
+   "es": "Zomo the Rabbit, de Gerald McDermott"
   },
   {
    "id": "p1-19",
@@ -452,7 +452,7 @@
    "color": 0,
    "align": "left",
    "en": "Monkey by Gerald McDermo&lt;",
-   "es": null
+   "es": "Monkey, de Gerald McDermott"
   },
   {
    "id": "p2-1",
@@ -474,7 +474,7 @@
    "color": 0,
    "align": "left",
    "en": "Hansel and Gretel by Rika Lesser and Paul O. Zelinsky",
-   "es": null
+   "es": "Hansel and Gretel, de Rika Lesser y Paul O. Zelinsky"
   },
   {
    "id": "p2-2",
@@ -496,7 +496,7 @@
    "color": 0,
    "align": "left",
    "en": "Rapunzel by Paul O. Zelinsky",
-   "es": null
+   "es": "Rapunzel, de Paul O. Zelinsky"
   },
   {
    "id": "p2-3",
@@ -518,7 +518,7 @@
    "color": 0,
    "align": "left",
    "en": "Tops and Bo&lt;oms by Janet Stevens",
-   "es": null
+   "es": "Tops and Bottoms, de Janet Stevens"
   },
   {
    "id": "p2-4",
@@ -547,7 +547,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Chapter Books</u></b>",
-   "es": null
+   "es": "<b><u>Libros por capítulos</u></b>"
   },
   {
    "id": "p2-5",
@@ -569,7 +569,7 @@
    "color": 0,
    "align": "left",
    "en": "Charlo&lt;e’s Web by E.B. White",
-   "es": null
+   "es": "Charlotte’s Web, de E.B. White"
   },
   {
    "id": "p2-6",
@@ -591,7 +591,7 @@
    "color": 0,
    "align": "left",
    "en": "Chocolate Touch by Patrick Skene Catling",
-   "es": null
+   "es": "Chocolate Touch, de Patrick Skene Catling"
   },
   {
    "id": "p2-7",
@@ -613,7 +613,7 @@
    "color": 0,
    "align": "left",
    "en": "Gooseberry Park by Cynthia Rylant",
-   "es": null
+   "es": "Gooseberry Park, de Cynthia Rylant"
   },
   {
    "id": "p2-8",
@@ -635,7 +635,7 @@
    "color": 0,
    "align": "left",
    "en": "InvesVGators by John Patrick Green",
-   "es": null
+   "es": "InvestiGators, de John Patrick Green"
   },
   {
    "id": "p2-9",
@@ -664,7 +664,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>Keena Ford Books</u>",
-   "es": null
+   "es": "<u>Libros de Keena Ford</u>"
   },
   {
    "id": "p2-10",
@@ -686,7 +686,7 @@
    "color": 0,
    "align": "left",
    "en": "Ranger in Time by Kate Messner",
-   "es": null
+   "es": "Ranger in Time, de Kate Messner"
   },
   {
    "id": "p2-11",
@@ -708,7 +708,7 @@
    "color": 0,
    "align": "left",
    "en": "Tale of Desperaux by Kate DiCamillo",
-   "es": null
+   "es": "Tale of Despereaux, de Kate DiCamillo"
   },
   {
    "id": "p2-12",
@@ -737,7 +737,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>The World According to Humphrey by Be&lt;y G. Birney</u>",
-   "es": null
+   "es": "<u>The World According to Humphrey</u>, de Betty G. Birney"
   },
   {
    "id": "p2-13",
@@ -766,7 +766,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>Zoey and Sassafras Dragons and Marshmallows (series) by Asia Citro</u>",
-   "es": null
+   "es": "<u>Zoey and Sassafras Dragons and Marshmallows (serie)</u>, de Asia Citro"
   },
   {
    "id": "p2-14",
@@ -795,7 +795,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Nonﬁc3on</u></b>",
-   "es": null
+   "es": "<b><u>No ficción</u></b>"
   },
   {
    "id": "p2-15",
@@ -817,7 +817,7 @@
    "color": 0,
    "align": "left",
    "en": "Giant Pandas by Gail Gibbons",
-   "es": null
+   "es": "Giant Pandas, de Gail Gibbons"
   },
   {
    "id": "p2-16",
@@ -839,7 +839,7 @@
    "color": 0,
    "align": "left",
    "en": "The Honey Makers by Gail Gibbons",
-   "es": null
+   "es": "The Honey Makers, de Gail Gibbons"
   },
   {
    "id": "p2-17",
@@ -861,7 +861,7 @@
    "color": 0,
    "align": "left",
    "en": "I Survive Series",
-   "es": null
+   "es": "I Survived (serie)"
   },
   {
    "id": "p2-18",
@@ -883,7 +883,7 @@
    "color": 0,
    "align": "left",
    "en": "Iggy Peck Architect by Andrea Beaty",
-   "es": null
+   "es": "Iggy Peck Architect, de Andrea Beaty"
   },
   {
    "id": "p2-19",
@@ -905,7 +905,7 @@
    "color": 0,
    "align": "left",
    "en": "Snowﬂake Bentley by Jacqueline Briggs MarVn",
-   "es": null
+   "es": "Snowflake Bentley, de Jacqueline Briggs Martin"
   },
   {
    "id": "p2-20",
@@ -927,7 +927,7 @@
    "color": 0,
    "align": "left",
    "en": "Volcano Rising by Elizabeth Rusch",
-   "es": null
+   "es": "Volcano Rising, de Elizabeth Rusch"
   }
  ]
 }

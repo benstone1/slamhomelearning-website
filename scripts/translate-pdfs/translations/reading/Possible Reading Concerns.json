@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Possible Reading Concerns</u></b>",
-   "es": null
+   "es": "<b><u>Posibles señales de dificultades con la lectura</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Kindergarten &amp; First Graders</u></b>",
-   "es": null
+   "es": "<b><u>Kínder y primer grado</u></b>"
   },
   {
    "id": "p1-3",
@@ -79,7 +79,7 @@
    "color": 0,
    "align": "left",
    "en": "Failure to understand that words come apart.",
-   "es": null
+   "es": "No entiende que las palabras se pueden separar en partes."
   },
   {
    "id": "p1-4",
@@ -101,7 +101,7 @@
    "color": 0,
    "align": "left",
    "en": "Inability to learn to associate letters with sounds.",
-   "es": null
+   "es": "No logra aprender a relacionar las letras con sus sonidos."
   },
   {
    "id": "p1-5",
@@ -123,7 +123,7 @@
    "color": 0,
    "align": "left",
    "en": "Reading errors that show no connection to the sounds.",
-   "es": null
+   "es": "Comete errores de lectura que no tienen relación con los sonidos."
   },
   {
    "id": "p1-6",
@@ -152,7 +152,7 @@
    "color": 0,
    "align": "left",
    "en": "The inability to read common one-syllable words or sound out simple CVC words (e.g. cat, pin).",
-   "es": null
+   "es": "No puede leer palabras comunes de una sílaba ni descifrar palabras CVC sencillas (p. ej., cat, pin)."
   },
   {
    "id": "p1-7",
@@ -174,7 +174,7 @@
    "color": 0,
    "align": "left",
    "en": "Complaints about how hard reading is, or hiding when it is time to read.",
-   "es": null
+   "es": "Se queja de lo difícil que es leer o se esconde cuando es hora de leer."
   },
   {
    "id": "p1-8",
@@ -196,7 +196,7 @@
    "color": 0,
    "align": "left",
    "en": "A history of reading problems in the family.",
-   "es": null
+   "es": "Hay antecedentes de dificultades con la lectura en la familia."
   },
   {
    "id": "p1-9",
@@ -225,7 +225,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Second Grade</u></b>",
-   "es": null
+   "es": "<b><u>Segundo grado</u></b>"
   },
   {
    "id": "p1-10",
@@ -247,7 +247,7 @@
    "color": 0,
    "align": "left",
    "en": "Mispronunciation of long, unfamiliar, or complicated words.",
-   "es": null
+   "es": "Pronuncia mal palabras largas, desconocidas o complicadas."
   },
   {
    "id": "p1-11",
@@ -269,7 +269,7 @@
    "color": 0,
    "align": "left",
    "en": "Speech that is not fluent.",
-   "es": null
+   "es": "Su forma de hablar no es fluida."
   },
   {
    "id": "p1-12",
@@ -291,7 +291,7 @@
    "color": 0,
    "align": "left",
    "en": "Imprecise language, such as vague references to stuff or things instead of proper names.",
-   "es": null
+   "es": "Usa un lenguaje impreciso, como referencias vagas a “cosas” en lugar de los nombres correctos."
   },
   {
    "id": "p1-13",
@@ -313,7 +313,7 @@
    "color": 0,
    "align": "left",
    "en": "Needing a lot of time to respond to something orally.",
-   "es": null
+   "es": "Necesita mucho tiempo para responder algo oralmente."
   },
   {
    "id": "p1-14",
@@ -342,7 +342,7 @@
    "color": 0,
    "align": "left",
    "en": "Difficulty in remembering isolated pieces of verbal memory, trouble with dates, names, telephone numbers, random lists.",
-   "es": null
+   "es": "Le cuesta recordar datos verbales aislados: fechas, nombres, números de teléfono, listas sin orden."
   },
   {
    "id": "p1-15",
@@ -364,7 +364,7 @@
    "color": 0,
    "align": "left",
    "en": "Slow progress in acquiring reading skills.",
-   "es": null
+   "es": "Avanza lentamente en sus habilidades de lectura."
   },
   {
    "id": "p1-16",
@@ -386,7 +386,7 @@
    "color": 0,
    "align": "left",
    "en": "Lack of a strategy to read new words.",
-   "es": null
+   "es": "No tiene una estrategia para leer palabras nuevas."
   },
   {
    "id": "p1-17",
@@ -408,7 +408,7 @@
    "color": 0,
    "align": "left",
    "en": "Trouble reading unknown words.",
-   "es": null
+   "es": "Tiene dificultad para leer palabras desconocidas."
   },
   {
    "id": "p1-18",
@@ -430,7 +430,7 @@
    "color": 0,
    "align": "left",
    "en": "The inability to read small “function” words such as that, an, and in.",
-   "es": null
+   "es": "No puede leer palabras “funcionales” cortas como that, an e in."
   },
   {
    "id": "p1-19",
@@ -452,7 +452,7 @@
    "color": 0,
    "align": "left",
    "en": "Omitting parts of words when reading.",
-   "es": null
+   "es": "Omite partes de las palabras al leer."
   },
   {
    "id": "p1-20",
@@ -474,7 +474,7 @@
    "color": 0,
    "align": "left",
    "en": "Oral reading filled with substitutions, omissions, and mispronunciations.",
-   "es": null
+   "es": "Su lectura en voz alta tiene muchas sustituciones, omisiones y errores de pronunciación."
   }
  ]
 }

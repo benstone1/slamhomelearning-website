@@ -21,7 +21,7 @@
    "color": 0,
    "align": "left",
    "en": "Sample Page",
-   "es": null
+   "es": "Página de ejemplo"
   },
   {
    "id": "p1-2",
@@ -43,7 +43,7 @@
    "color": 0,
    "align": "center",
    "en": "©SLAM 2024",
-   "es": null
+   "es": "©SLAM 2024"
   },
   {
    "id": "p1-3",
@@ -65,7 +65,7 @@
    "color": 275455,
    "align": "left",
    "en": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz",
-   "es": null
+   "es": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz"
   },
   {
    "id": "p1-4",
@@ -87,7 +87,7 @@
    "color": 0,
    "align": "left",
    "en": "<span style=\"font-size:42px\">A</span> is for apple, ant, and alligator.",
-   "es": null
+   "es": "<span style=\"font-size:42px\">A</span> de apple, ant y alligator."
   },
   {
    "id": "p2-1",
@@ -109,7 +109,7 @@
    "color": 0,
    "align": "center",
    "en": "©SLAM 2024",
-   "es": null
+   "es": "©SLAM 2024"
   },
   {
    "id": "p2-2",
@@ -131,7 +131,7 @@
    "color": 275455,
    "align": "left",
    "en": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz",
-   "es": null
+   "es": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz"
   }
  ]
 }

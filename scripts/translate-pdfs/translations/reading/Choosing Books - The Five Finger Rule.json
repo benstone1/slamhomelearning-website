@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Five Finger Rule</u></b>",
-   "es": null
+   "es": "<b><u>La regla de los cinco dedos</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Steps to Using Five Finger Rule</u></b>",
-   "es": null
+   "es": "<b><u>Cómo usar la regla de los cinco dedos</u></b>"
   },
   {
    "id": "p1-3",
@@ -79,7 +79,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Have your child ﬂip to any page in the book they want to read.",
-   "es": null
+   "es": "1. Pida a su hijo que abra cualquier página del libro que quiere leer."
   },
   {
    "id": "p1-4",
@@ -101,7 +101,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Put a ﬁnger up for every word they struggle to read on the page.",
-   "es": null
+   "es": "2. Levante un dedo por cada palabra que le cueste leer en esa página."
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "3. If you have put up 5 ﬁngers before your child ﬁnishes the page, the book is too challenging for your child to read independently.",
-   "es": null
+   "es": "3. Si ya levantó 5 dedos antes de que su hijo termine la página, el libro es demasiado difícil para que lo lea solo."
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "4. If your child is very eager to read the book, try a diCerent page. It’s possible that the page you selected could be more diCicult than other pages in the story.",
-   "es": null
+   "es": "4. Si su hijo tiene muchas ganas de leer el libro, prueben otra página. Es posible que la página elegida sea más difícil que otras del libro."
   }
  ]
 }

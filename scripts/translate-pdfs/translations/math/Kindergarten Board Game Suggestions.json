@@ -83,7 +83,7 @@
    "color": 255,
    "align": "left",
    "en": "<b><u>Online Games</u></b> <b><u>Haga Games</u></b> <b><u>https://www.habausa.com/collections/games</u></b>",
-   "es": "<b><u>Juegos en línea</u></b> <b><u>Juegos de Haba</u></b> <b><u>https://www.habausa.com/collections/games</u></b>"
+   "es": "<b><u>Juegos en línea</u></b><br><b><u>Juegos de Haba</u></b><br><b><u>https://www.habausa.com/collections/games</u></b>"
   },
   {
    "id": "p1-3",
@@ -192,7 +192,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Cooperative Board Games</u></b> <b>Dinosaur Escape</b>",
-   "es": "<b><u>Juegos de mesa cooperativos</u></b> <b>Dinosaur Escape</b>"
+   "es": "<b><u>Juegos de mesa cooperativos</u></b><br><b>Dinosaur Escape</b>"
   },
   {
    "id": "p1-7",
@@ -272,7 +272,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Board Games</u></b> <b>Chutes and Ladders</b>",
-   "es": "<b><u>Juegos de mesa</u></b> <b>Chutes and Ladders (Serpientes y escaleras)</b>"
+   "es": "<b><u>Juegos de mesa</u></b><br><b>Chutes and Ladders (Serpientes y escaleras)</b>"
   },
   {
    "id": "p1-10",
@@ -374,7 +374,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Puzzle Games</u></b> <b>Ubongo Jr</b>",
-   "es": "<b><u>Juegos de rompecabezas</u></b> <b>Ubongo Jr</b>"
+   "es": "<b><u>Juegos de rompecabezas</u></b><br><b>Ubongo Jr</b>"
   }
  ]
 }

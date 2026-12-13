@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Holiday Scrapbook</u></b>",
-   "es": null
+   "es": "<b><u>Álbum de recuerdos de las vacaciones</u></b>"
   },
   {
    "id": "p1-2",
@@ -64,7 +64,7 @@
    "color": 0,
    "align": "left",
    "en": "Help your child remember all the fun things they did over a holiday by creating a special scrapbook together. Keep it in a special place as your child will love being able to look back at the drawings, photos and information that’s been included.",
-   "es": null
+   "es": "Ayude a su hijo a recordar todo lo divertido que hizo durante unas vacaciones creando juntos un álbum especial. Guárdenlo en un lugar especial: a su hijo le encantará volver a mirar los dibujos, las fotos y la información que incluyeron."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Possible Items</b>",
-   "es": null
+   "es": "<b>Materiales posibles</b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "Photos, drawings or small paper souvenirs like tickets, postcards or park maps",
-   "es": null
+   "es": "Fotos, dibujos o pequeños recuerdos de papel, como boletos, postales o mapas de parques"
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "Blank paper or a notebook",
-   "es": null
+   "es": "Hojas en blanco o un cuaderno"
   },
   {
    "id": "p1-6",
@@ -152,7 +152,7 @@
    "color": 0,
    "align": "left",
    "en": "Crayons, markers, or colored pencils",
-   "es": null
+   "es": "Crayones, marcadores o lápices de colores"
   },
   {
    "id": "p1-7",
@@ -174,7 +174,7 @@
    "color": 0,
    "align": "left",
    "en": "Stapler or tape",
-   "es": null
+   "es": "Engrapadora o cinta adhesiva"
   },
   {
    "id": "p1-8",
@@ -203,7 +203,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p1-9",
@@ -225,7 +225,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Gather Memories</b>",
-   "es": null
+   "es": "<b>1. Reúnan recuerdos</b>"
   },
   {
    "id": "p1-10",
@@ -254,7 +254,7 @@
    "color": 0,
    "align": "left",
    "en": "Talk with your child about the fun things they did during the holiday such as trips, playdates or visits to old or new places.",
-   "es": null
+   "es": "Converse con su hijo sobre las cosas divertidas que hizo durante las vacaciones, como viajes, ratos de juego con amigos o visitas a lugares conocidos o nuevos."
   },
   {
    "id": "p1-11",
@@ -276,7 +276,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Create the Pages</b>",
-   "es": null
+   "es": "<b>2. Hagan las páginas</b>"
   },
   {
    "id": "p1-12",
@@ -298,7 +298,7 @@
    "color": 0,
    "align": "left",
    "en": "On each page, ask your child to draw a picture or glue a photo of one special memory.",
-   "es": null
+   "es": "En cada página, pida a su hijo que haga un dibujo o pegue una foto de un recuerdo especial."
   },
   {
    "id": "p1-13",
@@ -320,7 +320,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Add Words</b>",
-   "es": null
+   "es": "<b>3. Agreguen palabras</b>"
   },
   {
    "id": "p1-14",
@@ -356,7 +356,7 @@
    "color": 0,
    "align": "left",
    "en": "Encourage your child to think of a short caption to write under the picture. If they are comfortable, have them write the caption, but if they are hesitant, they can dictate what they want you to write.",
-   "es": null
+   "es": "Anime a su hijo a pensar en un pie de foto corto para escribir debajo de la imagen. Si se siente cómodo, que lo escriba él; si duda, puede dictarle lo que quiere que usted escriba."
   },
   {
    "id": "p1-15",
@@ -378,7 +378,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>4. Make a Cover</b>",
-   "es": null
+   "es": "<b>4. Hagan una portada</b>"
   },
   {
    "id": "p1-16",
@@ -400,7 +400,7 @@
    "color": 0,
    "align": "left",
    "en": "Talk with your child about a title like, “Spring Break 2026” or “Winter Holiday Memories.”",
-   "es": null
+   "es": "Converse con su hijo sobre un título, como “Vacaciones de primavera 2026” o “Recuerdos de las fiestas de invierno”."
   },
   {
    "id": "p2-1",
@@ -422,7 +422,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>5. Put it Together</b>",
-   "es": null
+   "es": "<b>5. Ármenlo</b>"
   },
   {
    "id": "p2-2",
@@ -444,7 +444,7 @@
    "color": 0,
    "align": "left",
    "en": "Staple or tape the pages along one side to make it feel like a real book",
-   "es": null
+   "es": "Engrapen o peguen las páginas por un lado para que parezca un libro de verdad"
   },
   {
    "id": "p2-3",
@@ -466,7 +466,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>6. Read and Share</b>",
-   "es": null
+   "es": "<b>6. Lean y compartan</b>"
   },
   {
    "id": "p2-4",
@@ -495,7 +495,7 @@
    "color": 0,
    "align": "left",
    "en": "Look through the completed scrapbook and talk about the activity you see on each page. This scrapbook will be something they will treasure and look back on when they are older.",
-   "es": null
+   "es": "Hojeen el álbum terminado y conversen sobre la actividad de cada página. Este álbum será algo que su hijo atesorará y volverá a mirar cuando sea mayor."
   }
  ]
 }

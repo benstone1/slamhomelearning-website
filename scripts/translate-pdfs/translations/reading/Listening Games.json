@@ -49,7 +49,7 @@
    "color": 0,
    "align": "left",
    "en": "In school, so much learning happens through listening. Teachers give directions out loud, explain new concepts verbally, and are constantly asking students to talk about what they’re learning. This could be in a whole-class discussion, a small group or with a partner. When a child has trouble listening, they may miss important instructions, feel confused about what to do, or have a harder time joining in classroom conversations.",
-   "es": null
+   "es": "En la escuela, gran parte del aprendizaje ocurre escuchando. Los maestros dan instrucciones en voz alta, explican conceptos nuevos de forma oral y piden constantemente a los estudiantes que hablen de lo que están aprendiendo, ya sea en una conversación con toda la clase, en un grupo pequeño o con un compañero. Cuando a un niño le cuesta escuchar, puede perderse instrucciones importantes, sentirse confundido sobre lo que tiene que hacer o tener más dificultad para participar en las conversaciones de la clase."
   },
   {
    "id": "p1-2",
@@ -85,7 +85,7 @@
    "color": 0,
    "align": "left",
    "en": "Listening readiness is something that parents can help support at home. Simple, playful listening games give children practice hearing, processing and responding to oral information in a fun way.",
-   "es": null
+   "es": "La capacidad de escuchar es algo que los padres pueden apoyar en casa. Los juegos de escucha sencillos y divertidos dan a los niños práctica para oír, procesar y responder a información oral de una manera entretenida."
   },
   {
    "id": "p1-3",
@@ -114,7 +114,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Listening Games</u></b>",
-   "es": null
+   "es": "<b><u>Juegos para escuchar</u></b>"
   },
   {
    "id": "p1-4",
@@ -156,7 +156,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>1) Simon Says</u></b> <b><u>How to Play</u></b>",
-   "es": null
+   "es": "<b><u>1) Simón dice</u></b><br><b><u>Cómo jugar</u></b>"
   },
   {
    "id": "p1-5",
@@ -178,7 +178,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Choose one person to be Simon",
-   "es": null
+   "es": "1. Elijan a una persona para ser Simón."
   },
   {
    "id": "p1-6",
@@ -200,7 +200,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Simon stands facing all the other players.",
-   "es": null
+   "es": "2. Simón se pone de frente a los demás jugadores."
   },
   {
    "id": "p1-7",
@@ -222,7 +222,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Simon gives two different commands.",
-   "es": null
+   "es": "3. Simón da dos tipos de órdenes:"
   },
   {
    "id": "p1-8",
@@ -251,7 +251,7 @@
    "color": 0,
    "align": "left",
    "en": "A “Simon Says” command (e.g. “Simon says clap your hands”). Players must follow this command.",
-   "es": null
+   "es": "Una orden con “Simón dice” (p. ej., “Simón dice aplaudan”). Los jugadores deben seguir esta orden."
   },
   {
    "id": "p1-9",
@@ -280,7 +280,7 @@
    "color": 0,
    "align": "left",
    "en": "A regular command without “Simon Says” (e.g. Clap your hands”). Players should NOT follow this type of command. They must stay still.",
-   "es": null
+   "es": "Una orden normal sin “Simón dice” (p. ej., “Aplaudan”). Los jugadores NO deben seguir este tipo de orden. Deben quedarse quietos."
   },
   {
    "id": "p1-10",
@@ -309,7 +309,7 @@
    "color": 0,
    "align": "left",
    "en": "4. If a player follows a regular command, one that does NOT begin with “Simon Says,” they are out for the round and sit down.",
-   "es": null
+   "es": "4. Si un jugador sigue una orden normal, una que NO empieza con “Simón dice”, queda fuera de esa ronda y se sienta."
   },
   {
    "id": "p1-11",
@@ -331,7 +331,7 @@
    "color": 0,
    "align": "left",
    "en": "4. The last player still in the game is the winner.",
-   "es": null
+   "es": "5. El último jugador que sigue en el juego es el ganador."
   },
   {
    "id": "p1-12",
@@ -353,7 +353,7 @@
    "color": 0,
    "align": "left",
    "en": "5. The winner get to be Simon in the next round.",
-   "es": null
+   "es": "6. El ganador es Simón en la siguiente ronda."
   },
   {
    "id": "p1-13",
@@ -395,7 +395,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>2) Which One is the Odd One Out</u></b> <b><u>How to Play</u></b>",
-   "es": null
+   "es": "<b><u>2) ¿Cuál no pertenece?</u></b><br><b><u>Cómo jugar</u></b>"
   },
   {
    "id": "p1-14",
@@ -417,7 +417,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Say a list of five words aloud.",
-   "es": null
+   "es": "1. Diga en voz alta una lista de cinco palabras."
   },
   {
    "id": "p1-15",
@@ -439,7 +439,7 @@
    "color": 0,
    "align": "left",
    "en": "Four of the words should belong to the same category (e.g. red, orange, purple, yellow)",
-   "es": null
+   "es": "Cuatro palabras deben ser de la misma categoría (p. ej., rojo, anaranjado, morado, amarillo)."
   },
   {
    "id": "p1-16",
@@ -461,7 +461,7 @@
    "color": 0,
    "align": "left",
    "en": "One word should NOT belong to that category (e.g. dog).",
-   "es": null
+   "es": "Una palabra NO debe pertenecer a esa categoría (p. ej., perro)."
   },
   {
    "id": "p2-1",
@@ -483,7 +483,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Your child must listen carefully and identify the word that does not fit the category.",
-   "es": null
+   "es": "2. Su hijo debe escuchar con atención e identificar la palabra que no pertenece a la categoría."
   },
   {
    "id": "p2-2",
@@ -519,7 +519,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Example</u></b>: You would say red, orange, dog, purple, yellow. Your child would say that “dog” was the word that doesn’t belong.",
-   "es": null
+   "es": "<b><u>Ejemplo</u></b>: Usted dice rojo, anaranjado, perro, morado, amarillo. Su hijo diría que “perro” es la palabra que no pertenece."
   },
   {
    "id": "p2-3",
@@ -548,7 +548,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Ideas for Categories</u></b>",
-   "es": null
+   "es": "<b><u>Ideas de categorías</u></b>"
   },
   {
    "id": "p2-4",
@@ -647,7 +647,7 @@
    "color": 0,
    "align": "left",
    "en": "Members of a family (e.g. mom, aunt, cousin, etc.) Holidays and special occasions Things we do for fun Clothing (or more specific categories like “types of hats” or “summer clothes) Foods Things you find in a bedroom Animals Shapes Things that move Things you do in school Toys Books",
-   "es": null
+   "es": "Miembros de la familia (p. ej., mamá, tía, primo, etc.)<br>Días festivos y ocasiones especiales<br>Cosas que hacemos para divertirnos<br>Ropa (o categorías más específicas, como “tipos de sombreros” o “ropa de verano”)<br>Comidas<br>Cosas que hay en una recámara<br>Animales<br>Figuras<br>Cosas que se mueven<br>Cosas que haces en la escuela<br>Juguetes<br>Libros"
   },
   {
    "id": "p2-5",
@@ -689,7 +689,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>3) How Many Things Did You Hear</u></b> <b><u>How to Play</u></b>",
-   "es": null
+   "es": "<b><u>3) ¿Cuántas cosas oíste?</u></b><br><b><u>Cómo jugar</u></b>"
   },
   {
    "id": "p2-6",
@@ -711,7 +711,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Play this game while taking a walk outside, sitting on a porch, or near an open window.",
-   "es": null
+   "es": "1. Jueguen mientras caminan afuera, sentados en el porche o cerca de una ventana abierta."
   },
   {
    "id": "p2-7",
@@ -733,7 +733,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Take turns listening carefully to the sounds around you.",
-   "es": null
+   "es": "2. Túrnense para escuchar con atención los sonidos a su alrededor."
   },
   {
    "id": "p2-8",
@@ -762,7 +762,7 @@
    "color": 0,
    "align": "left",
    "en": "3. When it’s your turn, name one sound you hear (e.g. a car door closing, leaves rustling, a dog barking, a train going by).",
-   "es": null
+   "es": "3. Cuando sea tu turno, nombra un sonido que oyes (p. ej., la puerta de un carro que se cierra, hojas que se mueven, un perro que ladra, un tren que pasa)."
   },
   {
    "id": "p2-9",
@@ -791,7 +791,7 @@
    "color": 0,
    "align": "left",
    "en": "4. Keep going around the group to see how many different sounds everyone can identify together.",
-   "es": null
+   "es": "4. Sigan por turnos para ver cuántos sonidos diferentes pueden identificar entre todos."
   },
   {
    "id": "p2-10",
@@ -820,7 +820,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game Extension</u></b>",
-   "es": null
+   "es": "<b><u>Para ampliar el juego</u></b>"
   },
   {
    "id": "p2-11",
@@ -842,7 +842,7 @@
    "color": 0,
    "align": "left",
    "en": "After a few turns you could ask the following questions:",
-   "es": null
+   "es": "Después de algunos turnos, puede hacer estas preguntas:"
   },
   {
    "id": "p2-12",
@@ -864,7 +864,7 @@
    "color": 0,
    "align": "left",
    "en": "Which sound was the quietest?",
-   "es": null
+   "es": "¿Qué sonido fue el más bajito?"
   },
   {
    "id": "p2-13",
@@ -886,7 +886,7 @@
    "color": 0,
    "align": "left",
    "en": "Which sound was the loudest?",
-   "es": null
+   "es": "¿Qué sonido fue el más fuerte?"
   },
   {
    "id": "p2-14",
@@ -908,7 +908,7 @@
    "color": 0,
    "align": "left",
    "en": "Which sound did you hear more often?",
-   "es": null
+   "es": "¿Qué sonido oíste más veces?"
   },
   {
    "id": "p2-15",
@@ -937,7 +937,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Challenge Versions</u></b>",
-   "es": null
+   "es": "<b><u>Versiones con reto</u></b>"
   },
   {
    "id": "p2-16",
@@ -966,7 +966,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>1. Remember the order</u></b>",
-   "es": null
+   "es": "<b><u>1. Recuerda el orden</u></b>"
   },
   {
    "id": "p2-17",
@@ -995,7 +995,7 @@
    "color": 0,
    "align": "left",
    "en": "After everyone has named several sounds, pick one person to repeat all the sounds in the exact order they were said.",
-   "es": null
+   "es": "Cuando todos hayan nombrado varios sonidos, elijan a una persona para repetir todos los sonidos en el orden exacto en que se dijeron."
   },
   {
    "id": "p3-1",
@@ -1024,7 +1024,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Example</u></b>: “We heard: a car door, leaves rustling, a bird chirping, a dog barking.”",
-   "es": null
+   "es": "<b><u>Ejemplo</u></b>: “Oímos: la puerta de un carro, hojas que se mueven, un pájaro que canta, un perro que ladra”."
   },
   {
    "id": "p3-2",
@@ -1053,7 +1053,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>2. Sort the Sounds</u></b>",
-   "es": null
+   "es": "<b><u>2. Clasifica los sonidos</u></b>"
   },
   {
    "id": "p3-3",
@@ -1075,7 +1075,7 @@
    "color": 0,
    "align": "left",
    "en": "After a few rounds, ask a player to group the sounds into categories, such as",
-   "es": null
+   "es": "Después de algunas rondas, pida a un jugador que agrupe los sonidos en categorías, como:"
   },
   {
    "id": "p3-4",
@@ -1097,7 +1097,7 @@
    "color": 0,
    "align": "left",
    "en": "Animal sounds: birds, dogs, squirrels moving in a tree",
-   "es": null
+   "es": "Sonidos de animales: pájaros, perros, ardillas moviéndose en un árbol"
   },
   {
    "id": "p3-5",
@@ -1119,7 +1119,7 @@
    "color": 0,
    "align": "left",
    "en": "Transportation sounds: Cars, trains, buses, honking, airplane",
-   "es": null
+   "es": "Sonidos de transporte: carros, trenes, autobuses, bocinas, aviones"
   },
   {
    "id": "p3-6",
@@ -1141,7 +1141,7 @@
    "color": 0,
    "align": "left",
    "en": "People Sounds: talking, footsteps, laughter, singing",
-   "es": null
+   "es": "Sonidos de personas: hablar, pasos, risas, canto"
   },
   {
    "id": "p3-7",
@@ -1170,7 +1170,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>3. Sound Detective</u></b>",
-   "es": null
+   "es": "<b><u>3. Detective de sonidos</u></b>"
   },
   {
    "id": "p3-8",
@@ -1199,7 +1199,7 @@
    "color": 0,
    "align": "left",
    "en": "One person closes their eyes. A different player makes a sound (e.g. snapping their fingers, jingling keys, closing a gate).",
-   "es": null
+   "es": "Una persona cierra los ojos. Otro jugador hace un sonido (p. ej., chasquear los dedos, sacudir unas llaves, cerrar una reja)."
   },
   {
    "id": "p3-9",
@@ -1221,7 +1221,7 @@
    "color": 0,
    "align": "left",
    "en": "The listener must guess the sound.",
-   "es": null
+   "es": "La persona que escucha debe adivinar el sonido."
   },
   {
    "id": "p3-10",
@@ -1263,7 +1263,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>4) Freeze Dance</u></b> <b><u>How to Play</u></b>",
-   "es": null
+   "es": "<b><u>4) Baile congelado</u></b><br><b><u>Cómo jugar</u></b>"
   },
   {
    "id": "p3-11",
@@ -1285,7 +1285,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Turn on some music, and have everyone start dancing.",
-   "es": null
+   "es": "1. Pongan música y que todos empiecen a bailar."
   },
   {
    "id": "p3-12",
@@ -1307,7 +1307,7 @@
    "color": 0,
    "align": "left",
    "en": "2. At any moment, stop the music with NO warning.",
-   "es": null
+   "es": "2. En cualquier momento, detengan la música SIN avisar."
   },
   {
    "id": "p3-13",
@@ -1329,7 +1329,7 @@
    "color": 0,
    "align": "left",
    "en": "3. As soon as the music stops, all players must freeze in place.",
-   "es": null
+   "es": "3. En cuanto se detiene la música, todos los jugadores deben quedarse congelados."
   },
   {
    "id": "p3-14",
@@ -1351,7 +1351,7 @@
    "color": 0,
    "align": "left",
    "en": "4. Anyone who moves after the music stops is out for that round.",
-   "es": null
+   "es": "4. Quien se mueva después de que se detenga la música queda fuera de esa ronda."
   },
   {
    "id": "p3-15",
@@ -1380,7 +1380,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Challenge Versions</u></b>",
-   "es": null
+   "es": "<b><u>Versiones con reto</u></b>"
   },
   {
    "id": "p3-16",
@@ -1409,7 +1409,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>1. Freeze in a Silly Pose</u></b>",
-   "es": null
+   "es": "<b><u>1. Congélate en una pose chistosa</u></b>"
   },
   {
    "id": "p3-17",
@@ -1438,7 +1438,7 @@
    "color": 0,
    "align": "left",
    "en": "Players freeze in the silliest or funniest pose they can think of. They can also make funny faces to go along with the pose!",
-   "es": null
+   "es": "Los jugadores se congelan en la pose más chistosa o divertida que se les ocurra. ¡También pueden hacer caras graciosas junto con la pose!"
   },
   {
    "id": "p3-18",
@@ -1467,7 +1467,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>2. Freeze in Slow Motion</u></b>",
-   "es": null
+   "es": "<b><u>2. Congélate en cámara lenta</u></b>"
   },
   {
    "id": "p3-19",
@@ -1496,7 +1496,7 @@
    "color": 0,
    "align": "left",
    "en": "When the music stops, players pretend they are moving in slow motion until they come to a complete freeze.",
-   "es": null
+   "es": "Cuando se detiene la música, los jugadores fingen que se mueven en cámara lenta hasta quedar completamente congelados."
   },
   {
    "id": "p3-20",
@@ -1525,7 +1525,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>3. Freeze on a Color</u></b>",
-   "es": null
+   "es": "<b><u>3. Congélate en un color</u></b>"
   },
   {
    "id": "p3-21",
@@ -1554,7 +1554,7 @@
    "color": 0,
    "align": "left",
    "en": "Before starting, place or identify a few colored objects (toys, furniture) around the room. When the music stops, call out a color and players must touch something of that color and then freeze.",
-   "es": null
+   "es": "Antes de empezar, coloquen o identifiquen algunos objetos de colores (juguetes, muebles) en el cuarto. Cuando se detenga la música, diga un color en voz alta y los jugadores deben tocar algo de ese color y luego congelarse."
   },
   {
    "id": "p3-22",
@@ -1583,7 +1583,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>4. Freeze and Follow a Direction</u></b>",
-   "es": null
+   "es": "<b><u>4. Congélate y sigue una instrucción</u></b>"
   },
   {
    "id": "p3-23",
@@ -1612,7 +1612,7 @@
    "color": 0,
    "align": "left",
    "en": "Once everyone freezes, give a quick direction that players must follow when the music starts again such as:",
-   "es": null
+   "es": "Cuando todos estén congelados, dé una instrucción rápida que los jugadores deben seguir cuando la música vuelva a sonar, como:"
   },
   {
    "id": "p3-24",
@@ -1634,7 +1634,7 @@
    "color": 0,
    "align": "left",
    "en": "“Dance like a robot!”",
-   "es": null
+   "es": "“¡Bailen como un robot!”"
   },
   {
    "id": "p3-25",
@@ -1656,7 +1656,7 @@
    "color": 0,
    "align": "left",
    "en": "“Move with your hands and feet on the floor!”",
-   "es": null
+   "es": "“¡Muévanse con las manos y los pies en el piso!”"
   },
   {
    "id": "p4-1",
@@ -1678,7 +1678,7 @@
    "color": 0,
    "align": "left",
    "en": "“Hop instead of dance!”",
-   "es": null
+   "es": "“¡Salten en lugar de bailar!”"
   },
   {
    "id": "p4-2",
@@ -1714,7 +1714,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>5) I Saw it at the Zoo (more advanced game)</b> <b><u>How to Play</u></b>",
-   "es": null
+   "es": "<b>5) Lo vi en el zoológico (juego más avanzado)</b><br><b><u>Cómo jugar</u></b>"
   },
   {
    "id": "p4-3",
@@ -1743,7 +1743,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Player 1 begins by saying, “I went to the zoo and saw a monkey.”",
-   "es": null
+   "es": "1. El jugador 1 empieza diciendo: “Fui al zoológico y vi un mono”."
   },
   {
    "id": "p4-4",
@@ -1765,7 +1765,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Player 2 then repeats the sentence exactly and adds a new animal.",
-   "es": null
+   "es": "2. Luego, el jugador 2 repite la oración exactamente igual y agrega un animal nuevo."
   },
   {
    "id": "p4-5",
@@ -1794,7 +1794,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Example</u></b>: “I went to the zoo and saw a monkey and an elephant.”",
-   "es": null
+   "es": "<b><u>Ejemplo</u></b>: “Fui al zoológico y vi un mono y un elefante”."
   },
   {
    "id": "p4-6",
@@ -1816,7 +1816,7 @@
    "color": 0,
    "align": "left",
    "en": "3. On each turn, the next player must:",
-   "es": null
+   "es": "3. En cada turno, el siguiente jugador debe:"
   },
   {
    "id": "p4-7",
@@ -1838,7 +1838,7 @@
    "color": 0,
    "align": "left",
    "en": "Repeat all the animals in the correct order, then",
-   "es": null
+   "es": "Repetir todos los animales en el orden correcto y luego"
   },
   {
    "id": "p4-8",
@@ -1860,7 +1860,7 @@
    "color": 0,
    "align": "left",
    "en": "Add a new animal to the list.",
-   "es": null
+   "es": "Agregar un animal nuevo a la lista."
   },
   {
    "id": "p4-9",
@@ -1882,7 +1882,7 @@
    "color": 0,
    "align": "left",
    "en": "4. Players may not repeat an animal that has already been said.",
-   "es": null
+   "es": "4. Los jugadores no pueden repetir un animal que ya se dijo."
   },
   {
    "id": "p4-10",
@@ -1904,7 +1904,7 @@
    "color": 0,
    "align": "left",
    "en": "5. The game continues to see how many animals everyone can remember in the right sequence.",
-   "es": null
+   "es": "5. El juego continúa para ver cuántos animales pueden recordar todos en el orden correcto."
   },
   {
    "id": "p4-11",
@@ -1933,7 +1933,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Alternative Versions</u></b>",
-   "es": null
+   "es": "<b><u>Otras versiones</u></b>"
   },
   {
    "id": "p4-12",
@@ -1955,7 +1955,7 @@
    "color": 0,
    "align": "left",
    "en": "I went to the grocery store and bought a…",
-   "es": null
+   "es": "Fui a la tienda y compré un…"
   },
   {
    "id": "p4-13",
@@ -1977,7 +1977,7 @@
    "color": 0,
    "align": "left",
    "en": "I went to the park and saw a…",
-   "es": null
+   "es": "Fui al parque y vi un…"
   },
   {
    "id": "p4-14",
@@ -1999,7 +1999,7 @@
    "color": 0,
    "align": "left",
    "en": "I went outside and saw a…",
-   "es": null
+   "es": "Salí afuera y vi un…"
   },
   {
    "id": "p4-15",
@@ -2021,7 +2021,7 @@
    "color": 0,
    "align": "left",
    "en": "Feel free to use a theme your child enjoys (e.g. sports, foods, toys, colors, etc.)",
-   "es": null
+   "es": "Pueden usar un tema que le guste a su hijo (p. ej., deportes, comidas, juguetes, colores, etc.)."
   },
   {
    "id": "p4-16",
@@ -2050,7 +2050,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Challenge Versions</u></b>",
-   "es": null
+   "es": "<b><u>Versiones con reto</u></b>"
   },
   {
    "id": "p4-17",
@@ -2079,7 +2079,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>1. Add an Action</u></b>",
-   "es": null
+   "es": "<b><u>1. Agrega una acción</u></b>"
   },
   {
    "id": "p4-18",
@@ -2101,7 +2101,7 @@
    "color": 0,
    "align": "left",
    "en": "Players must repeat the list and add a short action for each animal.",
-   "es": null
+   "es": "Los jugadores deben repetir la lista y agregar una acción corta para cada animal."
   },
   {
    "id": "p4-19",
@@ -2137,7 +2137,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Example</u></b>: I went to the zoo and saw a monkey swinging, an elephant stomping and a lion roaring.”",
-   "es": null
+   "es": "<b><u>Ejemplo</u></b>: “Fui al zoológico y vi un mono columpiándose, un elefante pisoteando y un león rugiendo”."
   },
   {
    "id": "p4-20",
@@ -2166,7 +2166,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>2. Switch the Category</u></b>",
-   "es": null
+   "es": "<b><u>2. Cambia la categoría</u></b>"
   },
   {
    "id": "p4-21",
@@ -2188,7 +2188,7 @@
    "color": 0,
    "align": "left",
    "en": "Midway through the game, switch the theme but keep the sequence going.",
-   "es": null
+   "es": "A mitad del juego, cambien el tema pero sigan con la secuencia."
   },
   {
    "id": "p4-22",
@@ -2217,7 +2217,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Example:</u></b> I went to the zoo and saw a monkey, an elephant, a lion…and an apple.",
-   "es": null
+   "es": "<b><u>Ejemplo:</u></b> Fui al zoológico y vi un mono, un elefante, un león… y una manzana."
   },
   {
    "id": "p5-1",
@@ -2239,7 +2239,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>6) Listen &amp; Draw (very advanced activity)</b>",
-   "es": null
+   "es": "<b>6) Escucha y dibuja (actividad muy avanzada)</b>"
   },
   {
    "id": "p5-2",
@@ -2282,7 +2282,7 @@
    "color": 0,
    "align": "left",
    "en": "This is a great game to see how well your child is listening. You will want to make sure your child understands directions (up, down, bottom, middle, right, left, corner, etc.) before playing the game. You will want to simplify the game in the beginning by giving just a few simple instructions.",
-   "es": null
+   "es": "Este es un gran juego para ver qué tan bien escucha su hijo. Antes de jugar, asegúrese de que su hijo entienda las palabras de dirección (arriba, abajo, parte de abajo, en medio, derecha, izquierda, esquina, etc.). Al principio, simplifique el juego dando solo unas pocas instrucciones sencillas."
   },
   {
    "id": "p5-3",
@@ -2304,7 +2304,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Easier Examples:</b>",
-   "es": null
+   "es": "<b>Ejemplos más fáciles:</b>"
   },
   {
    "id": "p5-4",
@@ -2326,7 +2326,7 @@
    "color": 0,
    "align": "left",
    "en": "Write the number 2.",
-   "es": null
+   "es": "Escribe el número 2."
   },
   {
    "id": "p5-5",
@@ -2348,7 +2348,7 @@
    "color": 0,
    "align": "left",
    "en": "Write your name",
-   "es": null
+   "es": "Escribe tu nombre."
   },
   {
    "id": "p5-6",
@@ -2370,7 +2370,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a sun",
-   "es": null
+   "es": "Dibuja un sol."
   },
   {
    "id": "p5-7",
@@ -2392,7 +2392,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Harder Examples</b>",
-   "es": null
+   "es": "<b>Ejemplos más difíciles</b>"
   },
   {
    "id": "p5-8",
@@ -2414,7 +2414,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a house in the middle of the paper",
-   "es": null
+   "es": "Dibuja una casa en el centro del papel."
   },
   {
    "id": "p5-9",
@@ -2436,7 +2436,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a sun in the upper right top corner",
-   "es": null
+   "es": "Dibuja un sol en la esquina superior derecha."
   },
   {
    "id": "p5-10",
@@ -2458,7 +2458,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a bird on the left side of the sun",
-   "es": null
+   "es": "Dibuja un pájaro a la izquierda del sol."
   },
   {
    "id": "p5-11",
@@ -2480,7 +2480,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a tree on the right side of the house",
-   "es": null
+   "es": "Dibuja un árbol a la derecha de la casa."
   },
   {
    "id": "p5-12",
@@ -2502,7 +2502,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Hardest Examples</b>",
-   "es": null
+   "es": "<b>Ejemplos aún más difíciles</b>"
   },
   {
    "id": "p5-13",
@@ -2524,7 +2524,7 @@
    "color": 0,
    "align": "left",
    "en": "Write your name in the top left corner and then draw a circle in the middle of the paper",
-   "es": null
+   "es": "Escribe tu nombre en la esquina superior izquierda y luego dibuja un círculo en el centro del papel."
   },
   {
    "id": "p5-14",
@@ -2546,7 +2546,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a square in the middle of the circle and then color the circle blue",
-   "es": null
+   "es": "Dibuja un cuadrado en el centro del círculo y luego colorea el círculo de azul."
   },
   {
    "id": "p5-15",
@@ -2575,7 +2575,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw a smiley face in the bottom right corner and then a sad face in the bottom left corner",
-   "es": null
+   "es": "Dibuja una carita feliz en la esquina inferior derecha y luego una carita triste en la esquina inferior izquierda."
   }
  ]
 }

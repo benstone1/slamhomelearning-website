@@ -21,7 +21,7 @@
    "color": 0,
    "align": "center",
    "en": "<b>Kindergarten Readiness</b>",
-   "es": null
+   "es": "<b>Preparación para el kínder</b>"
   },
   {
    "id": "p1-2",
@@ -43,7 +43,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>A Guide to Help Prepare Your Child for Kindergarten</b>",
-   "es": null
+   "es": "<b>Una guía para ayudar a preparar a su hijo para el kínder</b>"
   },
   {
    "id": "p1-3",
@@ -72,7 +72,7 @@
    "color": 0,
    "align": "left",
    "en": "Congratulations! Starting Kindergarten is an exciting milestone for your child and your family.",
-   "es": null
+   "es": "¡Felicidades! Empezar el kínder es un momento emocionante para su hijo y para su familia."
   },
   {
    "id": "p1-4",
@@ -115,7 +115,7 @@
    "color": 0,
    "align": "left",
    "en": "Below is a list of skills that Kindergarten teachers may observe during the ﬁrst weeks of school. It is important to remember that every child develops at their own pace, and children are not expected to have mastered all these skills before entering Kindergarten.",
-   "es": null
+   "es": "A continuación hay una lista de habilidades que los maestros de kínder pueden observar durante las primeras semanas de clases. Es importante recordar que cada niño se desarrolla a su propio ritmo y que no se espera que los niños dominen todas estas habilidades antes de entrar al kínder."
   },
   {
    "id": "p1-5",
@@ -158,7 +158,7 @@
    "color": 0,
    "align": "left",
    "en": "The list below is meant to serve as a general guide to help you better understand what teachers are looking for and give you an idea of what skills you can be supporting at home to help your child feel more conﬁdent and successful as they begin school.",
-   "es": null
+   "es": "La lista es una guía general para ayudarle a entender mejor lo que buscan los maestros y darle una idea de qué habilidades puede apoyar en casa para que su hijo se sienta más seguro y tenga éxito al comenzar la escuela."
   },
   {
    "id": "p1-6",
@@ -187,7 +187,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Independent &amp; Self-Help Skills</u></b>",
-   "es": null
+   "es": "<b><u>Independencia y cuidado personal</u></b>"
   },
   {
    "id": "p1-7",
@@ -209,7 +209,7 @@
    "color": 0,
    "align": "left",
    "en": "Wash and dry hands",
-   "es": null
+   "es": "Lavarse y secarse las manos"
   },
   {
    "id": "p1-8",
@@ -231,7 +231,7 @@
    "color": 0,
    "align": "left",
    "en": "Use the bathroom independently",
-   "es": null
+   "es": "Ir al baño solo"
   },
   {
    "id": "p1-9",
@@ -253,7 +253,7 @@
    "color": 0,
    "align": "left",
    "en": "Use tissue and understand the need to cover coughs/sneezes",
-   "es": null
+   "es": "Usar pañuelos desechables y entender que debe cubrirse al toser o estornudar"
   },
   {
    "id": "p1-10",
@@ -275,7 +275,7 @@
    "color": 0,
    "align": "left",
    "en": "Open snack and lunch containers",
-   "es": null
+   "es": "Abrir los recipientes de la merienda y del almuerzo"
   },
   {
    "id": "p1-11",
@@ -297,7 +297,7 @@
    "color": 0,
    "align": "left",
    "en": "Clean up toys and materials",
-   "es": null
+   "es": "Recoger juguetes y materiales"
   },
   {
    "id": "p1-12",
@@ -319,7 +319,7 @@
    "color": 0,
    "align": "left",
    "en": "Begin to dress themselves (buttoning, zipping, etc.)",
-   "es": null
+   "es": "Empezar a vestirse solo (abotonar, subir el cierre, etc.)"
   },
   {
    "id": "p1-13",
@@ -348,7 +348,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Language Skills</u></b>",
-   "es": null
+   "es": "<b><u>Lenguaje</u></b>"
   },
   {
    "id": "p1-14",
@@ -370,7 +370,7 @@
    "color": 0,
    "align": "left",
    "en": "Speak in complete sentences",
-   "es": null
+   "es": "Hablar con oraciones completas"
   },
   {
    "id": "p1-15",
@@ -392,7 +392,7 @@
    "color": 0,
    "align": "left",
    "en": "Be able to express needs and wants with words",
-   "es": null
+   "es": "Poder expresar con palabras lo que necesita y lo que quiere"
   },
   {
    "id": "p1-16",
@@ -414,7 +414,7 @@
    "color": 0,
    "align": "left",
    "en": "Follow 1-2 step directions",
-   "es": null
+   "es": "Seguir instrucciones de 1 o 2 pasos"
   },
   {
    "id": "p1-17",
@@ -436,7 +436,7 @@
    "color": 0,
    "align": "left",
    "en": "Participate in simple conversations",
-   "es": null
+   "es": "Participar en conversaciones sencillas"
   },
   {
    "id": "p1-18",
@@ -458,7 +458,7 @@
    "color": 0,
    "align": "left",
    "en": "Understand and use basic vocabulary",
-   "es": null
+   "es": "Entender y usar vocabulario básico"
   },
   {
    "id": "p2-1",
@@ -487,7 +487,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Social &amp; Emotional Skills</u></b>",
-   "es": null
+   "es": "<b><u>Habilidades sociales y emocionales</u></b>"
   },
   {
    "id": "p2-2",
@@ -516,7 +516,7 @@
    "color": 0,
    "align": "left",
    "en": "Separate from caregiver within a reasonable timeframe, and if needed, able to accept support from school staO",
-   "es": null
+   "es": "Separarse de la persona que lo cuida en un tiempo razonable y, si hace falta, aceptar el apoyo del personal de la escuela"
   },
   {
    "id": "p2-3",
@@ -538,7 +538,7 @@
    "color": 0,
    "align": "left",
    "en": "Participate in group activities",
-   "es": null
+   "es": "Participar en actividades en grupo"
   },
   {
    "id": "p2-4",
@@ -560,7 +560,7 @@
    "color": 0,
    "align": "left",
    "en": "Understand the concept of sharing and able to cooperate when reminded",
-   "es": null
+   "es": "Entender la idea de compartir y poder cooperar cuando se le recuerda"
   },
   {
    "id": "p2-5",
@@ -582,7 +582,7 @@
    "color": 0,
    "align": "left",
    "en": "Play with other children",
-   "es": null
+   "es": "Jugar con otros niños"
   },
   {
    "id": "p2-6",
@@ -604,7 +604,7 @@
    "color": 0,
    "align": "left",
    "en": "Show growing self-control (begin to manage small frustrations with support)",
-   "es": null
+   "es": "Mostrar cada vez más autocontrol (empezar a manejar pequeñas frustraciones con apoyo)"
   },
   {
    "id": "p2-7",
@@ -626,7 +626,7 @@
    "color": 0,
    "align": "left",
    "en": "Begin to recognize and talk about feelings",
-   "es": null
+   "es": "Empezar a reconocer los sentimientos y hablar de ellos"
   },
   {
    "id": "p2-8",
@@ -655,7 +655,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Early Academic Skills</u></b>",
-   "es": null
+   "es": "<b><u>Primeras habilidades académicas</u></b>"
   },
   {
    "id": "p2-9",
@@ -677,7 +677,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Literacy</b>",
-   "es": null
+   "es": "<b>Lectoescritura</b>"
   },
   {
    "id": "p2-10",
@@ -699,7 +699,7 @@
    "color": 0,
    "align": "left",
    "en": "Recognize some letters (especially those in their name)",
-   "es": null
+   "es": "Reconocer algunas letras (sobre todo las de su nombre)"
   },
   {
    "id": "p2-11",
@@ -721,7 +721,7 @@
    "color": 0,
    "align": "left",
    "en": "May identify a few letter sounds",
-   "es": null
+   "es": "Quizás identificar algunos sonidos de las letras"
   },
   {
    "id": "p2-12",
@@ -743,7 +743,7 @@
    "color": 0,
    "align": "left",
    "en": "Recognize their ﬁrst name in print",
-   "es": null
+   "es": "Reconocer su nombre escrito"
   },
   {
    "id": "p2-13",
@@ -765,7 +765,7 @@
    "color": 0,
    "align": "left",
    "en": "Listen to a story and answer simple questions",
-   "es": null
+   "es": "Escuchar un cuento y responder preguntas sencillas"
   },
   {
    "id": "p2-14",
@@ -787,7 +787,7 @@
    "color": 0,
    "align": "left",
    "en": "Show interest in books, drawing and writing",
-   "es": null
+   "es": "Mostrar interés por los libros, el dibujo y la escritura"
   },
   {
    "id": "p2-15",
@@ -809,7 +809,7 @@
    "color": 0,
    "align": "left",
    "en": "Understand how to hold a book and turn pages",
-   "es": null
+   "es": "Saber cómo sostener un libro y pasar las páginas"
   },
   {
    "id": "p2-16",
@@ -831,7 +831,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Math</b>",
-   "es": null
+   "es": "<b>Matemáticas</b>"
   },
   {
    "id": "p2-17",
@@ -853,7 +853,7 @@
    "color": 0,
    "align": "left",
    "en": "Count to 10 or higher",
-   "es": null
+   "es": "Contar hasta 10 o más"
   },
   {
    "id": "p2-18",
@@ -875,7 +875,7 @@
    "color": 0,
    "align": "left",
    "en": "Identify colors",
-   "es": null
+   "es": "Identificar los colores"
   },
   {
    "id": "p2-19",
@@ -897,7 +897,7 @@
    "color": 0,
    "align": "left",
    "en": "Know basic shapes (circle, triangle, square, rectangle)",
-   "es": null
+   "es": "Conocer las figuras básicas (círculo, triángulo, cuadrado, rectángulo)"
   },
   {
    "id": "p2-20",
@@ -919,7 +919,7 @@
    "color": 0,
    "align": "left",
    "en": "Understand simple concepts (big/small, same/diOerent, ﬁrst/last)",
-   "es": null
+   "es": "Entender conceptos sencillos (grande/pequeño, igual/diferente, primero/último)"
   },
   {
    "id": "p2-21",
@@ -948,7 +948,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fine Motor Skills</u></b>",
-   "es": null
+   "es": "<b><u>Motricidad fina</u></b>"
   },
   {
    "id": "p2-22",
@@ -970,7 +970,7 @@
    "color": 0,
    "align": "left",
    "en": "Hold a crayon or pencil",
-   "es": null
+   "es": "Sostener un crayón o un lápiz"
   },
   {
    "id": "p2-23",
@@ -992,7 +992,7 @@
    "color": 0,
    "align": "left",
    "en": "Draw simple pictures",
-   "es": null
+   "es": "Hacer dibujos sencillos"
   },
   {
    "id": "p2-24",
@@ -1014,7 +1014,7 @@
    "color": 0,
    "align": "left",
    "en": "Attempt to write their name",
-   "es": null
+   "es": "Intentar escribir su nombre"
   },
   {
    "id": "p2-25",
@@ -1036,7 +1036,7 @@
    "color": 0,
    "align": "left",
    "en": "Use scissors for basic cutting",
-   "es": null
+   "es": "Usar tijeras para recortes básicos"
   }
  ]
 }

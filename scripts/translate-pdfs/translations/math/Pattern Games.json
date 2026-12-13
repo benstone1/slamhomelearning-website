@@ -567,7 +567,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Player 1 creates a pattern with one mistake in it. Example: 5, 10, 15, 17, 20, 25",
-   "es": "2. El jugador 1 crea un patrón con un error. Ejemplo: 5, 10, 15, 17, 20, 25"
+   "es": "2. El jugador 1 crea un patrón con un error.<br>Ejemplo: 5, 10, 15, 17, 20, 25"
   },
   {
    "id": "p2-1",
@@ -872,7 +872,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>4. Pattern Treasure Hunt</u></b> <b><u>Objective</u></b>",
-   "es": "<b><u>4. Búsqueda del tesoro de patrones</u></b> <b><u>Objetivo</u></b>"
+   "es": "<b><u>4. Búsqueda del tesoro de patrones</u></b><br><b><u>Objetivo</u></b>"
   },
   {
    "id": "p2-13",
@@ -1060,7 +1060,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Example Clues:</u></b> <b><u>Easier</u></b>",
-   "es": "<b><u>Ejemplos de pistas:</u></b> <b><u>Más fácil</u></b>"
+   "es": "<b><u>Ejemplos de pistas:</u></b><br><b><u>Más fácil</u></b>"
   },
   {
    "id": "p2-20",
@@ -1555,7 +1555,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>5) Pattern Path – Race to 30</u></b> <b><u>Objective</u></b>",
-   "es": "<b><u>5) Camino de patrones: carrera al 30</u></b> <b><u>Objetivo</u></b>"
+   "es": "<b><u>5) Camino de patrones: carrera al 30</u></b><br><b><u>Objetivo</u></b>"
   },
   {
    "id": "p3-16",
@@ -1824,7 +1824,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>A. Die Roll</u> If the roll die is 1-3, players move forward 1 jump. If the roll die is 4-6, players move forward 2 jumps.",
-   "es": "<u>A. Lanzar el dado</u> Si sale de 1 a 3, el jugador avanza 1 salto. Si sale de 4 a 6, avanza 2 saltos."
+   "es": "<u>A. Lanzar el dado</u><br>Si sale de 1 a 3, el jugador avanza 1 salto. Si sale de 4 a 6, avanza 2 saltos."
   },
   {
    "id": "p4-4",
@@ -1860,7 +1860,7 @@
    "color": 0,
    "align": "left",
    "en": "<u>B. Say Pattern Aloud</u> Players must say the pattern correctly before moving forward.",
-   "es": "<u>B. Decir el patrón en voz alta</u> Los jugadores deben decir el patrón correctamente antes de avanzar."
+   "es": "<u>B. Decir el patrón en voz alta</u><br>Los jugadores deben decir el patrón correctamente antes de avanzar."
   },
   {
    "id": "p4-5",
@@ -1946,7 +1946,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>6) Pattern Kingdom – Race to 50</u></b> <b><u>Objective</u></b>",
-   "es": "<b><u>6) Reino de patrones: carrera al 50</u></b> <b><u>Objetivo</u></b>"
+   "es": "<b><u>6) Reino de patrones: carrera al 50</u></b><br><b><u>Objetivo</u></b>"
   },
   {
    "id": "p4-8",
@@ -2267,7 +2267,7 @@
    "color": 0,
    "align": "left",
    "en": "Roll 1-3, move 1 step in the pattern Roll 4-6, move 2 steps in the pattern",
-   "es": "Si sale de 1 a 3, avanza 1 paso en el patrón. Si sale de 4 a 6, avanza 2 pasos en el patrón."
+   "es": "Si sale de 1 a 3, avanza 1 paso en el patrón.<br>Si sale de 4 a 6, avanza 2 pasos en el patrón."
   },
   {
    "id": "p5-1",

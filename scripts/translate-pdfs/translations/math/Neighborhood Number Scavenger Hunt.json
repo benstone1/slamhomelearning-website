@@ -129,7 +129,7 @@
    "color": 0,
    "align": "left",
    "en": "Paper and pencil to record ﬁndings Camera or phone to take pictures of what you ﬁnd (optional)",
-   "es": "Papel y lápiz para anotar lo que encuentren Cámara o teléfono para tomar fotos de lo que encuentren (opcional)"
+   "es": "Papel y lápiz para anotar lo que encuentren<br>Cámara o teléfono para tomar fotos de lo que encuentren (opcional)"
   },
   {
    "id": "p1-5",
@@ -267,7 +267,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Suggested Ideas to Include</u></b> <b>Kindergarteners</b>",
-   "es": "<b><u>Ideas sugeridas</u></b> <b>Kínder</b>"
+   "es": "<b><u>Ideas sugeridas</u></b><br><b>Kínder</b>"
   },
   {
    "id": "p1-10",

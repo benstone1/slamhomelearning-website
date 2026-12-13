@@ -158,7 +158,7 @@
    "color": 0,
    "align": "left",
    "en": "Spoons (one fewer than the number of players) Deck of playing cards (remove jokers)",
-   "es": "Cucharas (una menos que el número de jugadores) Una baraja de cartas (sin comodines)"
+   "es": "Cucharas (una menos que el número de jugadores)<br>Una baraja de cartas (sin comodines)"
   },
   {
    "id": "p1-6",
@@ -559,7 +559,7 @@
    "color": 0,
    "align": "left",
    "en": "*<b><u>Game Adjustment</u></b> Instead of being out, the player without a spoon can do a fun challenge (like hopping or saying a silly word) and then can join in the next round. There is no single winner for this version.",
-   "es": "*<b><u>Variante del juego</u></b> En lugar de quedar fuera, el jugador sin cuchara puede hacer un reto divertido (como saltar en un pie o decir una palabra chistosa) y luego volver a jugar en la siguiente ronda. En esta versión no hay un solo ganador."
+   "es": "*<b><u>Variante del juego</u></b><br>En lugar de quedar fuera, el jugador sin cuchara puede hacer un reto divertido (como saltar en un pie o decir una palabra chistosa) y luego volver a jugar en la siguiente ronda. En esta versión no hay un solo ganador."
   }
  ]
 }

@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Second Grade Reading Expectations</u></b>",
-   "es": null
+   "es": "<b><u>Expectativas de lectura en segundo grado</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
-   "es": null
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fall</u></b>",
-   "es": null
+   "es": "<b><u>Otoño</u></b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "Can decode CVC words (e.g. sad, ten, wig, job, bus)",
-   "es": null
+   "es": "Descifra palabras CVC (p. ej., sad, ten, wig, job, bus)"
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read words with digraphs (e.g. <b>sh</b>ip or ra<b>ck</b>)",
-   "es": null
+   "es": "Lee palabras con dígrafos (p. ej., <b>sh</b>ip o ra<b>ck</b>)"
   },
   {
    "id": "p1-6",
@@ -152,7 +152,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read words with blends (e.g. <b>cl</b>ap or he<b>lp</b>)",
-   "es": null
+   "es": "Lee palabras con grupos consonánticos (p. ej., <b>cl</b>ap o he<b>lp</b>)"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read a decodable sentence following first grade sounds and patterns Can recognize and read all the words on the Kindergarten and 1st grade high frequency word list",
-   "es": null
+   "es": "Lee una oración decodificable que sigue los sonidos y patrones de primer grado. Reconoce y lee todas las palabras de las listas de palabras de uso frecuente de kínder y primer grado"
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read with sufficient fluency to support comprehension",
-   "es": null
+   "es": "Lee con suficiente fluidez para apoyar la comprensión"
   },
   {
    "id": "p1-9",
@@ -232,7 +232,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to use text to confirm or self-correct words, rereading as necessary",
-   "es": null
+   "es": "Empieza a usar el texto para confirmar o corregir palabras por sí mismo, releyendo cuando es necesario"
   },
   {
    "id": "p1-10",
@@ -261,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and support, can read informational texts appropriate for 1st graders",
-   "es": null
+   "es": "Con indicaciones y apoyo, lee textos informativos adecuados para primer grado"
   },
   {
    "id": "p1-11",
@@ -297,7 +297,7 @@
    "color": 0,
    "align": "left",
    "en": "Applies decoding skills…uses their knowledge of letter/sound correspondence.. when writing (I left my bag in the truck might be written as “i lef mi bag in the truc.”)",
-   "es": null
+   "es": "Aplica sus habilidades de decodificación y lo que sabe de la correspondencia entre letras y sonidos al escribir (“I left my bag in the truck” podría escribirse “i lef mi bag in the truc.”)"
   },
   {
    "id": "p1-12",
@@ -326,7 +326,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and an editing checklist, can edit writing for capitalization and punctuation",
-   "es": null
+   "es": "Con indicaciones y una lista de revisión, corrige las mayúsculas y la puntuación de lo que escribe"
   },
   {
    "id": "p1-13",
@@ -355,7 +355,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Spring</u></b>",
-   "es": null
+   "es": "<b><u>Primavera</u></b>"
   },
   {
    "id": "p1-14",
@@ -377,7 +377,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read words with glued sounds with -ng or -nk (s<b>ang</b>, p<b>ink</b>)",
-   "es": null
+   "es": "Lee palabras con los sonidos unidos -ng o -nk (s<b>ang</b>, p<b>ink</b>)"
   },
   {
    "id": "p1-15",
@@ -399,7 +399,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read words with the VCE Syllable (e.g. t<b>a</b>k<b>e</b>, l<b>i</b>m<b>e</b>)",
-   "es": null
+   "es": "Lee palabras con sílabas VCE (vocal-consonante-e) (p. ej., t<b>a</b>k<b>e</b>, l<b>i</b>m<b>e</b>)"
   },
   {
    "id": "p1-16",
@@ -428,7 +428,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to understand that words can have a suffix and knows how to decode these words (thick<b>er</b>, jump<b>ing</b>, rest<b>ed</b>)",
-   "es": null
+   "es": "Empieza a entender que las palabras pueden tener sufijos y sabe descifrarlas (thick<b>er</b>, jump<b>ing</b>, rest<b>ed</b>)"
   },
   {
    "id": "p1-17",
@@ -457,7 +457,7 @@
    "color": 0,
    "align": "left",
    "en": "Can recognize the r-controlled syllables (ar-harm, or-fork) and common vowel teams (ea-team, oi-boil)",
-   "es": null
+   "es": "Reconoce las sílabas con r (ar: harm, or: fork) y combinaciones de vocales comunes (ea: team, oi: boil)"
   },
   {
    "id": "p1-18",
@@ -486,7 +486,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read 2 syllable words that have closed syllables or VCE syllables (n<b>a</b>pk<b>i</b>n, ch<b>e</b>ckm<b>a</b>t<b>e</b>)",
-   "es": null
+   "es": "Lee palabras de 2 sílabas con sílabas cerradas o sílabas VCE (n<b>a</b>pk<b>i</b>n, ch<b>e</b>ckm<b>a</b>t<b>e</b>)"
   },
   {
    "id": "p1-19",
@@ -515,7 +515,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read all the words on the 2nd grade high frequency word list (learn, brought, enough, piece, tomorrow",
-   "es": null
+   "es": "Lee todas las palabras de la lista de palabras de uso frecuente de segundo grado (learn, brought, enough, piece, tomorrow)"
   },
   {
    "id": "p1-20",
@@ -537,7 +537,7 @@
    "color": 0,
    "align": "left",
    "en": "Read with sufficient accuracy and fluency to support comprehension",
-   "es": null
+   "es": "Lee con suficiente precisión y fluidez para apoyar la comprensión"
   },
   {
    "id": "p1-21",
@@ -559,7 +559,7 @@
    "color": 0,
    "align": "left",
    "en": "Read orally with accuracy, appropriate rate and expression",
-   "es": null
+   "es": "Lee en voz alta con precisión, a un ritmo adecuado y con expresión"
   },
   {
    "id": "p1-22",
@@ -581,7 +581,7 @@
    "color": 0,
    "align": "left",
    "en": "Use context to self-correct word recognition, rereading as necessary",
-   "es": null
+   "es": "Usa el contexto para corregir por sí mismo el reconocimiento de palabras, releyendo cuando es necesario"
   },
   {
    "id": "p2-1",
@@ -610,7 +610,7 @@
    "color": 0,
    "align": "left",
    "en": "Applies decoding skills in their writing and correctly spells words that follow 2nd grade spelling patterns",
-   "es": null
+   "es": "Aplica sus habilidades de decodificación al escribir y escribe correctamente las palabras que siguen los patrones de ortografía de segundo grado"
   },
   {
    "id": "p2-2",
@@ -639,7 +639,7 @@
    "color": 0,
    "align": "left",
    "en": "With an editing checklist, can edit writing for capitalization, punctuation and spelling",
-   "es": null
+   "es": "Con una lista de revisión, corrige las mayúsculas, la puntuación y la ortografía de lo que escribe"
   }
  ]
 }

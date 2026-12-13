@@ -21,7 +21,7 @@
    "color": 0,
    "align": "center",
    "en": "©SLAM 2025",
-   "es": null
+   "es": "©SLAM 2025"
   },
   {
    "id": "p1-2",
@@ -50,7 +50,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Discussing the Main Parts of a Story</u></b>",
-   "es": null
+   "es": "<b><u>Conversemos sobre las partes principales de un cuento</u></b>"
   },
   {
    "id": "p1-3",
@@ -79,7 +79,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Eyes – The Main Characters</u></b>",
-   "es": null
+   "es": "<b><u>Ojos: los personajes principales</u></b>"
   },
   {
    "id": "p1-4",
@@ -101,7 +101,7 @@
    "color": 0,
    "align": "left",
    "en": "Who is in the story?",
-   "es": null
+   "es": "¿Quién aparece en el cuento?"
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Mouth – A Character’s Feelings</u></b>",
-   "es": null
+   "es": "<b><u>Boca: los sentimientos de un personaje</u></b>"
   },
   {
    "id": "p1-6",
@@ -152,7 +152,7 @@
    "color": 0,
    "align": "left",
    "en": "How do the characters feel",
-   "es": null
+   "es": "¿Cómo se sienten los personajes?"
   },
   {
    "id": "p1-7",
@@ -174,7 +174,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think happened to make them feel that way?",
-   "es": null
+   "es": "¿Qué crees que pasó para que se sintieran así?"
   },
   {
    "id": "p1-8",
@@ -203,7 +203,7 @@
    "color": 0,
    "align": "left",
    "en": "Do the characters feelings change throughout the story? -Make sure to focus on how they feel at the beginning and at the end of the story.",
-   "es": null
+   "es": "¿Cambian los sentimientos de los personajes a lo largo del cuento?<br>-Fíjense sobre todo en cómo se sienten al principio y al final del cuento."
   },
   {
    "id": "p1-9",
@@ -232,7 +232,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Belly – The Setting</u></b>",
-   "es": null
+   "es": "<b><u>Barriga: el escenario</u></b>"
   },
   {
    "id": "p1-10",
@@ -254,7 +254,7 @@
    "color": 0,
    "align": "left",
    "en": "Where does the story take place?",
-   "es": null
+   "es": "¿Dónde sucede el cuento?"
   },
   {
    "id": "p1-11",
@@ -276,7 +276,7 @@
    "color": 0,
    "align": "left",
    "en": "Does the setting change in the story?",
-   "es": null
+   "es": "¿Cambia el escenario en el cuento?"
   },
   {
    "id": "p1-12",
@@ -305,7 +305,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Head – The Problem or Unexpected Things that Happens</u></b>",
-   "es": null
+   "es": "<b><u>Cabeza: el problema o lo inesperado que sucede</u></b>"
   },
   {
    "id": "p1-13",
@@ -327,7 +327,7 @@
    "color": 0,
    "align": "left",
    "en": "What was the problem or unexpected thing that happened in the story?",
-   "es": null
+   "es": "¿Cuál fue el problema o qué cosa inesperada pasó en el cuento?"
   },
   {
    "id": "p1-14",
@@ -349,7 +349,7 @@
    "color": 0,
    "align": "left",
    "en": "What went wrong?",
-   "es": null
+   "es": "¿Qué salió mal?"
   },
   {
    "id": "p1-15",
@@ -371,7 +371,7 @@
    "color": 0,
    "align": "left",
    "en": "What was the character trying to ﬁx or ﬁgure out?",
-   "es": null
+   "es": "¿Qué intentaba resolver o averiguar el personaje?"
   },
   {
    "id": "p1-16",
@@ -400,7 +400,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Foot – How the Story Ends</u></b>",
-   "es": null
+   "es": "<b><u>Pie: cómo termina el cuento</u></b>"
   },
   {
    "id": "p1-17",
@@ -422,7 +422,7 @@
    "color": 0,
    "align": "left",
    "en": "How did the characters solve the problem?",
-   "es": null
+   "es": "¿Cómo resolvieron el problema los personajes?"
   },
   {
    "id": "p1-18",
@@ -444,7 +444,7 @@
    "color": 0,
    "align": "left",
    "en": "Can you tell me how everything came together at the end of the story?",
-   "es": null
+   "es": "¿Me puedes contar cómo se resolvió todo al final del cuento?"
   },
   {
    "id": "p2-1",
@@ -466,7 +466,7 @@
    "color": 0,
    "align": "center",
    "en": "©SLAM 2025",
-   "es": null
+   "es": "©SLAM 2025"
   },
   {
    "id": "p2-2",
@@ -495,7 +495,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Hand – Retelling the Main Parts of the Story</u></b>",
-   "es": null
+   "es": "<b><u>Mano: volver a contar las partes principales del cuento</u></b>"
   },
   {
    "id": "p2-3",
@@ -517,7 +517,7 @@
    "color": 0,
    "align": "left",
    "en": "Retelling the most important parts of the story using sequence words:",
-   "es": null
+   "es": "Vuelve a contar las partes más importantes del cuento usando palabras de secuencia:"
   },
   {
    "id": "p2-4",
@@ -539,7 +539,7 @@
    "color": 0,
    "align": "left",
    "en": "Thumb: In the beginning of the story or First,",
-   "es": null
+   "es": "Pulgar: Al principio del cuento o Primero,"
   },
   {
    "id": "p2-5",
@@ -561,7 +561,7 @@
    "color": 0,
    "align": "left",
    "en": "Index Finger: Then,",
-   "es": null
+   "es": "Dedo índice: Luego,"
   },
   {
    "id": "p2-6",
@@ -583,7 +583,7 @@
    "color": 0,
    "align": "left",
    "en": "Middle Finger: Next,",
-   "es": null
+   "es": "Dedo medio: Después,"
   },
   {
    "id": "p2-7",
@@ -605,7 +605,7 @@
    "color": 0,
    "align": "left",
    "en": "Ring Finger: After that,",
-   "es": null
+   "es": "Dedo anular: Más tarde,"
   },
   {
    "id": "p2-8",
@@ -627,7 +627,7 @@
    "color": 0,
    "align": "left",
    "en": "Pinky Finger: At the end of the story or Finally,",
-   "es": null
+   "es": "Dedo meñique: Al final del cuento o Por último,"
   }
  ]
 }

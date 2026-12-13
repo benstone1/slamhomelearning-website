@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Story Telling</u></b>",
-   "es": null
+   "es": "<b><u>Contar cuentos</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Family History</u></b>",
-   "es": null
+   "es": "<b><u>Historia familiar</u></b>"
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "Children love hearing stories about when they were little. They also love hearing stories about you when you were a child!",
-   "es": null
+   "es": "A los niños les encanta escuchar historias de cuando eran pequeños. ¡También les encanta escuchar historias de cuando usted era niño!"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Choose a Story</b>",
-   "es": null
+   "es": "<b>1. Elija una historia</b>"
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "Think of a favorite family story. It could be about a special trip, a family tradition or even a moment that didn’t go as planned.",
-   "es": null
+   "es": "Piense en una historia familiar favorita. Puede ser sobre un viaje especial, una tradición familiar o incluso un momento que no salió como se esperaba."
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Tell the Story Aloud</b>",
-   "es": null
+   "es": "<b>2. Cuente la historia en voz alta</b>"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "Share the story with your child. Make sure to use expression and include small details to make it come alive.",
-   "es": null
+   "es": "Comparta la historia con su hijo. Use expresión e incluya pequeños detalles para darle vida."
   },
   {
    "id": "p1-8",
@@ -217,7 +217,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Make up Stories</u></b>",
-   "es": null
+   "es": "<b><u>Inventen cuentos</u></b>"
   },
   {
    "id": "p1-9",
@@ -246,7 +246,7 @@
    "color": 0,
    "align": "left",
    "en": "Storytelling is a wonderful way to boost your child’s listening skills and foster their imagination.",
-   "es": null
+   "es": "Contar cuentos es una manera maravillosa de mejorar la capacidad de escuchar de su hijo y de fomentar su imaginación."
   },
   {
    "id": "p1-10",
@@ -268,7 +268,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Retell a Favorite Story</b>",
-   "es": null
+   "es": "<b>1. Vuelvan a contar un cuento favorito</b>"
   },
   {
    "id": "p1-11",
@@ -297,7 +297,7 @@
    "color": 0,
    "align": "left",
    "en": "Choose a story your child already knows and loves. Add a new character, change the ending or make up a new problem for the main character to solve.",
-   "es": null
+   "es": "Elijan un cuento que su hijo ya conozca y le encante. Agreguen un personaje nuevo, cambien el final o inventen un problema nuevo para que lo resuelva el personaje principal."
   },
   {
    "id": "p1-12",
@@ -319,7 +319,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Use an Object</b>",
-   "es": null
+   "es": "<b>2. Usen un objeto</b>"
   },
   {
    "id": "p1-13",
@@ -348,7 +348,7 @@
    "color": 0,
    "align": "left",
    "en": "Pick something from your home, a photo, a shell or stuDed animal and make up a story about it.",
-   "es": null
+   "es": "Elijan algo de la casa, una foto, una concha o un peluche e inventen un cuento sobre eso."
   },
   {
    "id": "p1-14",
@@ -370,7 +370,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Story Prompts</b>",
-   "es": null
+   "es": "<b>3. Ideas para empezar un cuento</b>"
   },
   {
    "id": "p1-15",
@@ -392,7 +392,7 @@
    "color": 0,
    "align": "left",
    "en": "A mystery box arrived at your door. What’s inside?",
-   "es": null
+   "es": "Llegó una caja misteriosa a tu puerta. ¿Qué hay adentro?"
   },
   {
    "id": "p1-16",
@@ -414,7 +414,7 @@
    "color": 0,
    "align": "left",
    "en": "Your family has shrunk to the size of ants. What do you do ﬁrst?",
-   "es": null
+   "es": "Tu familia se encogió al tamaño de una hormiga. ¿Qué es lo primero que haces?"
   },
   {
    "id": "p2-1",
@@ -436,7 +436,7 @@
    "color": 0,
    "align": "left",
    "en": "You found a map under your bed. Where does it lead?",
-   "es": null
+   "es": "Encontraste un mapa debajo de tu cama. ¿A dónde lleva?"
   },
   {
    "id": "p2-2",
@@ -458,7 +458,7 @@
    "color": 0,
    "align": "left",
    "en": "You woke up this morning and there is a penguin that can talk in your bedroom.",
-   "es": null
+   "es": "Te despertaste esta mañana y hay un pingüino que habla en tu cuarto."
   },
   {
    "id": "p2-3",
@@ -480,7 +480,7 @@
    "color": 0,
    "align": "left",
    "en": "You discovered a special door. What happens when you open it?",
-   "es": null
+   "es": "Descubriste una puerta especial. ¿Qué pasa cuando la abres?"
   },
   {
    "id": "p2-4",
@@ -502,7 +502,7 @@
    "color": 0,
    "align": "left",
    "en": "A friendly dragon asks you for help. What do you do?",
-   "es": null
+   "es": "Un dragón amistoso te pide ayuda. ¿Qué haces?"
   },
   {
    "id": "p2-5",
@@ -524,7 +524,7 @@
    "color": 0,
    "align": "left",
    "en": "You wake up and everything is upside down.",
-   "es": null
+   "es": "Te despiertas y todo está al revés."
   },
   {
    "id": "p2-6",
@@ -546,7 +546,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>4. To Be Continued</b>",
-   "es": null
+   "es": "<b>4. Continuará</b>"
   },
   {
    "id": "p2-7",
@@ -575,7 +575,7 @@
    "color": 0,
    "align": "left",
    "en": "Tell a story in parts and end each one with a cliDhanger. Continue the story the next day to build excitement and memory skills.",
-   "es": null
+   "es": "Cuente un cuento por partes y termine cada una en un momento de suspenso. Continúen el cuento al día siguiente para generar emoción y ejercitar la memoria."
   },
   {
    "id": "p2-8",
@@ -604,7 +604,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Extension Ideas</u></b>",
-   "es": null
+   "es": "<b><u>Ideas adicionales</u></b>"
   },
   {
    "id": "p2-9",
@@ -626,7 +626,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Act It Out</b>",
-   "es": null
+   "es": "<b>1. Actúenlo</b>"
   },
   {
    "id": "p2-10",
@@ -648,7 +648,7 @@
    "color": 0,
    "align": "left",
    "en": "Turn a story into a short play and act out what happens.",
-   "es": null
+   "es": "Conviertan un cuento en una pequeña obra de teatro y actúen lo que pasa."
   },
   {
    "id": "p2-11",
@@ -670,7 +670,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Audio Story</b>",
-   "es": null
+   "es": "<b>2. Cuento en audio</b>"
   },
   {
    "id": "p2-12",
@@ -699,7 +699,7 @@
    "color": 0,
    "align": "left",
    "en": "Record a family member telling the story. This will be a great way to preserve the story and be able to listen to it later.",
-   "es": null
+   "es": "Graben a un familiar contando el cuento. Es una excelente manera de conservarlo y poder escucharlo después."
   },
   {
    "id": "p2-13",
@@ -721,7 +721,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Write it Down</b>",
-   "es": null
+   "es": "<b>3. Escríbanlo</b>"
   },
   {
    "id": "p2-14",
@@ -750,7 +750,7 @@
    "color": 0,
    "align": "left",
    "en": "After telling the story, write it together. You can write the words, or your child can help sound out and spell a few words.",
-   "es": null
+   "es": "Después de contar el cuento, escríbanlo juntos. Usted puede escribir las palabras, o su hijo puede ayudar a descifrar los sonidos y escribir algunas palabras."
   },
   {
    "id": "p2-15",
@@ -779,7 +779,7 @@
    "color": 0,
    "align": "left",
    "en": "Invite your child to draw pictures to go along with the story. If you like to draw, feel free to draw some illustrations as well.",
-   "es": null
+   "es": "Invite a su hijo a hacer dibujos para acompañar el cuento. Si a usted le gusta dibujar, también puede hacer algunas ilustraciones."
   },
   {
    "id": "p2-16",
@@ -808,7 +808,7 @@
    "color": 0,
    "align": "left",
    "en": "Keep the story in a folder or a digital folder. Any new stories you share can be added so that you are creating your own Family Story Collection!",
-   "es": null
+   "es": "Guarden el cuento en una carpeta física o digital. ¡Pueden agregar cada cuento nuevo que compartan para crear su propia colección de cuentos familiares!"
   },
   {
    "id": "p2-17",
@@ -837,7 +837,7 @@
    "color": 0,
    "align": "left",
    "en": "Every few months, go back and read the stories and see how your child’s drawing and storytelling skills grow.",
-   "es": null
+   "es": "Cada pocos meses, vuelvan a leer los cuentos y vean cómo crecen las habilidades de dibujo y narración de su hijo."
   }
  ]
 }

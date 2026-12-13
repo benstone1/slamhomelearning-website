@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Sight Word Games</u></b>",
-   "es": null
+   "es": "<b><u>Juegos con palabras de uso frecuente</u></b>"
   },
   {
    "id": "p1-2",
@@ -64,7 +64,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game 1 – Got It</u></b> <b>Materials: Turtle Cards</b>",
-   "es": null
+   "es": "<b><u>Juego 1: ¡La tengo!</u></b><br><b>Materiales: tarjetas de palabras tortuga (turtle words)</b>"
   },
   {
    "id": "p1-3",
@@ -93,7 +93,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p1-4",
@@ -115,7 +115,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Have your child choose one word from the turtle word pile. That’s your “Got It” word.",
-   "es": null
+   "es": "1. Pida a su hijo que elija una palabra de la pila de palabras tortuga. Esa es la palabra “¡La tengo!”."
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Mix up all the turtle word cards and place them face down in a pile between you and your",
-   "es": null
+   "es": "2. Mezclen todas las tarjetas de palabras tortuga y pónganlas boca abajo en una pila entre usted y su"
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "child.",
-   "es": null
+   "es": "hijo."
   },
   {
    "id": "p1-7",
@@ -195,7 +195,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Take turns with your child picking a word and reading it aloud. And just a reminder if your child doesn’t know the word or doesn’t read it quickly, go ahead and tell them the word. That’s part of the learning!",
-   "es": null
+   "es": "3. Túrnense con su hijo para sacar una palabra y leerla en voz alta. Un recordatorio: si su hijo no conoce la palabra o no la lee rápido, dígale cuál es. ¡Eso también es parte del aprendizaje!"
   },
   {
    "id": "p1-8",
@@ -217,7 +217,7 @@
    "color": 0,
    "align": "left",
    "en": "4. When someone picks the “Got It” word, and reads it correctly, they win that round!",
-   "es": null
+   "es": "4. ¡Quien saque la palabra “¡La tengo!” y la lea correctamente gana esa ronda!"
   },
   {
    "id": "p1-9",
@@ -239,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "5. Select a new “Got It” word and play again.",
-   "es": null
+   "es": "5. Elijan una nueva palabra “¡La tengo!” y vuelvan a jugar."
   },
   {
    "id": "p1-10",
@@ -275,7 +275,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game 2 – Popcorn</u></b> <b>Materials: Sicky notes, or cut up pieces of paper, and a pen.</b>",
-   "es": null
+   "es": "<b><u>Juego 2: Palomitas</u></b><br><b>Materiales: notas adhesivas o pedacitos de papel, y un bolígrafo.</b>"
   },
   {
    "id": "p1-11",
@@ -304,7 +304,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p1-12",
@@ -333,7 +333,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Choose an odd number of turtle words to play with so you will have a winner. Make sure to include any new turtle words you just introduced",
-   "es": null
+   "es": "1. Elijan un número impar de palabras tortuga para que haya un ganador. Asegúrense de incluir las palabras tortuga nuevas que acaban de aprender."
   },
   {
    "id": "p1-13",
@@ -362,7 +362,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Write each turtle word on a sticky note or a small piece of paper. Then scrunch up each one in a little ball so it looks like a piece of popcorn.",
-   "es": null
+   "es": "2. Escriban cada palabra tortuga en una nota adhesiva o un pedacito de papel. Luego arruguen cada uno en una bolita para que parezca una palomita de maíz."
   },
   {
    "id": "p1-14",
@@ -384,7 +384,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Place all the paper “popcorn” on the table.",
-   "es": null
+   "es": "3. Pongan todas las “palomitas” de papel sobre la mesa."
   },
   {
    "id": "p1-15",
@@ -406,7 +406,7 @@
    "color": 0,
    "align": "left",
    "en": "4. Take turns picking a piece of popcorn, opening it, and reading the word.",
-   "es": null
+   "es": "4. Túrnense para tomar una palomita, abrirla y leer la palabra."
   },
   {
    "id": "p1-16",
@@ -428,7 +428,7 @@
    "color": 0,
    "align": "left",
    "en": "5. If the word is read correctly, that player keeps that piece of popcorn.",
-   "es": null
+   "es": "5. Si la palabra se lee correctamente, ese jugador se queda con la palomita."
   },
   {
    "id": "p1-17",
@@ -450,7 +450,7 @@
    "color": 0,
    "align": "left",
    "en": "6. Keep going until all the popcorn is gone. The player with the most popcorn wins.",
-   "es": null
+   "es": "6. Sigan jugando hasta que se acaben las palomitas. Gana el jugador con más palomitas."
   },
   {
    "id": "p1-18",
@@ -472,7 +472,7 @@
    "color": 0,
    "align": "left",
    "en": "7. Mix up the words and play another round.",
-   "es": null
+   "es": "7. Mezclen las palabras y jueguen otra ronda."
   },
   {
    "id": "p2-1",
@@ -508,7 +508,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game 3 – Egg Flip</u></b> <b>Materials: turtle words, spatula</b>",
-   "es": null
+   "es": "<b><u>Juego 3: Voltea el huevo</u></b><br><b>Materiales: palabras tortuga, una espátula</b>"
   },
   {
    "id": "p2-2",
@@ -537,7 +537,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p2-3",
@@ -559,7 +559,7 @@
    "color": 0,
    "align": "left",
    "en": "1. Choose 5 turtle words and place each word face up on a table.",
-   "es": null
+   "es": "1. Elijan 5 palabras tortuga y pongan cada una boca arriba sobre la mesa."
   },
   {
    "id": "p2-4",
@@ -581,7 +581,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Hand your child the spatula. This is the flopping tool and they are the cook!",
-   "es": null
+   "es": "2. Dele la espátula a su hijo. ¡Es la herramienta para voltear y él es el cocinero!"
   },
   {
    "id": "p2-5",
@@ -603,7 +603,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Call out one of the words on the table.",
-   "es": null
+   "es": "3. Diga en voz alta una de las palabras que están sobre la mesa."
   },
   {
    "id": "p2-6",
@@ -625,7 +625,7 @@
    "color": 0,
    "align": "left",
    "en": "4. Your child looks for the word you said, points to it, and says it out loud.",
-   "es": null
+   "es": "4. Su hijo busca la palabra que usted dijo, la señala y la dice en voz alta."
   },
   {
    "id": "p2-7",
@@ -647,7 +647,7 @@
    "color": 0,
    "align": "left",
    "en": "5. If they get it right, they use the spatula to flip the card over.",
-   "es": null
+   "es": "5. Si acierta, usa la espátula para voltear la tarjeta."
   },
   {
    "id": "p2-8",
@@ -669,7 +669,7 @@
    "color": 0,
    "align": "left",
    "en": "6. Keep going until all the words have been flipped over.",
-   "es": null
+   "es": "6. Sigan hasta que hayan volteado todas las palabras."
   },
   {
    "id": "p2-9",
@@ -698,7 +698,7 @@
    "color": 0,
    "align": "left",
    "en": "7. Then pick a new set of turtle words. Be sure to include any words your child had trouble with so, they can keep practicing.",
-   "es": null
+   "es": "7. Luego elijan un nuevo grupo de palabras tortuga. Incluyan las palabras que le costaron a su hijo para que pueda seguir practicándolas."
   },
   {
    "id": "p2-10",
@@ -734,7 +734,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game 4 – Oh, Rats</u></b> <b>Materials: turtle word cards and 1-3 additional index cards for the “Oh, Rats! Cards</b>",
-   "es": null
+   "es": "<b><u>Juego 4: ¡Ay, caramba!</u></b><br><b>Materiales: tarjetas de palabras tortuga y 1 a 3 tarjetas adicionales para las tarjetas “¡Ay, caramba!”</b>"
   },
   {
    "id": "p2-11",
@@ -763,7 +763,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Directions</u></b>",
-   "es": null
+   "es": "<b><u>Instrucciones</u></b>"
   },
   {
    "id": "p2-12",
@@ -799,7 +799,7 @@
    "color": 0,
    "align": "left",
    "en": "1. On 1-3 blank index cards, write “Oh, Rats!” These will be the surprise cards during the game. If you think your child might feel frustrated picking an “Oh, Rats!” card, you might start with just one card in the deck.",
-   "es": null
+   "es": "1. En 1 a 3 tarjetas en blanco, escriban “¡Ay, caramba!”. Estas serán las tarjetas sorpresa del juego. Si cree que su hijo podría frustrarse al sacar una tarjeta “¡Ay, caramba!”, empiecen con una sola tarjeta en la pila."
   },
   {
    "id": "p2-13",
@@ -821,7 +821,7 @@
    "color": 0,
    "align": "left",
    "en": "2. Mix the “Oh, Rats” cards with the turtle cards and place them in a pile face down.",
-   "es": null
+   "es": "2. Mezclen las tarjetas “¡Ay, caramba!” con las tarjetas tortuga y pónganlas boca abajo en una pila."
   },
   {
    "id": "p2-14",
@@ -843,7 +843,7 @@
    "color": 0,
    "align": "left",
    "en": "3. Take turns picking a card and reading the word.",
-   "es": null
+   "es": "3. Túrnense para sacar una tarjeta y leer la palabra."
   },
   {
    "id": "p2-15",
@@ -865,7 +865,7 @@
    "color": 0,
    "align": "left",
    "en": "If a player reads it correctly, they keep the card.",
-   "es": null
+   "es": "Si un jugador la lee correctamente, se queda con la tarjeta."
   },
   {
    "id": "p2-16",
@@ -887,7 +887,7 @@
    "color": 0,
    "align": "left",
    "en": "If they don’t know the word or take too long, the word goes back into the pile.",
-   "es": null
+   "es": "Si no conoce la palabra o tarda mucho, la palabra vuelve a la pila."
   },
   {
    "id": "p2-17",
@@ -916,7 +916,7 @@
    "color": 0,
    "align": "left",
    "en": "4. When someone picks the “Oh, Rats!” card, they must return one of their turtle word cards back to the pile. They keep the “Oh, Rats! Card.",
-   "es": null
+   "es": "4. Cuando alguien saca la tarjeta “¡Ay, caramba!”, debe devolver una de sus tarjetas de palabras tortuga a la pila. Se queda con la tarjeta “¡Ay, caramba!”."
   },
   {
    "id": "p2-18",
@@ -938,7 +938,7 @@
    "color": 0,
    "align": "left",
    "en": "5. Keep playing until all the turtle word cards have been read and collected.",
-   "es": null
+   "es": "5. Sigan jugando hasta que se hayan leído y recogido todas las tarjetas de palabras tortuga."
   },
   {
    "id": "p2-19",
@@ -960,7 +960,7 @@
    "color": 0,
    "align": "left",
    "en": "6. The player with the most turtle words at the end wins! winner. And if you have a tie, then you",
-   "es": null
+   "es": "6. ¡Gana el jugador con más palabras tortuga al final! Y si hay un empate, entonces"
   }
  ]
 }

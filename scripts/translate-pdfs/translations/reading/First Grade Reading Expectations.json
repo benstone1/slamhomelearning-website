@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>First Grade Reading Expectations</u></b>",
-   "es": null
+   "es": "<b><u>Expectativas de lectura en primer grado</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
-   "es": null
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fall</u></b>",
-   "es": null
+   "es": "<b><u>Otoño</u></b>"
   },
   {
    "id": "p1-4",
@@ -115,7 +115,7 @@
    "color": 0,
    "align": "left",
    "en": "Know all the uppercase and lowercase letters of the alphabet and the sounds each letter makes (e.g. B,b -/b/, I,i -/ï/)",
-   "es": null
+   "es": "Conoce todas las letras mayúsculas y minúsculas del alfabeto y el sonido de cada una (p. ej., B, b: /b/; I, i: /ĭ/)"
   },
   {
    "id": "p1-5",
@@ -144,7 +144,7 @@
    "color": 0,
    "align": "left",
    "en": "Can isolate the first sound (e.g. hat - /h/) and last sound in a one-syllable word (mop - /p/",
-   "es": null
+   "es": "Aísla el primer sonido (p. ej., hat: /h/) y el último sonido de una palabra de una sílaba (mop: /p/)"
   },
   {
    "id": "p1-6",
@@ -166,7 +166,7 @@
    "color": 0,
    "align": "left",
    "en": "Can isolate the vowel sound in a one-sylllable word (e.g. mat /ä/)",
-   "es": null
+   "es": "Aísla el sonido vocal de una palabra de una sílaba (p. ej., mat: /ă/)"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "With support, can blend sounds in one-syllable words (e.g. dog = /d/ /ö/ /g/",
-   "es": null
+   "es": "Con apoyo, une sonidos en palabras de una sílaba (p. ej., dog = /d/ /ŏ/ /g/)"
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read at least 10 CVC words (e.g. sat, him, bug, got, pen)",
-   "es": null
+   "es": "Lee al menos 10 palabras CVC (p. ej., sat, him, bug, got, pen)"
   },
   {
    "id": "p1-9",
@@ -239,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "Knows most of the Kindergarten high frequency words (e.g. the, and, is, etc.)",
-   "es": null
+   "es": "Conoce la mayoría de las palabras de uso frecuente de kínder (p. ej., the, and, is, etc.)"
   },
   {
    "id": "p1-10",
@@ -268,7 +268,7 @@
    "color": 0,
    "align": "left",
    "en": "Using their knowledge of letter/sound correspondence when writing (e.g. The sentence: I can laugh. might be written as “i cn lf”)",
-   "es": null
+   "es": "Usa lo que sabe de la correspondencia entre letras y sonidos al escribir (p. ej., la oración “I can laugh.” podría escribirse “i cn lf”)"
   },
   {
    "id": "p1-11",
@@ -297,7 +297,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Spring</u></b>",
-   "es": null
+   "es": "<b><u>Primavera</u></b>"
   },
   {
    "id": "p1-12",
@@ -319,7 +319,7 @@
    "color": 0,
    "align": "left",
    "en": "Can decode one-syllable words (e.g. sad, ten, wig, job, bus)",
-   "es": null
+   "es": "Descifra palabras de una sílaba (p. ej., sad, ten, wig, job, bus)"
   },
   {
    "id": "p1-13",
@@ -341,7 +341,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read words with glued sound (e.g. -am: ham, -an: tan, -all: fall)",
-   "es": null
+   "es": "Lee palabras con sonidos unidos (p. ej., -am: ham, -an: tan, -all: fall)"
   },
   {
    "id": "p1-14",
@@ -370,7 +370,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read words with digraphs (e.g. -ck: duck, sh: shut, ch: chip, th: this, wh: when)",
-   "es": null
+   "es": "Lee palabras con dígrafos (p. ej., -ck: duck, sh: shut, ch: chip, th: this, wh: when)"
   },
   {
    "id": "p1-15",
@@ -399,7 +399,7 @@
    "color": 0,
    "align": "left",
    "en": "More comfortable reading words with glued sounds with -ng (wing) or -nk (pink)",
-   "es": null
+   "es": "Lee con más soltura palabras con los sonidos unidos -ng (wing) o -nk (pink)"
   },
   {
    "id": "p1-16",
@@ -421,7 +421,7 @@
    "color": 0,
    "align": "left",
    "en": "More comfortable reading words with blends (e.g. <b>pl</b>an or fa<b>st</b>)",
-   "es": null
+   "es": "Lee con más soltura palabras con grupos consonánticos (p. ej., <b>pl</b>an o fa<b>st</b>)"
   },
   {
    "id": "p1-17",
@@ -443,7 +443,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read with sufficient fluency to support comprehension",
-   "es": null
+   "es": "Lee con suficiente fluidez para apoyar la comprensión"
   },
   {
    "id": "p1-18",
@@ -472,7 +472,7 @@
    "color": 0,
    "align": "left",
    "en": "Beginning to use text to confirm or self-correct words, rereading as necessary",
-   "es": null
+   "es": "Empieza a usar el texto para confirmar o corregir palabras por sí mismo, releyendo cuando es necesario"
   },
   {
    "id": "p1-19",
@@ -501,7 +501,7 @@
    "color": 0,
    "align": "left",
    "en": "Can recognize and read all the words on the 1st grade high frequency word list",
-   "es": null
+   "es": "Reconoce y lee todas las palabras de la lista de palabras de uso frecuente de primer grado"
   },
   {
    "id": "p1-20",
@@ -523,7 +523,7 @@
    "color": 0,
    "align": "left",
    "en": "Can read a decodable sentence following 1st grade sounds and patterns",
-   "es": null
+   "es": "Lee una oración decodificable que sigue los sonidos y patrones de primer grado"
   },
   {
    "id": "p1-21",
@@ -552,7 +552,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and support, can read informational texts appropriate for 1st graders",
-   "es": null
+   "es": "Con indicaciones y apoyo, lee textos informativos adecuados para primer grado"
   },
   {
    "id": "p1-22",
@@ -581,7 +581,7 @@
    "color": 0,
    "align": "left",
    "en": "Applies decoding skills in their writing (e.g. “Tom can sit.” might be written as “Tm cn sit.”)",
-   "es": null
+   "es": "Aplica sus habilidades de decodificación al escribir (p. ej., “Tom can sit.” podría escribirse “Tm cn sit.”)"
   },
   {
    "id": "p2-1",
@@ -610,7 +610,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting and an editing checklist, can edit writing for capitalization and punctuation",
-   "es": null
+   "es": "Con indicaciones y una lista de revisión, corrige las mayúsculas y la puntuación de lo que escribe"
   }
  ]
 }

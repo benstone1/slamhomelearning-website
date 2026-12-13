@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>First Grade Reading: Literature Expectations</u></b>",
-   "es": null
+   "es": "<b><u>Lectura en primer grado: expectativas de literatura</u></b>"
   },
   {
    "id": "p1-2",
@@ -57,7 +57,7 @@
    "color": 0,
    "align": "left",
    "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
-   "es": null
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
   },
   {
    "id": "p1-3",
@@ -86,7 +86,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Fall</u></b>",
-   "es": null
+   "es": "<b><u>Otoño</u></b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "Can describe what they see while looking at pictures in a book",
-   "es": null
+   "es": "Describe lo que ve al mirar las ilustraciones de un libro"
   },
   {
    "id": "p1-5",
@@ -130,7 +130,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands the meaning of author and illustrator",
-   "es": null
+   "es": "Entiende qué es un autor y qué es un ilustrador"
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands that there are main characters in a story and with teacher assistance can identify the main characters",
-   "es": null
+   "es": "Entiende que un cuento tiene personajes principales y, con ayuda del maestro, los identifica"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting, can discuss the illustrations in a book and make personal connections to the pictures and story",
-   "es": null
+   "es": "Con indicaciones, conversa sobre las ilustraciones de un libro y hace conexiones personales con las imágenes y el cuento"
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "Knows that a story has a beginning, middle and end",
-   "es": null
+   "es": "Sabe que un cuento tiene un principio, un desarrollo y un final"
   },
   {
    "id": "p1-9",
@@ -232,7 +232,7 @@
    "color": 0,
    "align": "left",
    "en": "With assistance, can ask and answer questions in a nonfiction book",
-   "es": null
+   "es": "Con ayuda, hace y responde preguntas sobre un libro informativo"
   },
   {
    "id": "p1-10",
@@ -261,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Spring</u></b>",
-   "es": null
+   "es": "<b><u>Primavera</u></b>"
   },
   {
    "id": "p1-11",
@@ -290,7 +290,7 @@
    "color": 0,
    "align": "left",
    "en": "Acquires new vocabulary words through conversations, reading and being read to",
-   "es": null
+   "es": "Aprende vocabulario nuevo por medio de conversaciones, la lectura y cuando le leen"
   },
   {
    "id": "p1-12",
@@ -319,7 +319,7 @@
    "color": 0,
    "align": "left",
    "en": "Participates in a collaborative discussion of a story and responds to comments of others",
-   "es": null
+   "es": "Participa en conversaciones en grupo sobre un cuento y responde a los comentarios de los demás"
   },
   {
    "id": "p1-13",
@@ -341,7 +341,7 @@
    "color": 0,
    "align": "left",
    "en": "Understands the difference between fiction &amp; nonfiction",
-   "es": null
+   "es": "Entiende la diferencia entre ficción y no ficción"
   },
   {
    "id": "p1-14",
@@ -363,7 +363,7 @@
    "color": 0,
    "align": "left",
    "en": "Can Identify main characters, settings and key events in a story",
-   "es": null
+   "es": "Identifica los personajes principales, el escenario y los sucesos clave de un cuento"
   },
   {
    "id": "p1-15",
@@ -385,7 +385,7 @@
    "color": 0,
    "align": "left",
    "en": "Can retell key details in a story",
-   "es": null
+   "es": "Vuelve a contar los detalles clave de un cuento"
   },
   {
    "id": "p1-16",
@@ -407,7 +407,7 @@
    "color": 0,
    "align": "left",
    "en": "Can answer factual and inferential questions",
-   "es": null
+   "es": "Responde preguntas literales y de inferencia"
   },
   {
    "id": "p1-17",
@@ -436,7 +436,7 @@
    "color": 0,
    "align": "left",
    "en": "With prompting, can make connections and explain differences between characters in the same or different stories with similar themes",
-   "es": null
+   "es": "Con indicaciones, hace conexiones y explica las diferencias entre personajes del mismo cuento o de cuentos distintos con temas parecidos"
   },
   {
    "id": "p1-18",
@@ -458,7 +458,7 @@
    "color": 0,
    "align": "left",
    "en": "Can identify the main topic in a nonfiction text",
-   "es": null
+   "es": "Identifica el tema principal de un texto informativo"
   },
   {
    "id": "p1-19",
@@ -480,7 +480,7 @@
    "color": 0,
    "align": "left",
    "en": "Able to identify key facts in nonfiction sources",
-   "es": null
+   "es": "Identifica datos clave en fuentes informativas"
   },
   {
    "id": "p1-20",
@@ -509,7 +509,7 @@
    "color": 0,
    "align": "left",
    "en": "Confirms understanding of read aloud through conversation or expressing ideas in an illustration or in writing",
-   "es": null
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas con un dibujo o por escrito"
   }
  ]
 }

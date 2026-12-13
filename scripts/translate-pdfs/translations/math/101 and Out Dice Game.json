@@ -144,7 +144,7 @@
    "color": 0,
    "align": "left",
    "en": "One Die 101 and Out Scoresheet (see on next page) Paper and pencil to figure out totals",
-   "es": "Un dado Hoja de puntos de 101 y fuera (en la página siguiente) Papel y lápiz para calcular los totales"
+   "es": "Un dado<br>Hoja de puntos de 101 y fuera (en la página siguiente)<br>Papel y lápiz para calcular los totales"
   },
   {
    "id": "p1-6",
@@ -405,7 +405,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Game Variations</u></b> <b><u>Easier</u></b>",
-   "es": "<b><u>Variantes del juego</u></b> <b><u>Más fácil</u></b>"
+   "es": "<b><u>Variantes del juego</u></b><br><b><u>Más fácil</u></b>"
   },
   {
    "id": "p1-16",

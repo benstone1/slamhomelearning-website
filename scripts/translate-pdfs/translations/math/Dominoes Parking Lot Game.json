@@ -50,7 +50,7 @@
    "color": 0,
    "align": "center",
    "en": "0 zero",
-   "es": "0 cero"
+   "es": "0<br>cero"
   },
   {
    "id": "p1-3",
@@ -232,7 +232,7 @@
    "color": 0,
    "align": "center",
    "en": "1 one",
-   "es": "1 uno"
+   "es": "1<br>uno"
   },
   {
    "id": "p1-10",
@@ -261,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "6 six",
-   "es": "6 seis"
+   "es": "6<br>seis"
   },
   {
    "id": "p1-11",
@@ -290,7 +290,7 @@
    "color": 0,
    "align": "center",
    "en": "2 two",
-   "es": "2 dos"
+   "es": "2<br>dos"
   },
   {
    "id": "p1-12",
@@ -319,7 +319,7 @@
    "color": 0,
    "align": "center",
    "en": "3 three",
-   "es": "3 tres"
+   "es": "3<br>tres"
   },
   {
    "id": "p1-13",
@@ -348,7 +348,7 @@
    "color": 0,
    "align": "center",
    "en": "4 four",
-   "es": "4 cuatro"
+   "es": "4<br>cuatro"
   },
   {
    "id": "p1-14",
@@ -377,7 +377,7 @@
    "color": 0,
    "align": "center",
    "en": "5 five",
-   "es": "5 cinco"
+   "es": "5<br>cinco"
   },
   {
    "id": "p1-15",
@@ -406,7 +406,7 @@
    "color": 0,
    "align": "center",
    "en": "7 seven",
-   "es": "7 siete"
+   "es": "7<br>siete"
   },
   {
    "id": "p1-16",
@@ -435,7 +435,7 @@
    "color": 0,
    "align": "center",
    "en": "8 eight",
-   "es": "8 ocho"
+   "es": "8<br>ocho"
   },
   {
    "id": "p1-17",
@@ -464,7 +464,7 @@
    "color": 0,
    "align": "center",
    "en": "9 nine",
-   "es": "9 nueve"
+   "es": "9<br>nueve"
   },
   {
    "id": "p1-18",
@@ -493,7 +493,7 @@
    "color": 0,
    "align": "left",
    "en": "10 ten",
-   "es": "10 diez"
+   "es": "10<br>diez"
   },
   {
    "id": "p1-19",
@@ -522,7 +522,7 @@
    "color": 0,
    "align": "center",
    "en": "11 eleven",
-   "es": "11 once"
+   "es": "11<br>once"
   },
   {
    "id": "p1-20",
@@ -551,7 +551,7 @@
    "color": 0,
    "align": "center",
    "en": "12 twelve",
-   "es": "12 doce"
+   "es": "12<br>doce"
   }
  ]
 }

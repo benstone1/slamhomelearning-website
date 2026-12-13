@@ -28,7 +28,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>My Year in Review</u></b>",
-   "es": null
+   "es": "<b><u>Mi año en resumen</u></b>"
   },
   {
    "id": "p1-2",
@@ -64,7 +64,7 @@
    "color": 0,
    "align": "left",
    "en": "Children love looking back to see what they enjoyed at di7erent ages! This activity encourages your child to reﬂect on their school year and make writing into a meaningful activity.",
-   "es": null
+   "es": "¡A los niños les encanta mirar hacia atrás y ver lo que disfrutaban a distintas edades! Esta actividad anima a su hijo a reflexionar sobre su año escolar y convierte la escritura en una actividad significativa."
   },
   {
    "id": "p1-3",
@@ -93,7 +93,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Here’s How</u></b>",
-   "es": null
+   "es": "<b><u>Cómo hacerlo</u></b>"
   },
   {
    "id": "p1-4",
@@ -115,7 +115,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>1. Gather Materials</b>",
-   "es": null
+   "es": "<b>1. Reúnan los materiales</b>"
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "You’ll need paper, pencil or pen and an envelope or small box to store ﬁnished work.",
-   "es": null
+   "es": "Necesitarán papel, lápiz o bolígrafo y un sobre o una cajita para guardar el trabajo terminado."
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>2. Talk First</b>",
-   "es": null
+   "es": "<b>2. Primero conversen</b>"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "It helps for children to clarify thoughts before writing. So, ask your child each question and let them share their ideas aloud.",
-   "es": null
+   "es": "A los niños les ayuda aclarar sus ideas antes de escribir. Hágale a su hijo cada pregunta y deje que comparta sus ideas en voz alta."
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>3. Writing Answers</b>",
-   "es": null
+   "es": "<b>3. Escriban las respuestas</b>"
   },
   {
    "id": "p1-9",
@@ -239,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "If writing is challenging for your child, you can be the writer. Just make sure your child is using their words to tell you what to write.",
-   "es": null
+   "es": "Si escribir es difícil para su hijo, usted puede escribir. Solo asegúrese de que su hijo use sus propias palabras para decirle qué escribir."
   },
   {
    "id": "p1-10",
@@ -261,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "You can also add a drawing from that year to go with their answers.",
-   "es": null
+   "es": "También pueden agregar un dibujo de ese año para acompañar sus respuestas."
   },
   {
    "id": "p1-11",
@@ -283,7 +283,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>4. Save and Store in a Safe Place</b>",
-   "es": null
+   "es": "<b>4. Guárdenlo en un lugar seguro</b>"
   },
   {
    "id": "p1-12",
@@ -312,7 +312,7 @@
    "color": 0,
    "align": "left",
    "en": "Tuck away the answers somewhere safe. Next year, you can take a look and see what was written and if anything has changed.",
-   "es": null
+   "es": "Guarden las respuestas en un lugar seguro. El próximo año pueden mirarlas y ver qué escribió y si algo ha cambiado."
   },
   {
    "id": "p1-13",
@@ -341,7 +341,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Prompts</u></b>",
-   "es": null
+   "es": "<b><u>Frases para completar</u></b>"
   },
   {
    "id": "p1-14",
@@ -363,7 +363,7 @@
    "color": 0,
    "align": "left",
    "en": "My favorite thing about (grade number) ______ grade was ________________.",
-   "es": null
+   "es": "Lo que más me gustó de ______ grado fue ________________."
   },
   {
    "id": "p1-15",
@@ -385,7 +385,7 @@
    "color": 0,
    "align": "left",
    "en": "My favorite book I read was ________________.",
-   "es": null
+   "es": "Mi libro favorito fue ________________."
   },
   {
    "id": "p1-16",
@@ -407,7 +407,7 @@
    "color": 0,
    "align": "left",
    "en": "The favorite thing to do with my family was________________.",
-   "es": null
+   "es": "Lo que más me gustó hacer con mi familia fue ________________."
   },
   {
    "id": "p2-1",
@@ -429,7 +429,7 @@
    "color": 0,
    "align": "left",
    "en": "My favorite game I played was ________________.",
-   "es": null
+   "es": "Mi juego favorito fue ________________."
   },
   {
    "id": "p2-2",
@@ -451,7 +451,7 @@
    "color": 0,
    "align": "left",
    "en": "The favorite toy I played with ________________.",
-   "es": null
+   "es": "Mi juguete favorito fue ________________."
   },
   {
    "id": "p2-3",
@@ -473,7 +473,7 @@
    "color": 0,
    "align": "left",
    "en": "My favorite foods were ________________.",
-   "es": null
+   "es": "Mis comidas favoritas fueron ________________."
   }
  ]
 }

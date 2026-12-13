@@ -21,7 +21,7 @@
    "color": 0,
    "align": "center",
    "en": "©SLAM 2025",
-   "es": null
+   "es": "©SLAM 2025"
   },
   {
    "id": "p1-2",
@@ -50,7 +50,7 @@
    "color": 0,
    "align": "center",
    "en": "<b><u>Reading Questions to Ask During a Read-Aloud Story</u></b>",
-   "es": null
+   "es": "<b><u>Preguntas para hacer durante la lectura de un cuento en voz alta</u></b>"
   },
   {
    "id": "p1-3",
@@ -79,7 +79,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>1. Factual Questions</u></b>",
-   "es": null
+   "es": "<b><u>1. Preguntas literales</u></b>"
   },
   {
    "id": "p1-4",
@@ -108,7 +108,7 @@
    "color": 0,
    "align": "left",
    "en": "These are questions that can be answered by reading the story. You can easily go back into the story and find the answers. Some people call these the W questions.",
-   "es": null
+   "es": "Son preguntas que se pueden responder leyendo el cuento. Es fácil volver al cuento y encontrar las respuestas. Algunas personas las llaman las preguntas de “qué, quién, dónde, cuándo, por qué”."
   },
   {
    "id": "p1-5",
@@ -137,7 +137,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Examples</u></b>",
-   "es": null
+   "es": "<b><u>Ejemplos</u></b>"
   },
   {
    "id": "p1-6",
@@ -159,7 +159,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Who</b> is the story about?",
-   "es": null
+   "es": "¿<b>De quién</b> trata el cuento?"
   },
   {
    "id": "p1-7",
@@ -188,7 +188,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>What</b> is happening in the beginning of the story? The middle of the story? The end of the story?",
-   "es": null
+   "es": "¿<b>Qué</b> pasa al principio del cuento? ¿En el medio? ¿Al final?"
   },
   {
    "id": "p1-8",
@@ -210,7 +210,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>What</b> happened to make the main character worried, happy or upset?",
-   "es": null
+   "es": "¿<b>Qué</b> pasó que hizo que el personaje principal se preocupara, se alegrara o se molestara?"
   },
   {
    "id": "p1-9",
@@ -239,7 +239,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Where</b> does the story take place or where is the setting of the story (a story may have more than one setting)",
-   "es": null
+   "es": "¿<b>Dónde</b> sucede el cuento o cuál es el escenario? (Un cuento puede tener más de un escenario)."
   },
   {
    "id": "p1-10",
@@ -261,7 +261,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>Why</b> is the main character worried, happy, or upset?",
-   "es": null
+   "es": "¿<b>Por qué</b> está preocupado, contento o molesto el personaje principal?"
   },
   {
    "id": "p1-11",
@@ -283,7 +283,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>When</b> did the main character decided to do something?",
-   "es": null
+   "es": "¿<b>Cuándo</b> decidió el personaje principal hacer algo?"
   },
   {
    "id": "p1-12",
@@ -305,7 +305,7 @@
    "color": 0,
    "align": "left",
    "en": "<b>How</b> did the main character feel when something unexpected happened in the story?",
-   "es": null
+   "es": "¿<b>Cómo</b> se sintió el personaje principal cuando pasó algo inesperado en el cuento?"
   },
   {
    "id": "p1-13",
@@ -334,7 +334,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>2. Inferential Questions</u></b>",
-   "es": null
+   "es": "<b><u>2. Preguntas de inferencia</u></b>"
   },
   {
    "id": "p1-14",
@@ -377,7 +377,7 @@
    "color": 0,
    "align": "left",
    "en": "These are questions that the reader must think about. The direct answer is not found in the story but based on having read the story the reader can respond to the question. These questions help your child use clues from the story, like what a character says, does, or feels to help them give an answer. They are valuable in helping strengthen your child’s thinking and comprehension skills.",
-   "es": null
+   "es": "Son preguntas sobre las que el lector tiene que pensar. La respuesta no aparece directamente en el cuento, pero, después de haberlo leído, el lector puede responderla. Estas preguntas ayudan a su hijo a usar pistas del cuento, como lo que un personaje dice, hace o siente, para dar una respuesta. Son muy valiosas para fortalecer el razonamiento y la comprensión de su hijo."
   },
   {
    "id": "p1-15",
@@ -406,7 +406,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Examples</u></b>",
-   "es": null
+   "es": "<b><u>Ejemplos</u></b>"
   },
   {
    "id": "p1-16",
@@ -428,7 +428,7 @@
    "color": 0,
    "align": "left",
    "en": "How can you tell the character was feeling scared (or excited, sat, etc.)?",
-   "es": null
+   "es": "¿Cómo sabes que el personaje tenía miedo (o estaba emocionado, triste, etc.)?"
   },
   {
    "id": "p1-17",
@@ -450,7 +450,7 @@
    "color": 0,
    "align": "left",
    "en": "Why do you think the character didn’t tell the truth?",
-   "es": null
+   "es": "¿Por qué crees que el personaje no dijo la verdad?"
   },
   {
    "id": "p1-18",
@@ -472,7 +472,7 @@
    "color": 0,
    "align": "left",
    "en": "Why do you think the character made that choice?",
-   "es": null
+   "es": "¿Por qué crees que el personaje tomó esa decisión?"
   },
   {
    "id": "p1-19",
@@ -494,7 +494,7 @@
    "color": 0,
    "align": "left",
    "en": "Why do you think the character changed their mind?",
-   "es": null
+   "es": "¿Por qué crees que el personaje cambió de opinión?"
   },
   {
    "id": "p1-20",
@@ -516,7 +516,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think the character was hoping would happen?",
-   "es": null
+   "es": "¿Qué crees que esperaba el personaje que pasara?"
   },
   {
    "id": "p1-21",
@@ -538,7 +538,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think the character meant when they said __________?",
-   "es": null
+   "es": "¿Qué crees que quiso decir el personaje cuando dijo __________?"
   },
   {
    "id": "p2-1",
@@ -560,7 +560,7 @@
    "color": 0,
    "align": "center",
    "en": "©SLAM 2025",
-   "es": null
+   "es": "©SLAM 2025"
   },
   {
    "id": "p2-2",
@@ -589,7 +589,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>3. Opinion Questions</u></b>",
-   "es": null
+   "es": "<b><u>3. Preguntas de opinión</u></b>"
   },
   {
    "id": "p2-3",
@@ -625,7 +625,7 @@
    "color": 0,
    "align": "left",
    "en": "This type of question lets your child share what they think or feel about the story. There is no right or wrong answer. They are powerful questions because they help your child practice expressing ideas and thinking more deeply about what they like or notice in a book.",
-   "es": null
+   "es": "Este tipo de pregunta permite que su hijo comparta lo que piensa o siente sobre el cuento. No hay respuestas correctas ni incorrectas. Son preguntas poderosas porque ayudan a su hijo a practicar cómo expresar sus ideas y a pensar con más profundidad en lo que le gusta o lo que nota en un libro."
   },
   {
    "id": "p2-4",
@@ -654,7 +654,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Examples</u></b>",
-   "es": null
+   "es": "<b><u>Ejemplos</u></b>"
   },
   {
    "id": "p2-5",
@@ -676,7 +676,7 @@
    "color": 0,
    "align": "left",
    "en": "What was your favorite part of the story? Why?",
-   "es": null
+   "es": "¿Cuál fue tu parte favorita del cuento? ¿Por qué?"
   },
   {
    "id": "p2-6",
@@ -698,7 +698,7 @@
    "color": 0,
    "align": "left",
    "en": "Which character did you like best? Why?",
-   "es": null
+   "es": "¿Qué personaje te gustó más? ¿Por qué?"
   },
   {
    "id": "p2-7",
@@ -720,7 +720,7 @@
    "color": 0,
    "align": "left",
    "en": "Would you want to be friends with the main character? Why or why not?",
-   "es": null
+   "es": "¿Te gustaría ser amigo del personaje principal? ¿Por qué sí o por qué no?"
   },
   {
    "id": "p2-8",
@@ -742,7 +742,7 @@
    "color": 0,
    "align": "left",
    "en": "Was there a part in the story that surprised you? Why or why not?",
-   "es": null
+   "es": "¿Hubo alguna parte del cuento que te sorprendió? ¿Por qué sí o por qué no?"
   },
   {
    "id": "p2-9",
@@ -764,7 +764,7 @@
    "color": 0,
    "align": "left",
    "en": "Do you think the character made a good decision? Why or why not?",
-   "es": null
+   "es": "¿Crees que el personaje tomó una buena decisión? ¿Por qué sí o por qué no?"
   },
   {
    "id": "p2-10",
@@ -786,7 +786,7 @@
    "color": 0,
    "align": "left",
    "en": "Did you like the ending of the story? Why or why not?",
-   "es": null
+   "es": "¿Te gustó el final del cuento? ¿Por qué sí o por qué no?"
   },
   {
    "id": "p2-11",
@@ -815,7 +815,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>4. Connection Questions - Text-to-Self</u></b>",
-   "es": null
+   "es": "<b><u>4. Preguntas de conexión: el texto y yo</u></b>"
   },
   {
    "id": "p2-12",
@@ -851,7 +851,7 @@
    "color": 0,
    "align": "left",
    "en": "Connection questions help your child link the story to their own life, another book or something they’ve seen or heard. They help make the story feel more real and personal, helping your child understand it in a deeper way.",
-   "es": null
+   "es": "Las preguntas de conexión ayudan a su hijo a relacionar el cuento con su propia vida, con otro libro o con algo que ha visto u oído. Hacen que el cuento se sienta más real y personal, y ayudan a su hijo a entenderlo con más profundidad."
   },
   {
    "id": "p2-13",
@@ -880,7 +880,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Examples</u></b>",
-   "es": null
+   "es": "<b><u>Ejemplos</u></b>"
   },
   {
    "id": "p2-14",
@@ -902,7 +902,7 @@
    "color": 0,
    "align": "left",
    "en": "Have you ever felt the way the character feels?",
-   "es": null
+   "es": "¿Alguna vez te has sentido como se siente el personaje?"
   },
   {
    "id": "p2-15",
@@ -924,7 +924,7 @@
    "color": 0,
    "align": "left",
    "en": "What would you do if you were the main character?",
-   "es": null
+   "es": "¿Qué harías si fueras el personaje principal?"
   },
   {
    "id": "p2-16",
@@ -946,7 +946,7 @@
    "color": 0,
    "align": "left",
    "en": "Does the setting remind you of a place you’ve been?",
-   "es": null
+   "es": "¿El escenario te recuerda algún lugar donde has estado?"
   },
   {
    "id": "p2-17",
@@ -968,7 +968,7 @@
    "color": 0,
    "align": "left",
    "en": "Would you like to visit the place where the story happens? Why or why not?",
-   "es": null
+   "es": "¿Te gustaría visitar el lugar donde sucede el cuento? ¿Por qué sí o por qué no?"
   },
   {
    "id": "p2-18",
@@ -990,7 +990,7 @@
    "color": 0,
    "align": "left",
    "en": "Would this story be different if it happened in your school or neighborhood?",
-   "es": null
+   "es": "¿Sería diferente este cuento si pasara en tu escuela o tu vecindario?"
   },
   {
    "id": "p2-19",
@@ -1019,7 +1019,7 @@
    "color": 0,
    "align": "left",
    "en": "Does the story remind you of another book or movie? How are they the same? How are they different?",
-   "es": null
+   "es": "¿El cuento te recuerda otro libro o película? ¿En qué se parecen? ¿En qué se diferencian?"
   },
   {
    "id": "p2-20",
@@ -1048,7 +1048,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>5. Prediction Questions</u></b>",
-   "es": null
+   "es": "<b><u>5. Preguntas de predicción</u></b>"
   },
   {
    "id": "p2-21",
@@ -1084,7 +1084,7 @@
    "color": 0,
    "align": "left",
    "en": "They encourage your child to think ahead and guess what might happen next in the story. This build curiosity and helps them learn to use clues from the pictures or text. Predicting keeps them actively think while they listen or read!",
-   "es": null
+   "es": "Animan a su hijo a pensar por adelantado y adivinar lo que podría pasar después en el cuento. Esto despierta la curiosidad y le ayuda a aprender a usar pistas de las ilustraciones o del texto. ¡Predecir lo mantiene pensando activamente mientras escucha o lee!"
   },
   {
    "id": "p2-22",
@@ -1113,7 +1113,7 @@
    "color": 0,
    "align": "left",
    "en": "<b><u>Examples</u></b>",
-   "es": null
+   "es": "<b><u>Ejemplos</u></b>"
   },
   {
    "id": "p2-23",
@@ -1135,7 +1135,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think will happen next?",
-   "es": null
+   "es": "¿Qué crees que pasará después?"
   },
   {
    "id": "p2-24",
@@ -1157,7 +1157,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think the character will do now?",
-   "es": null
+   "es": "¿Qué crees que hará ahora el personaje?"
   },
   {
    "id": "p2-25",
@@ -1179,7 +1179,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think the character will say when they find out what happened?",
-   "es": null
+   "es": "¿Qué crees que dirá el personaje cuando se entere de lo que pasó?"
   },
   {
    "id": "p2-26",
@@ -1201,7 +1201,7 @@
    "color": 0,
    "align": "left",
    "en": "How do you think they will solve the problem?",
-   "es": null
+   "es": "¿Cómo crees que resolverán el problema?"
   },
   {
    "id": "p2-27",
@@ -1223,7 +1223,7 @@
    "color": 0,
    "align": "left",
    "en": "What do you think will happen at the end of the story?",
-   "es": null
+   "es": "¿Qué crees que pasará al final del cuento?"
   },
   {
    "id": "p2-28",
@@ -1245,7 +1245,7 @@
    "color": 0,
    "align": "left",
    "en": "If the story kept going, what would happen tomorrow?",
-   "es": null
+   "es": "Si el cuento continuara, ¿qué pasaría mañana?"
   }
  ]
 }
