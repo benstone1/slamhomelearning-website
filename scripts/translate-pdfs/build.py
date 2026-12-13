@@ -217,6 +217,16 @@ def build(json_path):
     return dest, report
 
 
+MANIFEST = ROOT / "src" / "i18n" / "spanishPdfs.json"
+
+
+def write_manifest():
+    """List every Spanish PDF so the website links to it instead of the English one."""
+    names = sorted(str(p.relative_to(DEST)) for p in DEST.rglob("*.pdf"))
+    MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+    MANIFEST.write_text(json.dumps(names, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     files = sys.argv[1:] or sorted(str(p) for p in (HERE / "translations").rglob("*.json"))
     for f in files:
@@ -227,3 +237,4 @@ if __name__ == "__main__":
         print(dest.relative_to(ROOT))
         for line in report:
             print(line)
+    write_manifest()
