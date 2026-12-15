@@ -98,7 +98,8 @@ const episodes = [
     title: 'Exploring Overlooked Skills Needed for Learning',
     description: 'What do handwriting, sitting at a desk and navigating a busy lunchroom have in common? In this episode, I’m talking with Dr. Rebecca Schatz, a pediatric occupational therapist, about the important role visual motor skills and sensory processing play in a child’s school day and ways parents can help strengthen these skills at home.',
     titleEs: 'Habilidades para aprender que a menudo pasan desapercibidas',
-    descriptionEs: '¿Qué tienen en común escribir a mano, estar sentado en un pupitre y desenvolverse en un comedor escolar lleno de gente? En este episodio hablo con la Dra. Rebecca Schatz, terapeuta ocupacional pediátrica, sobre el importante papel que tienen las habilidades visomotoras y el procesamiento sensorial en el día escolar de un niño, y sobre maneras en que los padres pueden ayudar a fortalecer estas habilidades en casa.'
+    descriptionEs: '¿Qué tienen en común escribir a mano, estar sentado en un pupitre y desenvolverse en un comedor escolar lleno de gente? En este episodio hablo con la Dra. Rebecca Schatz, terapeuta ocupacional pediátrica, sobre el importante papel que tienen las habilidades visomotoras y el procesamiento sensorial en el día escolar de un niño, y sobre maneras en que los padres pueden ayudar a fortalecer estas habilidades en casa.',
+    youtubeUrl: 'https://www.youtube.com/watch?v=OZuWY1CH8l4'
   }
 ];
 
