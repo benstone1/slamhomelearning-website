@@ -1,0 +1,137 @@
+{
+ "source": "reading/Alphabet Book - Sample Letter Page.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     180.0738067626953,
+     42.29258728027344,
+     364.5787048339844,
+     82.70858764648438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 32.0,
+   "color": 0,
+   "align": "left",
+   "en": "Sample Page",
+   "es": "Página de ejemplo"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     290.5249938964844,
+     759.5887451171875,
+     338.2229919433594,
+     767.5887451171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2024",
+   "es": "©SLAM 2024"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     53.93918991088867,
+     720.1460571289062,
+     554.2871704101562,
+     741.6170043945312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 17.0,
+   "color": 275455,
+   "align": "left",
+   "en": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz",
+   "es": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     59.21175003051758,
+     495.7381896972656,
+     490.9678955078125,
+     548.7841796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">A</span> is for apple, ant, and alligator.",
+   "es": "<span style=\"font-size:42px\">A</span> de apple, ant y alligator."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     290.5249938964844,
+     759.5887451171875,
+     338.2229919433594,
+     767.5887451171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2024",
+   "es": "©SLAM 2024"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     54.0,
+     720.0020141601562,
+     554.3479614257812,
+     741.4729614257812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 17.0,
+   "color": 275455,
+   "align": "left",
+   "en": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz",
+   "es": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz"
+  }
+ ]
+}

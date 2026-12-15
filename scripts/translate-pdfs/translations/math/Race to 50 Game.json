@@ -1,0 +1,1545 @@
+{
+ "source": "math/Race to 50 Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     249.6885528564453,
+     132.82801818847656,
+     365.3114318847656,
+     146.1120147705078
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     249.6,
+     144.72,
+     362.4,
+     145.92
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Race to 50 Dice Game</u></b>",
+   "es": "<b><u>Carrera al 50 con dados</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     174.3480224609375,
+     124.31251525878906,
+     187.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     186.24,
+     121.2,
+     187.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     188.02801513671875,
+     534.998291015625,
+     201.31201171875
+    ],
+    [
+     72.0,
+     201.94801330566406,
+     271.330078125,
+     215.2320098876953
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "To practice addition and strategic decision-making while trying to be the first player to reach 50 points without losing it all by rolling a 1.",
+   "es": "Practicar la suma y la toma de decisiones estratégicas mientras intentan ser el primer jugador en llegar a 50 puntos sin perderlo todo al sacar un 1."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     229.5480194091797,
+     165.89060974121094,
+     242.83201599121094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     241.44,
+     162.96,
+     242.64
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     243.22801208496094,
+     106.65235137939453,
+     256.51202392578125
+    ],
+    [
+     72.0,
+     257.1480407714844,
+     362.8946533203125,
+     270.4320373535156
+    ],
+    [
+     72.0,
+     270.8280334472656,
+     104.994140625,
+     284.1120300292969
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2 Dice Race to 50 Scoresheet or paper to record each round’s totals Pencil",
+   "es": "2 dados<br>Hoja de puntos de Carrera al 50 o papel para anotar los totales de cada ronda<br>Lápiz"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     298.42803955078125,
+     127.43553161621094,
+     311.7120361328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     310.32,
+     124.32,
+     311.52
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     312.3480224609375,
+     456.0057678222656,
+     325.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Each player rolls both dice once. The player with the highest total goes first.",
+   "es": "1. Cada jugador lanza los dos dados una vez. Empieza el jugador con el total más alto."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     339.9480285644531,
+     345.9434509277344,
+     353.2320251464844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Player 1 rolls both dice as many times as they choose.",
+   "es": "2. El jugador 1 lanza los dos dados tantas veces como quiera."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     354.5880432128906,
+     530.8246459960938,
+     367.8720397949219
+    ],
+    [
+     108.0,
+     368.2680358886719,
+     321.9141540527344,
+     381.5520324707031
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "After each roll, they add the sum of the dice to their round total (they can use a piece of paper or draw a picture to help get the total)",
+   "es": "Después de cada tirada, suma los dados a su total de la ronda (puede usar una hoja de papel o hacer un dibujo para calcular el total)."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     383.1480407714844,
+     382.91015625,
+     396.4320373535156
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The player can stop at any time to keep their round total.",
+   "es": "El jugador puede detenerse en cualquier momento para quedarse con su total de la ronda."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     397.78802490234375,
+     382.4589538574219,
+     411.072021484375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If a 1 appears on either die, the turn is over immediately.",
+   "es": "Si sale un 1 en cualquiera de los dados, el turno termina de inmediato."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     412.4280090332031,
+     527.8946533203125,
+     425.7120056152344
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The player scores 0 points for that round and does not add anything to their total score.",
+   "es": "El jugador obtiene 0 puntos en esa ronda y no suma nada a su puntaje total."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     440.02801513671875,
+     404.8946533203125,
+     453.31201171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Player 1adds the total score for each round to their previous score.",
+   "es": "3. El jugador 1 suma el total de cada ronda a su puntaje anterior."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     467.6280212402344,
+     365.0390319824219,
+     480.9120178222656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. The next player takes their turn, following the same steps.",
+   "es": "4. El siguiente jugador juega su turno siguiendo los mismos pasos."
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     495.22802734375,
+     515.3320922851562,
+     508.51202392578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Continue playing until one player reaches 50 or more points. That player wins the game!",
+   "es": "5. Sigan jugando hasta que un jugador llegue a 50 puntos o más. ¡Ese jugador gana!"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     522.8280029296875,
+     161.337890625,
+     536.1119995117188
+    ],
+    [
+     72.0,
+     536.5079956054688,
+     107.66016387939453,
+     549.7919921875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     534.72,
+     158.4,
+     535.92
+    ],
+    [
+     72.0,
+     548.4,
+     104.64,
+     549.6
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game Variations</u></b> <b><u>Easier</u></b>",
+   "es": "<b><u>Variantes del juego</u></b><br><b><u>Más fácil</u></b>"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     550.427978515625,
+     191.654296875,
+     563.7119750976562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Play to 30 instead of 50.",
+   "es": "Jueguen hasta 30 en lugar de 50."
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     578.0279541015625,
+     126.333984375,
+     591.3119506835938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     589.92,
+     123.36,
+     591.12
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge</u></b>",
+   "es": "<b><u>Desafío</u></b>"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     591.7080078125,
+     205.658203125,
+     604.9920043945312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Play to 100 or more points.",
+   "es": "Jueguen hasta 100 puntos o más."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     283.67999267578125,
+     716.6004028320312,
+     329.9066162109375,
+     726.79345703125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 7.92,
+   "color": 0,
+   "align": "center",
+   "en": "ãSLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     206.88134765625,
+     72.13801574707031,
+     408.7725524902344,
+     94.11601257324219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 18.0,
+   "color": 12392084,
+   "align": "center",
+   "en": "RACE to 50 SCORESHEET",
+   "es": "HOJA DE PUNTOS DE CARRERA AL 50"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     163.6920166015625,
+     542.40087890625,
+     178.34402465820312
+    ],
+    [
+     72.0,
+     178.33201599121094,
+     108.05123901367188,
+     192.98402404785156
+    ],
+    [
+     72.0,
+     192.97201538085938,
+     115.86177062988281,
+     207.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     204.72,
+     113.52,
+     204.96
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Record your score at the end of each turn. The first player to score 50 or more wins the</b> <b>game!</b> <b><u>Game 1</u></b>",
+   "es": "<b>Anota tu puntaje al final de cada turno. ¡El primer jugador en llegar a 50 o más gana el juego!</b><br><b><u>Juego 1</u></b>"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     364.81201171875,
+     115.86177062988281,
+     379.4640197753906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     376.56,
+     113.52,
+     376.8
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 2</u></b>",
+   "es": "<b><u>Juego 2</u></b>"
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     547.4519653320312,
+     115.86177062988281,
+     562.1039428710938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     559.2,
+     113.52,
+     559.44
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game 3</u></b>",
+   "es": "<b><u>Juego 3</u></b>"
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     78.69114685058594,
+     214.33201599121094,
+     115.0655517578125,
+     228.98402404785156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     125.25122833251953,
+     214.33201599121094,
+     161.6256103515625,
+     228.98402404785156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     171.7861328125,
+     214.33201599121094,
+     208.1605224609375,
+     228.98402404785156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     217.43995666503906,
+     214.33201599121094,
+     253.81434631347656,
+     228.98402404785156
+    ],
+    [
+     217.43995666503906,
+     228.97201538085938,
+     226.2860870361328,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 4",
+   "es": "Ronda 4"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     264.0,
+     214.33201599121094,
+     300.3744201660156,
+     228.98402404785156
+    ],
+    [
+     264.0,
+     228.97201538085938,
+     272.8461608886719,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 5",
+   "es": "Ronda 5"
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     310.55999755859375,
+     214.33201599121094,
+     346.9344177246094,
+     228.98402404785156
+    ],
+    [
+     310.55999755859375,
+     228.97201538085938,
+     319.4061584472656,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 6",
+   "es": "Ronda 6"
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     357.1199951171875,
+     214.33201599121094,
+     393.4944152832031,
+     228.98402404785156
+    ],
+    [
+     357.1199951171875,
+     228.97201538085938,
+     365.9661560058594,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 7",
+   "es": "Ronda 7"
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     403.67999267578125,
+     214.33201599121094,
+     440.0544128417969,
+     228.98402404785156
+    ],
+    [
+     403.67999267578125,
+     228.97201538085938,
+     412.5261535644531,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 8",
+   "es": "Ronda 8"
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     450.239990234375,
+     214.33201599121094,
+     486.6144104003906,
+     228.98402404785156
+    ],
+    [
+     450.239990234375,
+     228.97201538085938,
+     459.0861511230469,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 9",
+   "es": "Ronda 9"
+  },
+  {
+   "id": "p2-15",
+   "page": 2,
+   "lines": [
+    [
+     496.79998779296875,
+     214.33201599121094,
+     533.1743774414062,
+     228.98402404785156
+    ],
+    [
+     496.79998779296875,
+     228.97201538085938,
+     512.0562744140625,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 10",
+   "es": "Ronda 10"
+  },
+  {
+   "id": "p2-16",
+   "page": 2,
+   "lines": [
+    [
+     543.3599853515625,
+     214.33201599121094,
+     579.1380615234375,
+     228.98402404785156
+    ],
+    [
+     543.3599853515625,
+     228.97201538085938,
+     583.6300659179688,
+     243.6240234375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "TOTAL SCORE",
+   "es": "PUNTAJE TOTAL"
+  },
+  {
+   "id": "p2-17",
+   "page": 2,
+   "lines": [
+    [
+     78.69114685058594,
+     396.97198486328125,
+     115.0655517578125,
+     411.6239929199219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-18",
+   "page": 2,
+   "lines": [
+    [
+     125.25122833251953,
+     396.97198486328125,
+     161.6256103515625,
+     411.6239929199219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-19",
+   "page": 2,
+   "lines": [
+    [
+     171.7861328125,
+     396.97198486328125,
+     208.1605224609375,
+     411.6239929199219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-20",
+   "page": 2,
+   "lines": [
+    [
+     217.43995666503906,
+     396.97198486328125,
+     253.81434631347656,
+     411.6239929199219
+    ],
+    [
+     217.43995666503906,
+     411.61199951171875,
+     226.2860870361328,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 4",
+   "es": "Ronda 4"
+  },
+  {
+   "id": "p2-21",
+   "page": 2,
+   "lines": [
+    [
+     264.0,
+     396.97198486328125,
+     300.3744201660156,
+     411.6239929199219
+    ],
+    [
+     264.0,
+     411.61199951171875,
+     272.8461608886719,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 5",
+   "es": "Ronda 5"
+  },
+  {
+   "id": "p2-22",
+   "page": 2,
+   "lines": [
+    [
+     310.55999755859375,
+     396.97198486328125,
+     346.9344177246094,
+     411.6239929199219
+    ],
+    [
+     310.55999755859375,
+     411.61199951171875,
+     319.4061584472656,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 6",
+   "es": "Ronda 6"
+  },
+  {
+   "id": "p2-23",
+   "page": 2,
+   "lines": [
+    [
+     357.1199951171875,
+     396.97198486328125,
+     393.4944152832031,
+     411.6239929199219
+    ],
+    [
+     357.1199951171875,
+     411.61199951171875,
+     365.9661560058594,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 7",
+   "es": "Ronda 7"
+  },
+  {
+   "id": "p2-24",
+   "page": 2,
+   "lines": [
+    [
+     403.67999267578125,
+     396.97198486328125,
+     440.0544128417969,
+     411.6239929199219
+    ],
+    [
+     403.67999267578125,
+     411.61199951171875,
+     412.5261535644531,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 8",
+   "es": "Ronda 8"
+  },
+  {
+   "id": "p2-25",
+   "page": 2,
+   "lines": [
+    [
+     450.239990234375,
+     396.97198486328125,
+     486.6144104003906,
+     411.6239929199219
+    ],
+    [
+     450.239990234375,
+     411.61199951171875,
+     459.0861511230469,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 9",
+   "es": "Ronda 9"
+  },
+  {
+   "id": "p2-26",
+   "page": 2,
+   "lines": [
+    [
+     496.79998779296875,
+     396.97198486328125,
+     533.1743774414062,
+     411.6239929199219
+    ],
+    [
+     496.79998779296875,
+     411.61199951171875,
+     512.0562744140625,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 10",
+   "es": "Ronda 10"
+  },
+  {
+   "id": "p2-27",
+   "page": 2,
+   "lines": [
+    [
+     543.3599853515625,
+     396.97198486328125,
+     579.1380615234375,
+     411.6239929199219
+    ],
+    [
+     543.3599853515625,
+     411.61199951171875,
+     583.6300659179688,
+     426.2640075683594
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "TOTAL SCORE",
+   "es": "PUNTAJE TOTAL"
+  },
+  {
+   "id": "p2-28",
+   "page": 2,
+   "lines": [
+    [
+     78.69114685058594,
+     573.6119995117188,
+     115.0655517578125,
+     588.2639770507812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-29",
+   "page": 2,
+   "lines": [
+    [
+     125.25122833251953,
+     573.6119995117188,
+     161.6256103515625,
+     588.2639770507812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-30",
+   "page": 2,
+   "lines": [
+    [
+     171.7861328125,
+     573.6119995117188,
+     208.1605224609375,
+     588.2639770507812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round",
+   "es": "Ronda"
+  },
+  {
+   "id": "p2-31",
+   "page": 2,
+   "lines": [
+    [
+     217.43995666503906,
+     573.6119995117188,
+     253.81434631347656,
+     588.2639770507812
+    ],
+    [
+     217.43995666503906,
+     588.4920043945312,
+     226.2860870361328,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 4",
+   "es": "Ronda 4"
+  },
+  {
+   "id": "p2-32",
+   "page": 2,
+   "lines": [
+    [
+     264.0,
+     573.6119995117188,
+     300.3744201660156,
+     588.2639770507812
+    ],
+    [
+     264.0,
+     588.4920043945312,
+     272.8461608886719,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 5",
+   "es": "Ronda 5"
+  },
+  {
+   "id": "p2-33",
+   "page": 2,
+   "lines": [
+    [
+     310.55999755859375,
+     573.6119995117188,
+     346.9344177246094,
+     588.2639770507812
+    ],
+    [
+     310.55999755859375,
+     588.4920043945312,
+     319.4061584472656,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 6",
+   "es": "Ronda 6"
+  },
+  {
+   "id": "p2-34",
+   "page": 2,
+   "lines": [
+    [
+     357.1199951171875,
+     573.6119995117188,
+     393.4944152832031,
+     588.2639770507812
+    ],
+    [
+     357.1199951171875,
+     588.4920043945312,
+     365.9661560058594,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 7",
+   "es": "Ronda 7"
+  },
+  {
+   "id": "p2-35",
+   "page": 2,
+   "lines": [
+    [
+     403.67999267578125,
+     573.6119995117188,
+     440.0544128417969,
+     588.2639770507812
+    ],
+    [
+     403.67999267578125,
+     588.4920043945312,
+     412.5261535644531,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 8",
+   "es": "Ronda 8"
+  },
+  {
+   "id": "p2-36",
+   "page": 2,
+   "lines": [
+    [
+     450.239990234375,
+     573.6119995117188,
+     486.6144104003906,
+     588.2639770507812
+    ],
+    [
+     450.239990234375,
+     588.4920043945312,
+     459.0861511230469,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 9",
+   "es": "Ronda 9"
+  },
+  {
+   "id": "p2-37",
+   "page": 2,
+   "lines": [
+    [
+     496.79998779296875,
+     573.6119995117188,
+     533.1743774414062,
+     588.2639770507812
+    ],
+    [
+     496.79998779296875,
+     588.4920043945312,
+     512.0562744140625,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Round 10",
+   "es": "Ronda 10"
+  },
+  {
+   "id": "p2-38",
+   "page": 2,
+   "lines": [
+    [
+     543.3599853515625,
+     573.6119995117188,
+     579.1380615234375,
+     588.2639770507812
+    ],
+    [
+     543.3599853515625,
+     588.4920043945312,
+     583.6300659179688,
+     603.1439819335938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "TOTAL SCORE",
+   "es": "PUNTAJE TOTAL"
+  }
+ ]
+}

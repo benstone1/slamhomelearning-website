@@ -1,0 +1,717 @@
+{
+ "source": "math/Wild Jacks Card Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     275.236083984375,
+     119.25265502929688,
+     340.00390625,
+     133.59938049316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     275.28,
+     132.24,
+     336.72,
+     133.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Wild Jacks</u></b>",
+   "es": "<b><u>Jotas comodín</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     256.0526428222656,
+     128.661865234375,
+     270.39935302734375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     269.04,
+     125.52,
+     270.24
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     270.8280334472656,
+     517.5447387695312,
+     284.1120300292969
+    ],
+    [
+     72.0,
+     284.7480163574219,
+     536.18994140625,
+     298.0320129394531
+    ],
+    [
+     72.0,
+     298.42803955078125,
+     134.98243713378906,
+     311.7120361328125
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "To practice addition and subtraction while building flexible number sense. Players use their cards to make a <i>target number</i> in as many ways as possible. Jacks are “wild” and can be used as any number.",
+   "es": "Practicar la suma y la resta mientras se desarrolla un sentido numérico flexible. Los jugadores usan sus cartas para formar un <i>número meta</i> de tantas maneras como puedan. Las jotas son “comodines” y pueden valer cualquier número."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     326.13262939453125,
+     173.70484924316406,
+     340.4793395996094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     339.12,
+     170.4,
+     340.32
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     340.90802001953125,
+     203.953125,
+     354.1920166015625
+    ],
+    [
+     72.0,
+     354.8280334472656,
+     449.2089538574219,
+     368.1120300292969
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "One deck of playing cards Paper and pencil for keeping score and drawing pictures to figure out the total",
+   "es": "Una baraja de cartas<br>Papel y lápiz para anotar los puntos y hacer dibujos para calcular el total"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     382.53265380859375,
+     132.045166015625,
+     396.8793640136719
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     395.52,
+     128.88,
+     396.72
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     397.3080139160156,
+     506.3203125,
+     410.5920104980469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Remove all the Kings and Queens from the deck of cards. Shuffle the remaining cards.",
+   "es": "1. Quiten todos los reyes y las reinas de la baraja. Barajen las cartas restantes."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     424.90802001953125,
+     525.1557006835938,
+     438.1920166015625
+    ],
+    [
+     72.0,
+     438.8280334472656,
+     182.302734375,
+     452.1120300292969
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Each player gets five cards. Place the rest of the cards face down in a pile – they’ll be used again in later rounds.",
+   "es": "2. Cada jugador recibe cinco cartas. Pongan el resto de las cartas boca abajo en una pila; se usarán en las siguientes rondas."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     466.42803955078125,
+     531.2835083007812,
+     479.7120361328125
+    ],
+    [
+     72.0,
+     480.1080322265625,
+     281.3848876953125,
+     493.39202880859375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Create the target number by having one player turn over two cards from the deck and adding them together to make the target number.",
+   "es": "3. Para crear el número meta, un jugador voltea dos cartas de la baraja y las suma."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     494.988037109375,
+     395.349609375,
+     508.27203369140625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Example: If the cards are 7 and 10, the target number is 17.",
+   "es": "Ejemplo: si las cartas son 7 y 10, el número meta es 17."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     522.3480224609375,
+     534.6201782226562,
+     535.6320190429688
+    ],
+    [
+     72.0,
+     536.2680053710938,
+     226.294921875,
+     549.552001953125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Each player takes a turn trying to make the target number using any combination of their five cards by adding or subtracting.",
+   "es": "4. Cada jugador, en su turno, intenta formar el número meta con cualquier combinación de sus cinco cartas, sumando o restando."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     550.907958984375,
+     328.24798583984375,
+     564.1919555664062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Jacks are wild and can represent any number.",
+   "es": "Las jotas son comodines y pueden valer cualquier número."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     565.5479736328125,
+     316.6288757324219,
+     578.8319702148438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Example: Cards in Hand – 1, 7, 8, 10, Jack",
+   "es": "Ejemplo: cartas en la mano: 1, 7, 8, 10, J"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     144.0,
+     593.14794921875,
+     306.9609680175781,
+     606.4319458007812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1 + 10 + J (J stands in for 6) = 17",
+   "es": "1 + 10 + J (la J vale 6) = 17"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     635.3880004882812,
+     515.4371948242188,
+     648.6719970703125
+    ],
+    [
+     108.0,
+     649.0679931640625,
+     160.31251525878906,
+     662.3519897460938
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If a player can make the target number, they keep the cards used and place them in a score pile.",
+   "es": "Si un jugador logra formar el número meta, se queda con las cartas que usó y las pone en su pila de puntos."
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     663.947998046875,
+     478.82232666015625,
+     677.2319946289062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If a player cannot make the target number, they keep no cards for that round.",
+   "es": "Si un jugador no logra formar el número meta, no se queda con ninguna carta en esa ronda."
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     691.3079833984375,
+     433.2012023925781,
+     704.5919799804688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. After their turn, each player places any unused cards into a discard pile.",
+   "es": "5. Después de su turno, cada jugador pone las cartas que no usó en una pila de descarte."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.34801483154297,
+     236.625,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Each player now has two piles:",
+   "es": "6. Ahora cada jugador tiene dos pilas:"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     86.9880142211914,
+     345.3691101074219,
+     100.27201843261719
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A score pile (cards used to make target numbers)",
+   "es": "Una pila de puntos (cartas usadas para formar números meta)"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     101.8680191040039,
+     320.3848876953125,
+     115.15202331542969
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A discard pile (cards that they couldn’t use)",
+   "es": "Una pila de descarte (cartas que no pudo usar)"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     129.468017578125,
+     541.818359375,
+     142.75201416015625
+    ],
+    [
+     72.0,
+     145.5480194091797,
+     199.74609375,
+     158.83201599121094
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. Start a new round. Each player takes five new cards from the deck and repeats the steps above with a new target number.",
+   "es": "7. Empiecen una nueva ronda. Cada jugador toma cinco cartas nuevas de la baraja y repite los pasos anteriores con un nuevo número meta."
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     169.5480194091797,
+     537.8477783203125,
+     182.83201599121094
+    ],
+    [
+     72.0,
+     185.3880157470703,
+     433.669921875,
+     198.67201232910156
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "8. After 3-5 rounds have been completed, players count only the cards in their score pile (not the cards in their discard pile). The player with the most cards wins the game!",
+   "es": "8. Después de 3 a 5 rondas, los jugadores cuentan solo las cartas de su pila de puntos (no las de la pila de descarte). ¡Gana el jugador con más cartas!"
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     209.25265502929688,
+     168.772705078125,
+     223.59938049316406
+    ],
+    [
+     72.0,
+     224.37265014648438,
+     113.63697052001953,
+     238.71937561035156
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     222.24,
+     165.6,
+     223.44
+    ],
+    [
+     72.0,
+     237.36,
+     107.04,
+     238.56
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Game Variations</u></b> <b><u>Easier</u></b>",
+   "es": "<b><u>Variantes del juego</u></b><br><b><u>Más fácil</u></b>"
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     240.10801696777344,
+     315.5743103027344,
+     253.3920135498047
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Use fewer cards per player (4 instead of 5)",
+   "es": "Usen menos cartas por jugador (4 en lugar de 5)"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     254.7480010986328,
+     279.6446533203125,
+     268.0320129394531
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Allow players to only use addition.",
+   "es": "Permitan que los jugadores solo sumen."
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     282.212646484375,
+     130.851806640625,
+     296.5593566894531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     295.2,
+     127.68,
+     296.4
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge</u></b>",
+   "es": "<b><u>Desafío</u></b>"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     298.1880187988281,
+     446.7832946777344,
+     311.4720153808594
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Make larger target numbers by turning over three cards instead of two",
+   "es": "Formen números meta más grandes volteando tres cartas en lugar de dos"
+  }
+ ]
+}

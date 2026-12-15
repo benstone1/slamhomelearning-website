@@ -1,0 +1,304 @@
+{
+ "source": "math/I Spy Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     292.99798583984375,
+     137.53201293945312,
+     321.4380187988281,
+     152.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     293.04,
+     149.28,
+     318.96,
+     149.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>I Spy</u></b>",
+   "es": "<b><u>Veo, veo</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     258.73199462890625,
+     518.8929443359375,
+     273.3840026855469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This is a great game that can be played in your home, outdoors or even waiting in a line!",
+   "es": "¡Este es un juego genial para jugar en casa, al aire libre o incluso mientras esperan en una fila!"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     298.572021484375,
+     131.18991088867188,
+     313.2240295410156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     310.32,
+     128.64,
+     310.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     313.2120056152344,
+     502.76422119140625,
+     327.864013671875
+    ],
+    [
+     72.0,
+     327.85198974609375,
+     157.6156768798828,
+     342.5039978027344
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Player 1 looks around the room and chooses a color of an object that all the other players can see.",
+   "es": "1. El jugador 1 mira alrededor del cuarto y elige el color de un objeto que todos los demás jugadores puedan ver."
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     357.13201904296875,
+     537.8411254882812,
+     371.7840270996094
+    ],
+    [
+     72.0,
+     371.7720031738281,
+     460.21728515625,
+     386.42401123046875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Once the player has picked their object, they say, “I spy with my little eye something that is (color of the object).” Examples could be a banana, a shoe, or a trashcan.",
+   "es": "2. Cuando el jugador haya escogido su objeto, dice: “Veo, veo una cosita de color (color del objeto)”. Por ejemplo, podría ser un plátano, un zapato o un bote de basura."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     401.052001953125,
+     396.03961181640625,
+     415.7040100097656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Other players take turns guessing objects that are that color.",
+   "es": "3. Los demás jugadores se turnan para adivinar objetos de ese color."
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     430.3320007324219,
+     381.8128967285156,
+     444.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. The player who guesses the object correctly is the winner.",
+   "es": "4. El jugador que adivine el objeto correcto gana."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     459.61199951171875,
+     283.4222412109375,
+     474.2640075683594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Choose a diLerent player to get a turn.",
+   "es": "5. Elijan a otro jugador para que tenga su turno."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     503.53204345703125,
+     129.44381713867188,
+     518.1840209960938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     515.28,
+     126.96,
+     515.52
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Variations</u></b>",
+   "es": "<b><u>Variaciones</u></b>"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     518.8920288085938,
+     346.45751953125,
+     533.5440063476562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I spy something that begins with the /b/ sound",
+   "es": "Veo, veo algo que empieza con el sonido /b/"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     534.2520141601562,
+     298.1234436035156,
+     548.9039916992188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I spy something that rhymes with tug",
+   "es": "Veo, veo algo que rima con “mesa”"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     549.8519897460938,
+     394.27008056640625,
+     564.5039672851562
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "I spy something that is shaped like a circle (math focus)",
+   "es": "Veo, veo algo que tiene forma de círculo (enfoque matemático)"
+  }
+ ]
+}

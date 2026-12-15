@@ -1,0 +1,557 @@
+{
+ "source": "math/Dominoes Parking Lot Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     252.0,
+     36.00050735473633,
+     542.4520874023438,
+     62.00050735473633
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 26.0,
+   "color": 21651,
+   "align": "center",
+   "en": "Dominoes Parking Game",
+   "es": "Estacionamiento de dominós"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.43177795410156,
+     205.814208984375,
+     81.88378143310547,
+     222.814208984375
+    ],
+    [
+     60.62392044067383,
+     231.21420288085938,
+     93.69164276123047,
+     248.21420288085938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "0 zero",
+   "es": "0<br>cero"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     330.401611328125,
+     571.27880859375,
+     382.4942932128906,
+     581.2417602539062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 9.0,
+   "color": 0,
+   "align": "left",
+   "en": "©SLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     49.71934127807617,
+     68.43743133544922,
+     108.39920043945312,
+     80.43743133544922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     49.72,
+     78.59,
+     108.4,
+     78.59
+    ]
+   ],
+   "font": "Helvetica-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     49.71934127807617,
+     88.83739471435547,
+     281.17840576171875,
+     100.83739471435547
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Mix up the dominoes and turn them over.",
+   "es": "1. Revuelvan las fichas de dominó y pónganlas boca abajo."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     49.71934127807617,
+     109.23738861083984,
+     728.1080932617188,
+     121.23738861083984
+    ],
+    [
+     49.71934127807617,
+     123.63741302490234,
+     486.6607971191406,
+     135.6374053955078
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Take turns turning over a domino, adding the dots to find the total. For example, if your domino shows 2 dots and 5 dots, that makes 7. Find the number 7 on the gameboard and place the domino in that spot.",
+   "es": "2. Túrnense para voltear una ficha y sumar los puntos para encontrar el total. Por ejemplo, si la ficha tiene 2 puntos y 5 puntos, eso suma 7. Busquen el número 7 en el tablero y coloquen la ficha en ese lugar."
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     49.71934127807617,
+     144.0373992919922,
+     574.7155151367188,
+     156.0373992919922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. If you find another domino that also adds up to 7, such as 4 and 3, stack it on top of the first one.",
+   "es": "3. Si encuentran otra ficha que también sume 7, como 4 y 3, pónganla encima de la primera."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     49.71934127807617,
+     164.43739318847656,
+     704.1041870117188,
+     176.43739318847656
+    ],
+    [
+     49.71934127807617,
+     178.83738708496094,
+     462.6159973144531,
+     190.83738708496094
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. When you are done, look over the game board together and talk about what you see. For example, which numbers have more than one domino? Why do you think that is? Did anything surprise you?",
+   "es": "4. Al terminar, observen juntos el tablero y conversen sobre lo que ven. Por ejemplo, ¿qué números tienen más de una ficha? ¿Por qué creen que pasa eso? ¿Les sorprendió algo?"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     180.43179321289062,
+     205.81430053710938,
+     189.8837890625,
+     222.81430053710938
+    ],
+    [
+     170.97720336914062,
+     231.21429443359375,
+     199.33839416503906,
+     248.21429443359375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "1 one",
+   "es": "1<br>uno"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     720.4318237304688,
+     205.81430053710938,
+     729.8838500976562,
+     222.81430053710938
+    ],
+    [
+     714.7706909179688,
+     231.21429443359375,
+     735.5474853515625,
+     248.21429443359375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "6 six",
+   "es": "6<br>seis"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     288.4317932128906,
+     205.81430053710938,
+     297.8837890625,
+     222.81430053710938
+    ],
+    [
+     279.9317932128906,
+     231.21429443359375,
+     306.3837890625,
+     248.21429443359375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "2 two",
+   "es": "2<br>dos"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     396.3230895996094,
+     205.80670166015625,
+     405.77508544921875,
+     222.80670166015625
+    ],
+    [
+     381.6763916015625,
+     231.20669555664062,
+     420.4217834472656,
+     248.20669555664062
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "3 three",
+   "es": "3<br>tres"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     504.4317932128906,
+     205.81430053710938,
+     513.8837890625,
+     222.81430053710938
+    ],
+    [
+     494.51239013671875,
+     231.21429443359375,
+     523.8057250976562,
+     248.21429443359375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "4 four",
+   "es": "4<br>cuatro"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     612.4318237304688,
+     205.81430053710938,
+     621.8838500976562,
+     222.81430053710938
+    ],
+    [
+     603.9318237304688,
+     231.21429443359375,
+     630.3838500976562,
+     248.21429443359375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "5 five",
+   "es": "5<br>cinco"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     71.72398376464844,
+     389.79229736328125,
+     81.17598724365234,
+     406.79229736328125
+    ],
+    [
+     53.76939010620117,
+     415.1922912597656,
+     99.13057708740234,
+     432.1922912597656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "7 seven",
+   "es": "7<br>siete"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     179.7239990234375,
+     389.79229736328125,
+     189.17599487304688,
+     406.79229736328125
+    ],
+    [
+     166.01939392089844,
+     415.1922912597656,
+     202.88600158691406,
+     432.1922912597656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "8 eight",
+   "es": "8<br>ocho"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     287.7239990234375,
+     389.79229736328125,
+     297.1759948730469,
+     406.79229736328125
+    ],
+    [
+     276.3810119628906,
+     415.1922912597656,
+     308.51898193359375,
+     432.1922912597656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "9 nine",
+   "es": "9<br>nueve"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     390.9967041015625,
+     389.79229736328125,
+     409.9032897949219,
+     406.79229736328125
+    ],
+    [
+     388.6351013183594,
+     415.1922912597656,
+     412.264892578125,
+     432.1922912597656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "left",
+   "en": "10 ten",
+   "es": "10<br>diez"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     498.9967041015625,
+     389.79229736328125,
+     517.9033203125,
+     406.79229736328125
+    ],
+    [
+     483.4036865234375,
+     415.1922912597656,
+     533.496337890625,
+     432.1922912597656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "11 eleven",
+   "es": "11<br>once"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     606.9967041015625,
+     389.79229736328125,
+     625.9033203125,
+     406.79229736328125
+    ],
+    [
+     592.3582763671875,
+     415.1922912597656,
+     640.541748046875,
+     432.1922912597656
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 17.0,
+   "color": 0,
+   "align": "center",
+   "en": "12 twelve",
+   "es": "12<br>doce"
+  }
+ ]
+}

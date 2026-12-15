@@ -1,0 +1,427 @@
+{
+ "source": "math/Second Grade Board Game Suggestions.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     208.0048828125,
+     141.4305877685547,
+     406.6260070800781,
+     157.25474548339844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     208.08,
+     154.32,
+     403.92,
+     154.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Second Grade Game Suggestions</u></b>",
+   "es": "<b><u>Sugerencias de juegos para segundo grado</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     183.6705780029297,
+     166.50051879882812,
+     199.49473571777344
+    ],
+    [
+     72.0,
+     199.6920166015625,
+     235.59811401367188,
+     214.34402465820312
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     196.56,
+     163.92,
+     196.8
+    ],
+    [
+     72.0,
+     211.44,
+     233.28,
+     211.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 4618374,
+   "align": "left",
+   "en": "<b><u>Internet Games</u></b> <b><u>https://tangmath.com/games</u></b>",
+   "es": "<b><u>Juegos en internet</u></b><br><b><u>https://tangmath.com/games</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     240.5505828857422,
+     169.07763671875,
+     256.3747253417969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     253.44,
+     166.56,
+     253.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Addition Games</u></b>",
+   "es": "<b><u>Juegos de suma</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     256.572021484375,
+     93.71334838867188,
+     271.2240295410156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Zap",
+   "es": "Zap"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     285.8520202636719,
+     168.1215362548828,
+     300.5040283203125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Zeus on the Loose",
+   "es": "Zeus on the Loose"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     315.13201904296875,
+     177.33250427246094,
+     329.7840270996094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Sequence Numbers",
+   "es": "Sequence Numbers"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     344.4119873046875,
+     190.35787963867188,
+     359.0639953613281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Super Genius Face O8",
+   "es": "Super Genius Face O8"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     374.9505615234375,
+     188.39547729492188,
+     390.77471923828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     387.84,
+     186.0,
+     388.08
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Subtraction Games</u></b>",
+   "es": "<b><u>Juegos de resta</u></b>"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     390.73199462890625,
+     147.19186401367188,
+     405.3840026855469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Cloud Hopper",
+   "es": "Cloud Hopper"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     420.01202392578125,
+     177.33250427246094,
+     434.6640319824219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Sequence Numbers",
+   "es": "Sequence Numbers"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     450.5505676269531,
+     168.04296875,
+     466.3747253417969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     463.44,
+     165.36,
+     463.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Strategy Games</u></b>",
+   "es": "<b><u>Juegos de estrategia</u></b>"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     466.3320007324219,
+     127.1293716430664,
+     480.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Battleship",
+   "es": "Battleship (Batalla naval)"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     495.85198974609375,
+     127.94380950927734,
+     510.5039978027344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Connect 4",
+   "es": "Connect 4"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     525.1320190429688,
+     192.64303588867188,
+     539.7839965820312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Go Nuts for Doughnuts",
+   "es": "Go Nuts for Doughnuts"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     554.4120483398438,
+     173.48287963867188,
+     569.0640258789062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "RACKO Card Game",
+   "es": "RACKO Card Game"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     583.6920166015625,
+     120.84810638427734,
+     598.343994140625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Sushi Go",
+   "es": "Sushi Go"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     612.9719848632812,
+     95.84616088867188,
+     627.6239624023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Uno",
+   "es": "Uno"
+  }
+ ]
+}

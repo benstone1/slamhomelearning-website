@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from "framer-motion";
 import { useNavigate } from 'react-router-dom';
+import { useLanguage } from '../i18n/LanguageContext';
 
 // Helper function to parse CSV lines with proper quote handling
 function parseCSVLine(line) {
@@ -61,6 +62,7 @@ function YouTubeEmbed({ videoId, title }) {
 
 function Videos() {
   const navigate = useNavigate();
+  const { t, worksheetTitle, videoTitle } = useLanguage();
 
   const [videos, setVideos] = useState([]);
   const [worksheets, setWorksheets] = useState([]);
@@ -139,8 +141,11 @@ function Videos() {
             className="text-center"
           >
             <h1 className="text-4xl md:text-5xl font-bold mb-4" style={{ color: '#1E90D2' }}>
-              Videos
+              {t('videos.title')}
             </h1>
+            {t('videos.inEnglish') && (
+              <p className="text-lg text-gray-600">{t('videos.inEnglish')}</p>
+            )}
           </motion.div>
         </div>
       </section>
@@ -156,11 +161,11 @@ function Videos() {
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="text-red-600 text-3xl">📺</div>
             <h3 className="text-xl font-semibold text-gray-900">
-              Subscribe to Our YouTube Channel
+              {t('videos.subscribe.title')}
             </h3>
           </div>
           <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
-            Get notified when we upload new educational videos and never miss helpful content for your child's learning journey!
+            {t('videos.subscribe.body')}
           </p>
           <a
             href="https://www.youtube.com/channel/UC8TelRAzxmor0LQl58Njq9A"
@@ -171,7 +176,7 @@ function Videos() {
             <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
               <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
             </svg>
-            Subscribe Now
+            {t('videos.subscribe.button')}
           </a>
         </motion.div>
       </section>
@@ -187,10 +192,9 @@ function Videos() {
           {videos.length === 0 ? (
             <div className="text-center py-20">
               <div className="text-gray-400 text-8xl mb-8">🎬</div>
-              <h3 className="text-3xl font-semibold text-gray-900 mb-4">Coming Soon!</h3>
+              <h3 className="text-3xl font-semibold text-gray-900 mb-4">{t('videos.comingSoon.title')}</h3>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                We're working on adding helpful educational videos to support your child's learning journey. 
-                Check back soon for engaging content that makes learning fun and accessible.
+                {t('videos.comingSoon.body')}
               </p>
             </div>
           ) : (
@@ -207,7 +211,7 @@ function Videos() {
                   >
                     <div className="mb-3">
                       <h3 className="text-lg sm:text-xl font-semibold text-gray-900 leading-tight">
-                        {video.Title}
+                        {videoTitle(video.Title)}
                       </h3>
                     </div>
                     
@@ -223,7 +227,7 @@ function Videos() {
                           <svg className="w-4 h-4 mr-2 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                           </svg>
-                          Related Resources
+                          {t('videos.related')}
                         </h4>
                         <div className="space-y-2">
                           {relatedWorksheets.map((worksheet, wsIdx) => (
@@ -237,7 +241,7 @@ function Videos() {
                             >
                               <div className="flex-1 min-w-0 pr-2">
                                 <p className="text-sm font-medium text-gray-900 group-hover:text-emerald-700 transition-colors leading-tight">
-                                  {worksheet.Filename.trim().replace(/\.pdf$/i, '')}
+                                  {worksheetTitle(worksheet.Filename)}
                                 </p>
                                 <div className="flex flex-wrap items-center gap-1 sm:gap-2 mt-1">
                                   <span className={`text-xs px-2 py-1 rounded-full font-medium whitespace-nowrap ${
@@ -246,16 +250,16 @@ function Videos() {
                                     worksheet.Category === 'Games' || worksheet.Category === 'Ganes' ? 'bg-purple-100 text-purple-700' :
                                     'bg-gray-100 text-gray-700'
                                   }`}>
-                                    {worksheet.Category === 'Games' || worksheet.Category === 'Ganes' ? 'Game' : worksheet.Category}
+                                    {t(`category.${worksheet.Category === 'Games' || worksheet.Category === 'Ganes' ? 'Game' : worksheet.Category}`)}
                                   </span>
                                   <span className="text-xs text-gray-500 whitespace-nowrap">
-                                    {worksheet.Subject}
+                                    {t(`subject.${worksheet.Subject}`)}
                                   </span>
                                   {/* Grade levels using new CSV format */}
                                   <div className="flex items-center gap-1">
-                                    {worksheet.isKinder === 'TRUE' && <span className="text-xs bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded">K</span>}
-                                    {worksheet.isFirst === 'TRUE' && <span className="text-xs bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded">1st</span>}
-                                    {worksheet.isSecond === 'TRUE' && <span className="text-xs bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded">2nd</span>}
+                                    {worksheet.isKinder === 'TRUE' && <span className="text-xs bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded">{t('gradeShort.K')}</span>}
+                                    {worksheet.isFirst === 'TRUE' && <span className="text-xs bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded">{t('gradeShort.1')}</span>}
+                                    {worksheet.isSecond === 'TRUE' && <span className="text-xs bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded">{t('gradeShort.2')}</span>}
                                   </div>
                                 </div>
                               </div>

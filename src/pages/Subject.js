@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { motion } from "framer-motion";
 import { checkMultiplePDFsExist } from '../utils/pdfChecker';
+import { useLanguage } from '../i18n/LanguageContext';
 
 // Helper function to parse CSV lines with proper quote handling
 function parseCSVLine(line) {
@@ -39,6 +40,7 @@ function parseCSVLine(line) {
 function Subject({ subject }) {
   const location = useLocation();
   const navigate = useNavigate();
+  const { t, worksheetTitle } = useLanguage();
   const searchParams = new URLSearchParams(location.search);
   
   const [allWorksheets, setAllWorksheets] = useState([]);
@@ -49,16 +51,16 @@ function Subject({ subject }) {
 
   // Grade levels to display
   const grades = [
-    { key: 'K', label: 'Kindergarten' },
-    { key: '1', label: 'First Grade' },
-    { key: '2', label: 'Second Grade' }
+    { key: 'K', label: t('grade.K') },
+    { key: '1', label: t('grade.1') },
+    { key: '2', label: t('grade.2') }
   ];
 
   // Categories for filtering
   const categories = [
-    { key: 'Activity', label: 'Activities', icon: '🎨' },
-    { key: 'Games', label: 'Games', icon: '🎲' },
-    { key: 'Parent Guide', label: 'Guides', icon: '📖' }
+    { key: 'Activity', label: t('subject.filter.Activity'), icon: '🎨' },
+    { key: 'Games', label: t('subject.filter.Games'), icon: '🎲' },
+    { key: 'Parent Guide', label: t('subject.filter.Parent Guide'), icon: '📖' }
   ];
 
   // Function to update URL parameters when filters change
@@ -184,13 +186,10 @@ function Subject({ subject }) {
             className="text-center"
           >
             <h1 className="text-4xl md:text-5xl font-bold mb-4" style={{ color: '#1E90D2' }}>
-              {subject} Resources
+              {t('subject.title', { subject: t(`subjectInTitle.${subject}`) })}
             </h1>
             <p className="text-xl text-gray-700 max-w-2xl mx-auto">
-              {subject === 'Math' 
-                ? 'Discover engaging math activities, guides, and games to build strong number sense and problem-solving skills.'
-                : 'Explore reading activities, guides, and games to develop literacy.'
-              }
+              {t(`subject.intro.${subject}`)}
             </p>
           </motion.div>
         </div>
@@ -205,7 +204,7 @@ function Subject({ subject }) {
           className="text-center"
         >
           <h2 className="text-2xl font-semibold mb-8" style={{ color: '#1E90D2' }}>
-            Select a Grade Level
+            {t('subject.selectGrade')}
           </h2>
           <div className="flex flex-wrap justify-center gap-4">
             {grades.map((grade) => (
@@ -237,7 +236,7 @@ function Subject({ subject }) {
             transition={{ duration: 0.6 }}
           >
             <h3 className="text-2xl font-semibold text-gray-900 mb-8 text-center">
-              {grades.find(g => g.key === selectedGrade)?.label} {subject} Resources
+              {t('subject.gradeHeading', { grade: grades.find(g => g.key === selectedGrade)?.label, subject: t(`subjectInTitle.${subject}`) })}
             </h3>
             
             <div className="flex flex-col lg:flex-row gap-8">
@@ -248,7 +247,7 @@ function Subject({ subject }) {
                     <svg className="w-5 h-5 mr-2 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
                     </svg>
-                    Filter by Type
+                    {t('subject.filterByType')}
                   </h4>
                   <div className="space-y-2">
                     {categories.map((category) => (
@@ -268,10 +267,12 @@ function Subject({ subject }) {
                         <div>
                           <div className="font-medium">{category.label}</div>
                           <div className="text-xs text-gray-500">
-                            {allWorksheets.filter(ws => 
-                              worksheetMatchesGrade(ws, selectedGrade) && 
-                              worksheetMatchesCategory(ws, category.key)
-                            ).length} items
+                            {t('subject.items', {
+                              count: allWorksheets.filter(ws =>
+                                worksheetMatchesGrade(ws, selectedGrade) &&
+                                worksheetMatchesCategory(ws, category.key)
+                              ).length
+                            })}
                           </div>
                         </div>
                         {selectedCategory === category.key && (
@@ -291,7 +292,7 @@ function Subject({ subject }) {
                     }}
                     className="w-full mt-4 px-4 py-2 text-sm text-gray-600 hover:text-gray-800 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors"
                   >
-                    Show All Types
+                    {t('subject.showAll')}
                   </button>
                 </div>
               </div>
@@ -302,14 +303,17 @@ function Subject({ subject }) {
                   <div className="text-center py-12">
                     <div className="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-emerald-600 mb-4"></div>
                     <p className="text-gray-600 text-lg">
-                      Checking file availability...
+                      {t('subject.checking')}
                     </p>
                   </div>
                 ) : filteredWorksheets.length === 0 ? (
                   <div className="text-center py-12">
                     <div className="text-gray-400 text-6xl mb-4">📚</div>
                     <p className="text-gray-600 text-lg">
-                      No {selectedCategory ? categories.find(c => c.key === selectedCategory)?.label.toLowerCase() : subject.toLowerCase()} resources found for {grades.find(g => g.key === selectedGrade)?.label}
+                      {t('subject.noneFound', {
+                        type: selectedCategory ? categories.find(c => c.key === selectedCategory)?.label.toLowerCase() : t(`subjectInTitle.${subject}`).toLowerCase(),
+                        grade: grades.find(g => g.key === selectedGrade)?.label
+                      })}
                     </p>
                   </div>
                 ) : (
@@ -339,32 +343,32 @@ function Subject({ subject }) {
                               ws.Category === 'Games' || ws.Category === 'Ganes' ? 'bg-purple-100 text-purple-800' :
                               'bg-gray-100 text-gray-800'
                             }`}>
-                              {ws.Category === 'Games' || ws.Category === 'Ganes' ? 'Game' : ws.Category || 'Resource'}
+                              {t(`category.${ws.Category === 'Games' || ws.Category === 'Ganes' ? 'Game' : ws.Category || 'Resource'}`)}
                             </div>
                             <div className={`inline-flex items-center px-2 py-1 rounded-full text-xs font-medium ${
                               subject === 'Math' ? 'bg-orange-100 text-orange-800' :
                               subject === 'Reading' ? 'bg-indigo-100 text-indigo-800' :
                               'bg-emerald-100 text-emerald-800'
                             }`}>
-                              {subject}
+                              {t(`subject.${subject}`)}
                             </div>
                             {ws['Video Title'] && ws['Video Title'] !== 'n/a' && ws['Video Title'].trim() !== '' && (
                               <div className="ml-auto inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
                                 <svg className="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
                                   <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
                                 </svg>
-                                Video
+                                {t('video')}
                               </div>
                             )}
                           </div>
 
                           <h3 className="mb-3 text-lg font-semibold text-gray-900 group-hover:text-emerald-700 transition-colors">
-                            {(ws.Filename || 'Untitled').trim().replace(/\.pdf$/i, '')}
+                            {worksheetTitle(ws.Filename || 'Untitled')}
                           </h3>
                           
                           <div className="flex items-center justify-end mt-auto pt-4">
                             <div className="flex items-center text-emerald-600 group-hover:text-emerald-700 transition-colors">
-                              <span className="text-sm font-medium mr-1">View</span>
+                              <span className="text-sm font-medium mr-1">{t('subject.view')}</span>
                               <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                               </svg>

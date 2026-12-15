@@ -1,0 +1,1192 @@
+{
+ "source": "math/Lego Tower Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     272.4903869628906,
+     13.033327102661133,
+     497.23388671875,
+     48.3973274230957
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "center",
+   "en": "Lego Tower Game",
+   "es": "La torre de Lego"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     216.7738037109375,
+     55.94640350341797,
+     270.1234130859375,
+     67.94640350341797
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     216.77,
+     66.09,
+     270.12,
+     66.09
+    ]
+   ],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Directions</u>",
+   "es": "<u>Instrucciones</u>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     216.7738037109375,
+     70.34642791748047,
+     367.51409912109375,
+     82.34642791748047
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Roll to see who goes first.",
+   "es": "1. Lancen el dado para ver quién empieza."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     216.7738037109375,
+     84.74639129638672,
+     540.2835693359375,
+     96.74639129638672
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. On your turn, roll the die and move that number of spaces.",
+   "es": "2. En tu turno, lanza el dado y avanza ese número de casillas."
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     216.7738037109375,
+     99.14641571044922,
+     780.6762084960938,
+     111.14641571044922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Follow the space's directions to move back, add or remove that number of Lego pieces from your tower.",
+   "es": "3. Sigue las instrucciones de la casilla para retroceder, o para agregar o quitar ese número de piezas de Lego de tu torre."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     216.7738037109375,
+     113.5464096069336,
+     468.91058349609375,
+     125.5464096069336
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Take turns until both players reach the finish.",
+   "es": "4. Túrnense hasta que los dos jugadores lleguen a la meta."
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     216.7738037109375,
+     127.94640350341797,
+     468.8870849609375,
+     139.94639587402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. The player who makes the tallest tower wins!",
+   "es": "5. ¡Gana el jugador que construya la torre más alta!"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     76.15496063232422,
+     69.65000915527344,
+     191.57510375976562,
+     84.65000915527344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     76.15,
+     82.34,
+     191.58,
+     82.34
+    ]
+   ],
+   "font": "Helvetica",
+   "size": 15.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>What You'll Need</u>",
+   "es": "<u>Qué necesitan</u>"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     85.16303253173828,
+     93.05001068115234,
+     182.56930541992188,
+     105.05001068115234
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1 die, Lego pieces",
+   "es": "1 dado, piezas de Lego"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     535.5999145507812,
+     275.9623107910156,
+     576.6237182617188,
+     299.9593200683594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     687.465576171875,
+     522.8121337890625,
+     751.41552734375,
+     546.8091430664062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     697.1436767578125,
+     459.8638916015625,
+     738.1675415039062,
+     483.86090087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     685.4515991210938,
+     397.2586975097656,
+     749.4014282226562,
+     421.2557067871094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     615.1054077148438,
+     275.01361083984375,
+     656.1292114257812,
+     299.0106201171875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     694.809326171875,
+     273.7381896972656,
+     738.6254272460938,
+     297.7351989746094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Move",
+   "es": "Atrás"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     686.4307250976562,
+     306.1349182128906,
+     744.7101440429688,
+     330.1319274902344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "back 2",
+   "es": "2"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     685.2316284179688,
+     212.41790771484375,
+     749.181396484375,
+     236.41490173339844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     696.336181640625,
+     150.43109130859375,
+     737.3600463867188,
+     174.42808532714844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     217.37379455566406,
+     151.7637939453125,
+     258.3975830078125,
+     175.7607879638672
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     296.0531005859375,
+     151.0625,
+     337.0768737792969,
+     175.0594940185547
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     365.2525939941406,
+     151.14620971679688,
+     429.202392578125,
+     175.14320373535156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "center",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     446.5049133300781,
+     151.2554931640625,
+     490.32098388671875,
+     175.2524871826172
+    ],
+    [
+     446.5049133300781,
+     177.65219116210938,
+     504.7843933105469,
+     201.64918518066406
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Move back 2",
+   "es": "Atrás 2"
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     535.7467041015625,
+     151.54330444335938,
+     576.7706298828125,
+     175.54029846191406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-24",
+   "page": 1,
+   "lines": [
+    [
+     616.1508178710938,
+     151.00601196289062,
+     657.1747436523438,
+     175.0030059814453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-25",
+   "page": 1,
+   "lines": [
+    [
+     138.62109375,
+     152.48361206054688,
+     179.6448974609375,
+     176.48060607910156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-26",
+   "page": 1,
+   "lines": [
+    [
+     140.88720703125,
+     275.3193054199219,
+     181.91110229492188,
+     299.3163146972656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-27",
+   "page": 1,
+   "lines": [
+    [
+     208.0959930419922,
+     275.0082092285156,
+     272.0457763671875,
+     299.0052185058594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-28",
+   "page": 1,
+   "lines": [
+    [
+     298.168701171875,
+     275.6390075683594,
+     339.1925964355469,
+     299.6360168457031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-29",
+   "page": 1,
+   "lines": [
+    [
+     377.7799987792969,
+     276.17291259765625,
+     418.8038024902344,
+     300.169921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "center",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-30",
+   "page": 1,
+   "lines": [
+    [
+     444.9316101074219,
+     275.9537048339844,
+     508.8813781738281,
+     299.9507141113281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-31",
+   "page": 1,
+   "lines": [
+    [
+     61.481319427490234,
+     274.72491455078125,
+     102.50516510009766,
+     298.721923828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-32",
+   "page": 1,
+   "lines": [
+    [
+     61.55852127075195,
+     338.2637023925781,
+     105.37462615966797,
+     362.2607116699219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Move",
+   "es": "Atrás"
+  },
+  {
+   "id": "p1-33",
+   "page": 1,
+   "lines": [
+    [
+     53.179901123046875,
+     370.660400390625,
+     111.45939636230469,
+     394.65740966796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "back 2",
+   "es": "2"
+  },
+  {
+   "id": "p1-34",
+   "page": 1,
+   "lines": [
+    [
+     62.82495880126953,
+     399.66259765625,
+     103.84880065917969,
+     423.65960693359375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-35",
+   "page": 1,
+   "lines": [
+    [
+     144.27780151367188,
+     399.70440673828125,
+     185.30169677734375,
+     423.701416015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-36",
+   "page": 1,
+   "lines": [
+    [
+     223.8791961669922,
+     399.5549011230469,
+     264.9029846191406,
+     423.5519104003906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-37",
+   "page": 1,
+   "lines": [
+    [
+     290.74749755859375,
+     399.1094970703125,
+     354.6972961425781,
+     423.10650634765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-38",
+   "page": 1,
+   "lines": [
+    [
+     381.7641906738281,
+     398.57470703125,
+     419.0509948730469,
+     422.57171630859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "center",
+   "en": "Lose",
+   "es": "Pierde"
+  },
+  {
+   "id": "p1-39",
+   "page": 1,
+   "lines": [
+    [
+     456.7687072753906,
+     398.12689208984375,
+     500.58477783203125,
+     422.1239013671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Move",
+   "es": "Atrás"
+  },
+  {
+   "id": "p1-40",
+   "page": 1,
+   "lines": [
+    [
+     448.3901062011719,
+     430.5237121582031,
+     506.66961669921875,
+     454.5207214355469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "back 2",
+   "es": "2"
+  },
+  {
+   "id": "p1-41",
+   "page": 1,
+   "lines": [
+    [
+     537.3237915039062,
+     397.9252014160156,
+     578.3475952148438,
+     421.9222106933594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-42",
+   "page": 1,
+   "lines": [
+    [
+     616.7337036132812,
+     397.49969482421875,
+     657.7576293945312,
+     421.4967041015625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-43",
+   "page": 1,
+   "lines": [
+    [
+     223.21060180664062,
+     523.6585083007812,
+     264.2344055175781,
+     547.655517578125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-44",
+   "page": 1,
+   "lines": [
+    [
+     290.43438720703125,
+     522.7210693359375,
+     354.3841857910156,
+     546.7180786132812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-45",
+   "page": 1,
+   "lines": [
+    [
+     380.4902038574219,
+     523.5159301757812,
+     424.3062744140625,
+     547.512939453125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "center",
+   "en": "Move",
+   "es": "Atrás"
+  },
+  {
+   "id": "p1-46",
+   "page": 1,
+   "lines": [
+    [
+     372.1116027832031,
+     555.91259765625,
+     426.6291198730469,
+     579.9096069335938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "center",
+   "en": "back 1",
+   "es": "1"
+  },
+  {
+   "id": "p1-47",
+   "page": 1,
+   "lines": [
+    [
+     461.977294921875,
+     523.070556640625,
+     503.0010986328125,
+     547.0675659179688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-48",
+   "page": 1,
+   "lines": [
+    [
+     538.8701782226562,
+     523.370849609375,
+     582.6863403320312,
+     547.3678588867188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Move",
+   "es": "Atrás"
+  },
+  {
+   "id": "p1-49",
+   "page": 1,
+   "lines": [
+    [
+     530.4915771484375,
+     555.767578125,
+     588.7710571289062,
+     579.7645874023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "back 2",
+   "es": "2"
+  },
+  {
+   "id": "p1-50",
+   "page": 1,
+   "lines": [
+    [
+     620.2130737304688,
+     523.397705078125,
+     661.2369995117188,
+     547.3947143554688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take",
+   "es": "Toma"
+  },
+  {
+   "id": "p1-51",
+   "page": 1,
+   "lines": [
+    [
+     132.93569946289062,
+     522.7533569335938,
+     196.885498046875,
+     546.7503662109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 19.0,
+   "color": 0,
+   "align": "left",
+   "en": "Remove",
+   "es": "Quita"
+  },
+  {
+   "id": "p1-52",
+   "page": 1,
+   "lines": [
+    [
+     72.58695983886719,
+     177.6776885986328,
+     111.92289733886719,
+     189.6776885986328
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "START",
+   "es": "SALIDA"
+  },
+  {
+   "id": "p1-53",
+   "page": 1,
+   "lines": [
+    [
+     78.51394653320312,
+     544.1177978515625,
+     117.84590148925781,
+     556.1177978515625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "FINISH",
+   "es": "META"
+  }
+ ]
+}

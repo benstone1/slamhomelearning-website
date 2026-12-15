@@ -1,0 +1,798 @@
+{
+ "source": "reading/Second Grade Literature Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     172.156494140625,
+     116.61265563964844,
+     443.08343505859375,
+     130.95938110351562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     172.08,
+     129.6,
+     439.92,
+     130.8
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Second Grade Reading: Literature Expectations</u></b>",
+   "es": "<b><u>Lectura en segundo grado: expectativas de literatura</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     146.477294921875,
+     532.4706420898438,
+     161.88673400878906
+    ],
+    [
+     72.0,
+     162.5572967529297,
+     257.4321594238281,
+     177.96673583984375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     193.65264892578125,
+     96.90455627441406,
+     207.99937438964844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     206.64,
+     93.6,
+     207.84
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": "<b><u>Otoño</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     209.49264526367188,
+     536.1393432617188,
+     223.83937072753906
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Acquires new vocabulary words through conversations, reading and being read to",
+   "es": "Aprende vocabulario nuevo por medio de conversaciones, la lectura y cuando le leen"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     225.33265686035156,
+     530.7930297851562,
+     239.67938232421875
+    ],
+    [
+     108.0,
+     240.212646484375,
+     143.01002502441406,
+     254.5593719482422
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Participates in a collaborative discussion of a story and responds to comments of others",
+   "es": "Participa en conversaciones en grupo sobre un cuento y responde a los comentarios de los demás"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     256.0526428222656,
+     408.09454345703125,
+     270.39935302734375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Understands the difference between fiction &amp; nonfiction",
+   "es": "Entiende la diferencia entre ficción y no ficción"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     272.1326599121094,
+     440.11199951171875,
+     286.4793701171875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can Identify main characters, settings and key events in a story",
+   "es": "Identifica los personajes principales, el escenario y los sucesos clave de un cuento"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     287.97265625,
+     272.971923828125,
+     302.3193664550781
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can retell key details in a story",
+   "es": "Vuelve a contar los detalles clave de un cuento"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     303.8126525878906,
+     341.9075927734375,
+     318.15936279296875
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can answer factual and inferential questions",
+   "es": "Responde preguntas literales y de inferencia"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     319.65264892578125,
+     542.268310546875,
+     333.9993591308594
+    ],
+    [
+     108.0,
+     334.53265380859375,
+     375.2707214355469,
+     348.8793640136719
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting, can make connections and explain differences between characters in the same or different stories with similar themes",
+   "es": "Con indicaciones, hace conexiones y explica las diferencias entre personajes del mismo cuento o de cuentos distintos con temas parecidos"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     350.6126708984375,
+     355.2947998046875,
+     364.9593811035156
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify the main topic in a nonfiction text",
+   "es": "Identifica el tema principal de un texto informativo"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     366.45263671875,
+     355.65020751953125,
+     380.7993469238281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Able to identify key facts in nonfiction sources",
+   "es": "Identifica datos clave en fuentes informativas"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     382.29266357421875,
+     538.5834350585938,
+     396.6393737792969
+    ],
+    [
+     108.0,
+     397.17266845703125,
+     251.33279418945312,
+     411.5193786621094
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Confirms understanding of read aloud through conversation or expressing ideas in an illustration or in writing",
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas con un dibujo o por escrito"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     427.17266845703125,
+     112.81175994873047,
+     441.5193786621094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     440.16,
+     109.68,
+     441.36
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": "<b><u>Primavera</u></b>"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     443.01263427734375,
+     410.6335144042969,
+     457.3593444824219
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Understands the difference between Fiction &amp; Nonfiction",
+   "es": "Entiende la diferencia entre ficción y no ficción"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     458.8526611328125,
+     506.85479736328125,
+     473.1993713378906
+    ],
+    [
+     108.0,
+     473.7326354980469,
+     467.7878112792969,
+     488.079345703125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to explore that there are sub genres of fiction and nonfiction (e.g. realistic fiction, fantasy, narrative nonfiction, expository nonfiction)",
+   "es": "Empieza a explorar que hay subgéneros de ficción y no ficción (p. ej., ficción realista, fantasía, no ficción narrativa, no ficción expositiva)"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     489.8126525878906,
+     488.78326416015625,
+     504.15936279296875
+    ],
+    [
+     108.0,
+     504.692626953125,
+     166.10279846191406,
+     519.0393676757812
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Describe how the main character in a story responds to major events and challenges",
+   "es": "Describe cómo el personaje principal de un cuento reacciona ante sucesos y retos importantes"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     520.5326538085938,
+     529.0759887695312,
+     534.87939453125
+    ],
+    [
+     108.0,
+     535.4126586914062,
+     408.58966064453125,
+     549.7593994140625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Describe the overall structure of a story, including describing how the beginning introduces the story, and the ending concludes the action.",
+   "es": "Describe la estructura general de un cuento, incluido cómo el principio presenta el cuento y el final concluye la acción."
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     551.49267578125,
+     449.86846923828125,
+     565.8394165039062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Identify key elements at the beginning, middle and end of a story",
+   "es": "Identifica elementos clave del principio, el desarrollo y el final de un cuento"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     567.3326416015625,
+     446.2439880371094,
+     581.6793823242188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Compare and contrast characters and stories with similar themes",
+   "es": "Compara y contrasta personajes y cuentos con temas parecidos"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     583.172607421875,
+     532.9471435546875,
+     597.5193481445312
+    ],
+    [
+     108.0,
+     598.0526123046875,
+     137.239990234375,
+     612.3993530273438
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to acknowledge the differences in points of view of the characters in a story",
+   "es": "Empieza a reconocer las diferencias en los puntos de vista de los personajes de un cuento"
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     613.8926391601562,
+     539.7406616210938,
+     628.2393798828125
+    ],
+    [
+     108.0,
+     629.0126342773438,
+     264.31365966796875,
+     643.359375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to be able to go back into a text and use that information to give a more in-depth answer to a question",
+   "es": "Empieza a poder volver al texto y usar esa información para dar una respuesta más completa a una pregunta"
+  },
+  {
+   "id": "p1-23",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     644.8526611328125,
+     537.6119995117188,
+     659.1994018554688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to use context clues to help figure out the meaning of unfamiliar words",
+   "es": "Empieza a usar pistas del contexto para descubrir el significado de palabras desconocidas"
+  },
+  {
+   "id": "p1-24",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     660.692626953125,
+     341.9075927734375,
+     675.0393676757812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can answer factual and inferential questions",
+   "es": "Responde preguntas literales y de inferencia"
+  },
+  {
+   "id": "p1-25",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     676.5326538085938,
+     504.3667907714844,
+     690.87939453125
+    ],
+    [
+     108.0,
+     691.4126586914062,
+     173.33277893066406,
+     705.7593994140625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Able to find connections between Characters, Stories, and make text-to-self connections",
+   "es": "Encuentra conexiones entre personajes y cuentos, y hace conexiones entre el texto y su propia vida"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     73.41265869140625,
+     541.9541015625,
+     87.75938415527344
+    ],
+    [
+     108.0,
+     88.29266357421875,
+     286.3274230957031,
+     102.6393814086914
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Extends the story to the author thinking about the purpose of the story and why the author may have written the story",
+   "es": "Amplía el cuento pensando en el autor: el propósito del cuento y por qué el autor pudo haberlo escrito"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     104.13265991210938,
+     538.5834350585938,
+     118.47937774658203
+    ],
+    [
+     108.0,
+     119.25265502929688,
+     148.79273986816406,
+     133.59938049316406
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Confirms understanding of read aloud through conversation or expressing ideas in writing",
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas por escrito"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     135.0926513671875,
+     540.3641967773438,
+     149.4393768310547
+    ],
+    [
+     108.0,
+     149.97265625,
+     348.0583190917969,
+     164.3193817138672
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Able to identify key facts and utilize text features in nonfiction sources (looking at charts, using the map or reading the captions)",
+   "es": "Identifica datos clave y usa las características del texto en fuentes informativas (mira tablas, usa el mapa o lee los pies de foto)"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     165.81265258789062,
+     537.392333984375,
+     180.1593780517578
+    ],
+    [
+     108.0,
+     180.93264770507812,
+     251.6627960205078,
+     195.2793731689453
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can explain how a nonfiction text is organized (organized by headings, by a cycle or told as a narrative story)",
+   "es": "Explica cómo está organizado un texto informativo (por encabezados, por un ciclo o como un relato narrativo)"
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     196.7726593017578,
+     541.5706787109375,
+     211.119384765625
+    ],
+    [
+     108.0,
+     211.65264892578125,
+     529.8160400390625,
+     225.99937438964844
+    ],
+    [
+     108.0,
+     226.53265380859375,
+     227.12916564941406,
+     240.87937927246094
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to be able to identify a subtopic (identify a page with facts and how it is related to the main topic- facts about where giraffes live and connect to the main topic which is habitat)",
+   "es": "Empieza a identificar un subtema (identifica una página con datos y cómo se relaciona con el tema principal; p. ej., datos sobre dónde viven las jirafas y su relación con el tema principal, que es el hábitat)"
+  }
+ ]
+}

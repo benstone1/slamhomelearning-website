@@ -1,0 +1,600 @@
+{
+ "source": "math/10 Benefits from Doing Math Activities.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     206.505859375,
+     132.93264770507812,
+     426.734130859375,
+     147.2793731689453
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b>10 Benefits from Doing Math Activities</b>",
+   "es": "<b>10 beneficios de hacer actividades de matemáticas</b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     175.5480194091797,
+     271.07232666015625,
+     188.83201599121094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>1) Build Strong Thinking Skills</b>",
+   "es": "<b>1) Desarrollan habilidades de pensamiento sólidas</b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     189.22801208496094,
+     525.2214965820312,
+     202.5120086669922
+    ],
+    [
+     108.0,
+     203.14801025390625,
+     527.8935546875,
+     216.4320068359375
+    ],
+    [
+     108.0,
+     216.82801818847656,
+     291.9316711425781,
+     230.1120147705078
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Math activities help children develop problem-solving, reasoning and critical-thinking skills. When they figure out how to approach a problem, they’re learning how to think through challenges in all areas of life.",
+   "es": "Las actividades de matemáticas ayudan a los niños a desarrollar habilidades para resolver problemas, razonar y pensar de forma crítica. Cuando descubren cómo abordar un problema, aprenden a pensar ante los retos en todas las áreas de la vida."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     244.4280242919922,
+     289.65240478515625,
+     257.7120361328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>2) Encourage Reflection and Focus</b>",
+   "es": "<b>2) Fomentan la reflexión y la concentración</b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     258.3480224609375,
+     525.2230834960938,
+     271.63201904296875
+    ],
+    [
+     108.0,
+     272.0280456542969,
+     487.2362976074219,
+     285.3120422363281
+    ],
+    [
+     108.0,
+     285.9480285644531,
+     167.30857849121094,
+     299.2320251464844
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Math encourages children to slow down and think carefully about what the question is asking before they start solving it. This builds patience, attention to detail and persistence.",
+   "es": "Las matemáticas animan a los niños a ir más despacio y pensar con cuidado qué pide la pregunta antes de empezar a resolverla. Esto desarrolla la paciencia, la atención a los detalles y la perseverancia."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     313.54803466796875,
+     257.3085632324219,
+     326.83203125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>3) Promote Decision Making</b>",
+   "es": "<b>3) Promueven la toma de decisiones</b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     327.22802734375,
+     525.1774291992188,
+     340.51202392578125
+    ],
+    [
+     108.0,
+     341.1480407714844,
+     517.208251953125,
+     354.4320373535156
+    ],
+    [
+     108.0,
+     354.8280334472656,
+     137.994140625,
+     368.1120300292969
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "There is often more than one way to solve a math problem! Math activities encourage children to make choices, try out strategies, and decide which method works best for them.",
+   "es": "¡Muchas veces hay más de una manera de resolver un problema de matemáticas! Las actividades de matemáticas animan a los niños a tomar decisiones, probar estrategias y decidir qué método les funciona mejor."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     382.4280090332031,
+     250.669921875,
+     395.7120056152344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>4) Foster Flexible Thinking</b>",
+   "es": "<b>4) Fomentan el pensamiento flexible</b>"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     396.3480224609375,
+     540.5352172851562,
+     409.63201904296875
+    ],
+    [
+     108.0,
+     410.0280456542969,
+     448.5410461425781,
+     423.3120422363281
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Children begin to see that there are many paths to the same answer. This flexibility helps them be creative thinkers who can see problems from different angles.",
+   "es": "Los niños empiezan a ver que hay muchos caminos para llegar a la misma respuesta. Esta flexibilidad les ayuda a ser pensadores creativos que pueden ver los problemas desde distintos ángulos."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     437.6280212402344,
+     322.3008117675781,
+     450.9120178222656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>5) Embrace Mistakes as Part of Learning</b>",
+   "es": "<b>5) Aceptan los errores como parte del aprendizaje</b>"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     451.54803466796875,
+     536.1918334960938,
+     464.83203125
+    ],
+    [
+     108.0,
+     465.22802734375,
+     327.28704833984375,
+     478.51202392578125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Mistakes are a natural and important part of learning. Math helps children see errors not as failures, but as opportunities to try again.",
+   "es": "Los errores son una parte natural e importante del aprendizaje. Las matemáticas ayudan a los niños a ver los errores no como fracasos, sino como oportunidades para volver a intentarlo."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     492.8280334472656,
+     334.96295166015625,
+     506.1120300292969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>6) Strengthen Confidence and Perseverance</b>",
+   "es": "<b>6) Fortalecen la confianza y la perseverancia</b>"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     506.7480163574219,
+     520.224853515625,
+     520.031982421875
+    ],
+    [
+     108.0,
+     520.427978515625,
+     525.19921875,
+     533.7119750976562
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Each time a child sticks with a problem and finds a solution, they build confidence in their ability to figure things out. Math teaches that effort and patience lead to success.",
+   "es": "Cada vez que un niño persiste con un problema y encuentra una solución, gana confianza en su capacidad para resolver las cosas. Las matemáticas enseñan que el esfuerzo y la paciencia llevan al éxito."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     548.0279541015625,
+     282.32232666015625,
+     561.3119506835938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>7) Make Real World Connections</b>",
+   "es": "<b>7) Conectan con la vida real</b>"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     561.947998046875,
+     531.2459716796875,
+     575.2319946289062
+    ],
+    [
+     108.0,
+     575.6279907226562,
+     515.2318725585938,
+     588.9119873046875
+    ],
+    [
+     108.0,
+     589.5479736328125,
+     277.2832946777344,
+     602.8319702148438
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Math is used in every-day life from counting items, to measuring ingredients, to talking about the temperature, or to comparing prices. Highlighting how math is used helps make math useful and meaningful.",
+   "es": "Usamos las matemáticas en la vida diaria: al contar objetos, medir ingredientes, hablar de la temperatura o comparar precios. Destacar cómo se usan las matemáticas las hace útiles y significativas."
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     617.14794921875,
+     268.7049560546875,
+     630.4319458007812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>8) Build Communication Skills</b>",
+   "es": "<b>8) Desarrollan habilidades de comunicación</b>"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     630.8280029296875,
+     528.5408935546875,
+     644.1119995117188
+    ],
+    [
+     108.0,
+     644.7479858398438,
+     528.4805908203125,
+     658.031982421875
+    ],
+    [
+     108.0,
+     658.427978515625,
+     499.5616149902344,
+     671.7119750976562
+    ],
+    [
+     108.0,
+     672.3480224609375,
+     474.59759521484375,
+     685.6320190429688
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "When children are asked to explain their thinking and how they solved a problem, they are being encouraged to organize their thoughts. The clearer they are in what they say, the easier it becomes for others to understand their thinking. Talking about math provides opportunities to strengthen their conversation and reasoning skills.",
+   "es": "Cuando se les pide a los niños que expliquen su razonamiento y cómo resolvieron un problema, se les anima a organizar sus ideas. Cuanto más claro sea lo que dicen, más fácil será para los demás entender su forma de pensar. Hablar de matemáticas ofrece oportunidades para fortalecer sus habilidades de conversación y razonamiento."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     72.34801483154297,
+     327.66217041015625,
+     85.63201904296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>9) Encourage Cooperation and Teamwork</b>",
+   "es": "<b>9) Fomentan la cooperación y el trabajo en equipo</b>"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     86.02801513671875,
+     542.554931640625,
+     99.31201934814453
+    ],
+    [
+     108.0,
+     99.9480209350586,
+     540.5511474609375,
+     113.23202514648438
+    ],
+    [
+     108.0,
+     113.62801361083984,
+     196.294921875,
+     126.91201782226562
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Math activities and games often involve working with others. This gives them a chance to practice taking turns, listening, and sharing ideas. These are skills that support social and academic growth.",
+   "es": "Las actividades y los juegos de matemáticas muchas veces implican trabajar con otros. Esto les da la oportunidad de practicar cómo esperar su turno, escuchar y compartir ideas. Son habilidades que apoyan el crecimiento social y académico."
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     141.22801208496094,
+     212.34375,
+     154.5120086669922
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "<b>10) Spark Curiosity</b>",
+   "es": "<b>10) Despiertan la curiosidad</b>"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     155.14801025390625,
+     524.5498046875,
+     168.4320068359375
+    ],
+    [
+     108.0,
+     168.82801818847656,
+     540.901611328125,
+     182.1120147705078
+    ],
+    [
+     108.0,
+     182.74801635742188,
+     525.2061767578125,
+     196.03201293945312
+    ],
+    [
+     108.0,
+     196.42800903320312,
+     465.56256103515625,
+     209.71200561523438
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.0,
+   "color": 5855577,
+   "align": "left",
+   "en": "Children love exploring patterns, puzzles and playing games. As they engage in these activities, they naturally begin to wonder, predict and test out ideas. Through this kind of playful exploration, children see math as something to be discovered, not memorized. This curiosity helps them explore new challenges, rather than avoid them.",
+   "es": "A los niños les encanta explorar patrones, resolver acertijos y jugar. Al participar en estas actividades, empiezan de forma natural a preguntarse cosas, predecir y poner a prueba sus ideas. Con este tipo de exploración lúdica, los niños ven las matemáticas como algo que se descubre, no que se memoriza. Esta curiosidad les ayuda a explorar nuevos retos en lugar de evitarlos."
+  }
+ ]
+}

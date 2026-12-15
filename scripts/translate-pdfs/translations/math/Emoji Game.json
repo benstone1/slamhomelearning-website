@@ -1,0 +1,339 @@
+{
+ "source": "math/Emoji Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     221.2917022705078,
+     509.3158874511719,
+     301.76458740234375,
+     526.9978637695312
+    ],
+    [
+     221.2917022705078,
+     529.397705078125,
+     271.84539794921875,
+     547.0796508789062
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Ahead</b> <b>1 Space</b>",
+   "es": "<b>Avanza</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     29.32352066040039,
+     24.830707550048828,
+     211.8280029296875,
+     55.14270782470703
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 24.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>The Emoji Game</b>",
+   "es": "<b>Juego de emojis</b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     48.180389404296875,
+     97.54339599609375,
+     120.29620361328125,
+     119.54339599609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "START",
+   "es": "SALIDA"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     402.4978942871094,
+     243.61810302734375,
+     474.60650634765625,
+     265.61810302734375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "FINISH",
+   "es": "META"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     675.8524169921875,
+     76.53060913085938,
+     746.1889038085938,
+     94.21260833740234
+    ],
+    [
+     675.8524169921875,
+     96.61239624023438,
+     726.4061889648438,
+     114.29439544677734
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Back</b> <b>1 Space</b>",
+   "es": "<b>Retrocede</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     219.32029724121094,
+     79.15518188476562,
+     299.7931823730469,
+     96.8371810913086
+    ],
+    [
+     219.32029724121094,
+     99.23699951171875,
+     269.8739929199219,
+     116.91899871826172
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Ahead</b> <b>1 Space</b>",
+   "es": "<b>Avanza</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     670.6536254882812,
+     367.4510192871094,
+     751.1266479492188,
+     385.1330261230469
+    ],
+    [
+     670.6536254882812,
+     387.5328063964844,
+     721.2073974609375,
+     405.2148132324219
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Ahead</b> <b>1 Space</b>",
+   "es": "<b>Avanza</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     493.57769775390625,
+     511.6366882324219,
+     563.9141235351562,
+     529.3186645507812
+    ],
+    [
+     493.57769775390625,
+     531.718505859375,
+     544.1314086914062,
+     549.4004516601562
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Back</b> <b>1 Space</b>",
+   "es": "<b>Retrocede</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     221.160400390625,
+     224.38018798828125,
+     301.63330078125,
+     242.06219482421875
+    ],
+    [
+     221.160400390625,
+     244.46200561523438,
+     271.7142028808594,
+     262.1440124511719
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Ahead</b> <b>1 Space</b>",
+   "es": "<b>Avanza</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     43.80475997924805,
+     294.2496032714844,
+     114.14119720458984,
+     311.9316101074219
+    ],
+    [
+     43.80475997924805,
+     314.3313903808594,
+     94.35853576660156,
+     332.0133972167969
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Move Back</b> <b>1 Space</b>",
+   "es": "<b>Retrocede</b> <b>1 casilla</b>"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     218.66929626464844,
+     14.293386459350586,
+     768.91552734375,
+     26.293386459350586
+    ],
+    [
+     218.66929626464844,
+     28.693410873413086,
+     731.6146850585938,
+     40.69340896606445
+    ],
+    [
+     218.66929626464844,
+     43.09337615966797,
+     599.4779052734375,
+     55.0933723449707
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     218.67,
+     24.44,
+     277.35,
+     24.44
+    ]
+   ],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>: Give each player 1 marker (e.g. cereal, pasta or beans) and place on START. Players take turns rolling one die and moving their marker that number of spaces. If you land on a square with instructions, follow them. The first player to reach FINISH is the winner.",
+   "es": "<b><u>Instrucciones</u></b>: Den a cada jugador 1 ficha (p. ej., cereal, pasta o frijoles) y colóquenla en SALIDA. Los jugadores se turnan para lanzar un dado y mover su ficha ese número de casillas. Si caes en una casilla con instrucciones, síguelas. El primer jugador en llegar a la META gana."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     379.2594909667969,
+     583.7051391601562,
+     431.352294921875,
+     593.6680908203125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 9.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2023",
+   "es": "©SLAM 2023"
+  }
+ ]
+}

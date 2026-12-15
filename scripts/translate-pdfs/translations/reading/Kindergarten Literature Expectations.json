@@ -1,0 +1,537 @@
+{
+ "source": "reading/Kindergarten Literature Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     163.22802734375,
+     130.3972930908203,
+     452.2519226074219,
+     145.80673217773438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     163.2,
+     144.24,
+     448.8,
+     145.68
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Kindergarten Reading: Literature Expectations</u></b>",
+   "es": "<b><u>Lectura en kínder: expectativas de literatura</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     162.5572967529297,
+     532.4706420898438,
+     177.96673583984375
+    ],
+    [
+     72.0,
+     178.63729858398438,
+     257.4321594238281,
+     194.04673767089844
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     222.31729125976562,
+     98.81105041503906,
+     237.7267303466797
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     236.16,
+     95.28,
+     237.6
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": "<b><u>Otoño</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     239.25265502929688,
+     436.512939453125,
+     253.59938049316406
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can describe what they see while looking at pictures in a book",
+   "es": "Describe lo que ve al mirar las ilustraciones de un libro"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     255.3326416015625,
+     534.1148071289062,
+     269.6793518066406
+    ],
+    [
+     108.0,
+     270.212646484375,
+     277.2693176269531,
+     284.5593566894531
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Understands that there are main characters in a story, and with teacher assistance, can identify the main characters",
+   "es": "Entiende que un cuento tiene personajes principales y, con ayuda del maestro, los identifica"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     286.0526428222656,
+     495.630615234375,
+     300.39935302734375
+    ],
+    [
+     108.0,
+     300.9326477050781,
+     301.4983215332031,
+     315.27935791015625
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting, can discuss the illustrations in a book and make personal connections to the pictures and story",
+   "es": "Con indicaciones, conversa sobre las ilustraciones de un libro y hace conexiones personales con las imágenes y el cuento"
+  },
+  {
+   "id": "p1-6b",
+   "page": 1,
+   "lines": [
+    [
+     90,
+     316.0,
+     442.0,
+     330.5
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With assistance, can ask and answer questions in a nonfiction book",
+   "es": "Con ayuda, hace y responde preguntas sobre un libro informativo"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     361.997314453125,
+     115.9419174194336,
+     377.40673828125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     375.84,
+     112.56,
+     377.28
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": "<b><u>Primavera</u></b>"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     378.9326477050781,
+     359.28094482421875,
+     393.27935791015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Participates in discussion with adults and peers",
+   "es": "Participa en conversaciones con adultos y compañeros"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     394.77264404296875,
+     525.6784057617188,
+     409.1193542480469
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can actively engage in reading group activities with purpose and understanding",
+   "es": "Participa activamente en las actividades de lectura en grupo, con propósito y comprensión"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     410.8526611328125,
+     538.5834350585938,
+     425.1993713378906
+    ],
+    [
+     108.0,
+     425.732666015625,
+     153.839111328125,
+     440.0793762207031
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Confirms understanding of read aloud through conversation or expressing ideas in drawing",
+   "es": "Demuestra que entendió una lectura en voz alta conversando o expresando sus ideas con un dibujo"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     441.5726623535156,
+     461.41485595703125,
+     455.91937255859375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Learn new vocabulary words used in the classroom and apply them",
+   "es": "Aprende palabras nuevas que se usan en el salón y las aplica"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     457.41265869140625,
+     369.7293395996094,
+     471.7593688964844
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Understands the meaning of author and illustrator",
+   "es": "Entiende qué es un autor y qué es un ilustrador"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     473.2526550292969,
+     380.57733154296875,
+     487.599365234375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Knows that a story has a beginning, middle and end",
+   "es": "Sabe que un cuento tiene un principio, un desarrollo y un final"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     489.3326416015625,
+     474.97967529296875,
+     503.6793518066406
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting and support, can identify main characters and setting",
+   "es": "Con indicaciones y apoyo, identifica a los personajes principales y el escenario"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     505.172607421875,
+     536.3677978515625,
+     519.5193481445312
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting and support, can retell parts of a story (beginning, middle or end)",
+   "es": "Con indicaciones y apoyo, vuelve a contar partes de un cuento (principio, desarrollo o final)"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     521.0126342773438,
+     519.3751220703125,
+     535.359375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting and support, can answer oral factual and inferential questions",
+   "es": "Con indicaciones y apoyo, responde oralmente preguntas literales y de inferencia"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     536.8526611328125,
+     540.365966796875,
+     551.1994018554688
+    ],
+    [
+     108.0,
+     551.732666015625,
+     272.2418212890625,
+     566.0794067382812
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting and support, can explain the relationship between the pictures and the text that appear in the book",
+   "es": "Con indicaciones y apoyo, explica la relación entre las ilustraciones y el texto del libro"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     567.8126220703125,
+     406.5201416015625,
+     582.1593627929688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can connect the text to prior experiences and knowledge",
+   "es": "Relaciona el texto con experiencias y conocimientos previos"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     583.6526489257812,
+     495.3294372558594,
+     597.9993896484375
+    ],
+    [
+     108.0,
+     598.5326538085938,
+     206.91188049316406,
+     612.87939453125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can identify the main topic of a nonfiction book and identify a key fact in nonfiction sources",
+   "es": "Identifica el tema principal de un libro informativo y un dato clave en fuentes informativas"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     614.3726806640625,
+     500.36822509765625,
+     628.7194213867188
+    ],
+    [
+     108.0,
+     629.252685546875,
+     243.02371215820312,
+     643.5994262695312
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can use a combination of drawing, dictating and writing to answer reading comprehension questions",
+   "es": "Usa una combinación de dibujo, dictado y escritura para responder preguntas de comprensión lectora"
+  }
+ ]
+}

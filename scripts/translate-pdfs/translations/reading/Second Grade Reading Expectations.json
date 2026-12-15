@@ -1,0 +1,645 @@
+{
+ "source": "reading/Second Grade Reading Expectations.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     204.7041015625,
+     131.49266052246094,
+     410.53582763671875,
+     145.83938598632812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     204.72,
+     144.48,
+     407.28,
+     145.68
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Second Grade Reading Expectations</u></b>",
+   "es": "<b><u>Expectativas de lectura en segundo grado</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     160.3972930908203,
+     532.4706420898438,
+     175.80673217773438
+    ],
+    [
+     72.0,
+     176.477294921875,
+     257.4321594238281,
+     191.88673400878906
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 13.92,
+   "color": 0,
+   "align": "left",
+   "en": "This list is to be used as a general framework. Each school or school district may have their own set of guidelines.",
+   "es": "Esta lista debe usarse como un marco general. Cada escuela o distrito escolar puede tener sus propias pautas."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     221.25265502929688,
+     100.154541015625,
+     235.59938049316406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     234.24,
+     93.6,
+     235.44
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fall</u></b>",
+   "es": "<b><u>Otoño</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     237.0926513671875,
+     384.5574951171875,
+     251.4393768310547
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can decode CVC words (e.g. sad, ten, wig, job, bus)",
+   "es": "Descifra palabras CVC (p. ej., sad, ten, wig, job, bus)"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     252.93264770507812,
+     363.9654846191406,
+     267.27935791015625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read words with digraphs (e.g. <b>sh</b>ip or ra<b>ck</b>)",
+   "es": "Lee palabras con dígrafos (p. ej., <b>sh</b>ip o ra<b>ck</b>)"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     268.77264404296875,
+     352.400146484375,
+     283.1193542480469
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read words with blends (e.g. <b>cl</b>ap or he<b>lp</b>)",
+   "es": "Lee palabras con grupos consonánticos (p. ej., <b>cl</b>ap o he<b>lp</b>)"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     284.6126403808594,
+     510.7777404785156,
+     298.9593505859375
+    ],
+    [
+     108.0,
+     299.2356262207031,
+     537.90087890625,
+     314.0793762207031
+    ],
+    [
+     108.0,
+     314.6126708984375,
+     157.101806640625,
+     328.9593811035156
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read a decodable sentence following first grade sounds and patterns Can recognize and read all the words on the Kindergarten and 1st grade high frequency word list",
+   "es": "Lee una oración decodificable que sigue los sonidos y patrones de primer grado. Reconoce y lee todas las palabras de las listas de palabras de uso frecuente de kínder y primer grado"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     330.45263671875,
+     416.78448486328125,
+     344.7993469238281
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read with sufficient fluency to support comprehension",
+   "es": "Lee con suficiente fluidez para apoyar la comprensión"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     346.29266357421875,
+     514.8240356445312,
+     360.6393737792969
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to use text to confirm or self-correct words, rereading as necessary",
+   "es": "Empieza a usar el texto para confirmar o corregir palabras por sí mismo, releyendo cuando es necesario"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     361.6355895996094,
+     506.63641357421875,
+     376.4793395996094
+    ],
+    [
+     108.0,
+     377.2526550292969,
+     149.49732971191406,
+     391.599365234375
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting and support, can read informational texts appropriate for 1st graders",
+   "es": "Con indicaciones y apoyo, lee textos informativos adecuados para primer grado"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     393.0926513671875,
+     525.98388671875,
+     407.4393615722656
+    ],
+    [
+     108.0,
+     407.97265625,
+     521.235107421875,
+     422.3193664550781
+    ],
+    [
+     108.0,
+     422.8526611328125,
+     144.80006408691406,
+     437.1993713378906
+    ]
+   ],
+   "bullets": [
+    true,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Applies decoding skills…uses their knowledge of letter/sound correspondence.. when writing (I left my bag in the truck might be written as “i lef mi bag in the truc.”)",
+   "es": "Aplica sus habilidades de decodificación y lo que sabe de la correspondencia entre letras y sonidos al escribir (“I left my bag in the truck” podría escribirse “i lef mi bag in the truc.”)"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     438.9326477050781,
+     522.2921142578125,
+     453.27935791015625
+    ],
+    [
+     108.0,
+     453.8126525878906,
+     172.61549377441406,
+     468.15936279296875
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With prompting and an editing checklist, can edit writing for capitalization and punctuation",
+   "es": "Con indicaciones y una lista de revisión, corrige las mayúsculas y la puntuación de lo que escribe"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     483.5726318359375,
+     112.81175994873047,
+     497.9193420410156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     496.56,
+     109.68,
+     497.76
+    ]
+   ],
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Spring</u></b>",
+   "es": "<b><u>Primavera</u></b>"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     499.65264892578125,
+     440.55645751953125,
+     513.9993896484375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read words with glued sounds with -ng or -nk (s<b>ang</b>, p<b>ink</b>)",
+   "es": "Lee palabras con los sonidos unidos -ng o -nk (s<b>ang</b>, p<b>ink</b>)"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     515.49267578125,
+     399.1062927246094,
+     529.8394165039062
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read words with the VCE Syllable (e.g. t<b>a</b>k<b>e</b>, l<b>i</b>m<b>e</b>)",
+   "es": "Lee palabras con sílabas VCE (vocal-consonante-e) (p. ej., t<b>a</b>k<b>e</b>, l<b>i</b>m<b>e</b>)"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     531.3326416015625,
+     526.4346313476562,
+     545.6793823242188
+    ],
+    [
+     108.0,
+     546.212646484375,
+     311.2545471191406,
+     560.5593872070312
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Beginning to understand that words can have a suffix and knows how to decode these words (thick<b>er</b>, jump<b>ing</b>, rest<b>ed</b>)",
+   "es": "Empieza a entender que las palabras pueden tener sufijos y sabe descifrarlas (thick<b>er</b>, jump<b>ing</b>, rest<b>ed</b>)"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     562.0526123046875,
+     519.8517456054688,
+     576.3993530273438
+    ],
+    [
+     108.0,
+     577.172607421875,
+     235.768310546875,
+     591.5193481445312
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can recognize the r-controlled syllables (ar-harm, or-fork) and common vowel teams (ea-team, oi-boil)",
+   "es": "Reconoce las sílabas con r (ar: harm, or: fork) y combinaciones de vocales comunes (ea: team, oi: boil)"
+  },
+  {
+   "id": "p1-18",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     593.0126342773438,
+     520.7741088867188,
+     607.359375
+    ],
+    [
+     108.0,
+     607.8926391601562,
+     171.87281799316406,
+     622.2393798828125
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read 2 syllable words that have closed syllables or VCE syllables (n<b>a</b>pk<b>i</b>n, ch<b>e</b>ckm<b>a</b>t<b>e</b>)",
+   "es": "Lee palabras de 2 sílabas con sílabas cerradas o sílabas VCE (n<b>a</b>pk<b>i</b>n, ch<b>e</b>ckm<b>a</b>t<b>e</b>)"
+  },
+  {
+   "id": "p1-19",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     623.235595703125,
+     528.3240356445312,
+     638.0794067382812
+    ],
+    [
+     108.0,
+     638.8526611328125,
+     241.2019500732422,
+     653.1994018554688
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Can read all the words on the 2nd grade high frequency word list (learn, brought, enough, piece, tomorrow",
+   "es": "Lee todas las palabras de la lista de palabras de uso frecuente de segundo grado (learn, brought, enough, piece, tomorrow)"
+  },
+  {
+   "id": "p1-20",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     654.692626953125,
+     468.38446044921875,
+     669.0393676757812
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Read with sufficient accuracy and fluency to support comprehension",
+   "es": "Lee con suficiente precisión y fluidez para apoyar la comprensión"
+  },
+  {
+   "id": "p1-21",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     670.5326538085938,
+     415.7625427246094,
+     684.87939453125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Read orally with accuracy, appropriate rate and expression",
+   "es": "Lee en voz alta con precisión, a un ritmo adecuado y con expresión"
+  },
+  {
+   "id": "p1-22",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     686.3726806640625,
+     464.62030029296875,
+     700.7194213867188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Use context to self-correct word recognition, rereading as necessary",
+   "es": "Usa el contexto para corregir por sí mismo el reconocimiento de palabras, releyendo cuando es necesario"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     72.91561889648438,
+     532.058349609375,
+     87.75938415527344
+    ],
+    [
+     108.0,
+     88.29266357421875,
+     228.925537109375,
+     102.6393814086914
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Applies decoding skills in their writing and correctly spells words that follow 2nd grade spelling patterns",
+   "es": "Aplica sus habilidades de decodificación al escribir y escribe correctamente las palabras que siguen los patrones de ortografía de segundo grado"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     108.0,
+     104.13265991210938,
+     510.7369689941406,
+     118.47937774658203
+    ],
+    [
+     108.0,
+     119.25265502929688,
+     152.40455627441406,
+     133.59938049316406
+    ]
+   ],
+   "bullets": [
+    true,
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "With an editing checklist, can edit writing for capitalization, punctuation and spelling",
+   "es": "Con una lista de revisión, corrige las mayúsculas, la puntuación y la ortografía de lo que escribe"
+  }
+ ]
+}

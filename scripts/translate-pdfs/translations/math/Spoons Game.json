@@ -1,0 +1,565 @@
+{
+ "source": "math/Spoons Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     283.7229309082031,
+     112.63057708740234,
+     330.9079284667969,
+     128.45474243164062
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     283.68,
+     125.52,
+     328.32,
+     125.76
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Spoons</u></b>",
+   "es": "<b><u>Cucharas</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     241.03057861328125,
+     131.31544494628906,
+     256.854736328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     253.92,
+     128.64,
+     254.16
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     256.81201171875,
+     530.2901611328125,
+     271.4640197753906
+    ],
+    [
+     72.0,
+     271.4520263671875,
+     527.5428466796875,
+     286.1040344238281
+    ],
+    [
+     72.0,
+     286.0920104980469,
+     530.3482666015625,
+     300.7440185546875
+    ],
+    [
+     72.0,
+     300.73199462890625,
+     322.81488037109375,
+     315.3840026855469
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The goal of the game is to be quick and observant! Players try to collect four of a kind. As soon as a player has four of a kind, they grab a spoon. All the other players race to grab a spoon. The player left without a spoon is out for the next round. Play continues until only one player remains and that player is the winner.",
+   "es": "¡El objetivo del juego es ser rápido y observador! Los jugadores intentan juntar cuatro cartas iguales. En cuanto un jugador tiene cuatro iguales, agarra una cuchara. Todos los demás corren a agarrar una cuchara. El jugador que se queda sin cuchara queda fuera en la siguiente ronda. Se sigue jugando hasta que solo quede un jugador, que es el ganador."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     330.0705871582031,
+     132.76271057128906,
+     345.8947448730469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     342.96,
+     127.44,
+     343.2
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Materials</u></b>",
+   "es": "<b><u>Materiales</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     345.85198974609375,
+     314.7640686035156,
+     360.5039978027344
+    ],
+    [
+     72.0,
+     360.49200439453125,
+     266.20751953125,
+     375.1440124511719
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Spoons (one fewer than the number of players) Deck of playing cards (remove jokers)",
+   "es": "Cucharas (una menos que el número de jugadores)<br>Una baraja de cartas (sin comodines)"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     390.070556640625,
+     135.9193878173828,
+     405.89471435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     402.96,
+     133.44,
+     403.2
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     405.85198974609375,
+     383.2425537109375,
+     420.5039978027344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Have everyone sit around a table or in a circle on the ﬂoor.",
+   "es": "1. Siéntense todos alrededor de una mesa o en círculo en el piso."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     435.13201904296875,
+     327.1332092285156,
+     449.7840270996094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. ShuIle the cards. Each player gets four cards.",
+   "es": "2. Barajen las cartas. Cada jugador recibe cuatro cartas."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     464.4120178222656,
+     453.5318298339844,
+     479.06402587890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Place the rest of the deck face down in the middle. This is the draw pile.",
+   "es": "3. Pongan el resto de la baraja boca abajo en el centro. Esta es la pila para robar."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     493.6920166015625,
+     384.3031311035156,
+     508.3440246582031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Next to the draw pile, make space for face-up discard pile.",
+   "es": "4. Junto a la pila para robar, dejen espacio para una pila de descarte boca arriba."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     522.9719848632812,
+     400.87945556640625,
+     537.6239624023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Put the spoons in the center where everyone can reach them.",
+   "es": "5. Pongan las cucharas en el centro, donde todos las alcancen."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     552.2520141601562,
+     399.5315856933594,
+     566.9039916992188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Choose someone to start. Play moves clockwise (to the left).",
+   "es": "6. Elijan quién empieza. El juego sigue en el sentido de las agujas del reloj (hacia la izquierda)."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     581.5320434570312,
+     512.0485229492188,
+     596.1840209960938
+    ],
+    [
+     72.0,
+     596.1719970703125,
+     533.72900390625,
+     610.823974609375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. The ﬁrst player draws one card from the draw pile. They now have ﬁve cards in their hand. They decide which card they don’t want and place it face up creating a discard pile.",
+   "es": "7. El primer jugador roba una carta de la pila. Ahora tiene cinco cartas en la mano. Decide qué carta no quiere y la pone boca arriba para empezar la pila de descarte."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     625.4519653320312,
+     221.65280151367188,
+     640.1039428710938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "8. The next player can either:",
+   "es": "8. El siguiente jugador puede:"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     640.81201171875,
+     322.60992431640625,
+     655.4639892578125
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Take the top card from the discard pile, or",
+   "es": "Tomar la carta de arriba de la pila de descarte, o"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     656.4119873046875,
+     294.1684875488281,
+     671.06396484375
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Draw a new card from the draw pile.",
+   "es": "Robar una carta nueva de la pila para robar."
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     685.6919555664062,
+     472.28759765625,
+     700.3439331054688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "9. Play continues until someone gets four of a kind. That player takes a spoon.",
+   "es": "9. Se sigue jugando hasta que alguien junte cuatro cartas iguales. Ese jugador toma una cuchara."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.01202392578125,
+     469.33441162109375,
+     86.66402435302734
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "10. As soon as one player takes a spoon, everyone else races to grab one too.",
+   "es": "10. En cuanto un jugador toma una cuchara, todos los demás corren a agarrar una también."
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     101.29202270507812,
+     392.5356140136719,
+     115.94402313232422
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>*</b>11. The player left without a spoon is out until the next round.",
+   "es": "<b>*</b>11. El jugador que se queda sin cuchara queda fuera hasta la siguiente ronda."
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     130.572021484375,
+     517.69677734375,
+     145.22402954101562
+    ],
+    [
+     72.0,
+     145.21200561523438,
+     252.93600463867188,
+     159.864013671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "12. Remove another spoon and play again following the above directions until only one player remains. That is the winner!",
+   "es": "12. Quiten otra cuchara y vuelvan a jugar siguiendo las instrucciones anteriores hasta que solo quede un jugador. ¡Ese es el ganador!"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     174.5505828857422,
+     187.36526489257812,
+     190.37474060058594
+    ],
+    [
+     72.0,
+     190.33201599121094,
+     518.154052734375,
+     204.98402404785156
+    ],
+    [
+     72.0,
+     204.97201538085938,
+     522.6719360351562,
+     219.6240234375
+    ],
+    [
+     72.0,
+     219.6120147705078,
+     115.32270812988281,
+     234.26402282714844
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [
+    [
+     78.0,
+     187.44,
+     184.8,
+     187.68
+    ]
+   ],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "*<b><u>Game Adjustment</u></b> Instead of being out, the player without a spoon can do a fun challenge (like hopping or saying a silly word) and then can join in the next round. There is no single winner for this version.",
+   "es": "*<b><u>Variante del juego</u></b><br>En lugar de quedar fuera, el jugador sin cuchara puede hacer un reto divertido (como saltar en un pie o decir una palabra chistosa) y luego volver a jugar en la siguiente ronda. En esta versión no hay un solo ganador."
+  }
+ ]
+}

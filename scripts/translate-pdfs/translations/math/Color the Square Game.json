@@ -1,0 +1,500 @@
+{
+ "source": "math/Color the Square Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     256.2249450683594,
+     136.87057495117188,
+     358.4059143066406,
+     152.69473266601562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     256.32,
+     149.76,
+     355.68,
+     150.0
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Color the Square</u></b>",
+   "es": "<b><u>Colorea el cuadrado</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     181.9320068359375,
+     126.8774185180664,
+     196.58401489257812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     193.68,
+     124.56,
+     193.92
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     196.57200622558594,
+     525.4204711914062,
+     211.22401428222656
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "To be the first player to color three numbers in a row (across, up and down, or diagonal).",
+   "es": "Ser el primer jugador en colorear tres números en línea (horizontal, vertical o diagonal)."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     240.49200439453125,
+     169.04734802246094,
+     255.14401245117188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     252.24,
+     166.56,
+     252.48
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     255.13201904296875,
+     303.9888000488281,
+     269.7840270996094
+    ],
+    [
+     72.0,
+     269.7720031738281,
+     336.95953369140625,
+     284.42401123046875
+    ],
+    [
+     72.0,
+     284.4120178222656,
+     249.0921630859375,
+     299.06402587890625
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Color the Square Game Board (on next page) 2 Color Pencils/Crayons (one color for each player) Deck of Cards (remove the jokers)",
+   "es": "Tablero de Colorea el cuadrado (en la página siguiente)<br>2 lápices de colores o crayones (un color por jugador)<br>Una baraja de cartas (sin comodines)"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     328.33203125,
+     131.3246612548828,
+     342.9840393066406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     340.08,
+     128.88,
+     340.32
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     342.9720153808594,
+     339.3208923339844,
+     357.6240234375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Shuffle the deck of cards and place it facedown.",
+   "es": "1. Barajen las cartas y pónganlas boca abajo."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     372.25201416015625,
+     514.1057739257812,
+     386.9040222167969
+    ],
+    [
+     72.0,
+     386.89202880859375,
+     262.27008056640625,
+     401.5440368652344
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Each player draws one card. The player with the higher number goes first (Aces = 1, Jacks = 11, Queens = 12, Kings = 13).",
+   "es": "2. Cada jugador saca una carta. Empieza el jugador con el número más alto (As = 1, J = 11, Q = 12, K = 13)."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     416.1719970703125,
+     335.6409606933594,
+     430.8240051269531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. Reshuffle the deck and place it face down again.",
+   "es": "3. Vuelvan a barajar y pongan las cartas boca abajo otra vez."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     445.6920166015625,
+     531.96240234375,
+     460.3440246582031
+    ],
+    [
+     72.0,
+     460.3320007324219,
+     261.6429748535156,
+     474.9840087890625
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. Player 1 draws the top card and say its value out loud. They then say the number that is one less than the card. For example:",
+   "es": "4. El jugador 1 saca la carta de arriba y dice su valor en voz alta. Luego dice el número que es uno menos que la carta. Por ejemplo:"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     475.6920166015625,
+     162.72506713867188,
+     490.3440246582031
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "“I got a 7.”",
+   "es": "“Me salió un 7”."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     493.4519958496094,
+     439.65673828125,
+     508.10400390625
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Then they say the number that is one less, “One less than 7 is 6.”",
+   "es": "Luego dice el número que es uno menos: “Uno menos que 7 es 6”."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     511.21197509765625,
+     255.53158569335938,
+     525.8639526367188
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6 is the number for this turn.",
+   "es": "6 es el número de este turno."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     536.1719970703125,
+     522.5642700195312,
+     550.823974609375
+    ],
+    [
+     72.0,
+     550.81201171875,
+     231.67819213867188,
+     565.4639892578125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Player 1 finds that number on the game board and colors in one of the squares. Each square can only be used once!",
+   "es": "5. El jugador 1 busca ese número en el tablero y colorea uno de los cuadrados. ¡Cada cuadrado se puede usar una sola vez!"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     580.0919799804688,
+     342.6079406738281,
+     594.7439575195312
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Player 2 takes their turn following the same steps.",
+   "es": "5. El jugador 2 juega su turno siguiendo los mismos pasos."
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     609.3720092773438,
+     523.76708984375,
+     624.0239868164062
+    ],
+    [
+     72.0,
+     624.0120239257812,
+     134.41844177246094,
+     638.6640014648438
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. If your number has no uncolored squares left, your turn is over and play passes to the next player.",
+   "es": "6. Si ya no quedan cuadrados sin colorear con tu número, tu turno termina y le toca al siguiente jugador."
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     653.2919921875,
+     510.3143615722656,
+     667.9439697265625
+    ],
+    [
+     72.0,
+     667.9320068359375,
+     286.1937561035156,
+     682.583984375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. Keep taking turns until one player has three colored squares in a row (horizontally, vertically or diagonally). That player wins!",
+   "es": "7. Sigan turnándose hasta que un jugador tenga tres cuadrados coloreados en línea (horizontal, vertical o diagonal). ¡Ese jugador gana!"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     234.0,
+     72.764892578125,
+     549.74658203125,
+     122.02189636230469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 39.0,
+   "color": 16749312,
+   "align": "center",
+   "en": "<b>Color the Square</b>",
+   "es": "<b>Colorea el cuadrado</b>"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     373.474609375,
+     573.248291015625,
+     419.2826232910156,
+     583.0162963867188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 8.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2021",
+   "es": "©SLAM 2021"
+  }
+ ]
+}

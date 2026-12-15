@@ -1,0 +1,136 @@
+{
+ "source": "math/Doubles Race Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     51.041038513183594,
+     21.507328033447266,
+     230.62509155273438,
+     59.875328063964844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "HelveticaNeue-CondensedB",
+   "size": 32.0,
+   "color": 9713663,
+   "align": "left",
+   "en": "<b>Doubles Race</b>",
+   "es": "<b>Carrera de dobles</b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     251.65390014648438,
+     22.06549835205078,
+     674.1148071289062,
+     38.06549835205078
+    ],
+    [
+     251.65390014648438,
+     41.26551055908203,
+     686.5549926757812,
+     57.26551055908203
+    ],
+    [
+     251.65390014648438,
+     60.46552276611328,
+     686.531494140625,
+     76.46552276611328
+    ],
+    [
+     251.65390014648438,
+     79.66547393798828,
+     450.6304931640625,
+     95.66547393798828
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 16.0,
+   "color": 0,
+   "align": "left",
+   "en": "Roll a die. Move that number of spaces. Solve the doubles fact on that space. Have the other player check your answer. If you are correct, you may stay on your space. If you are not correct, move back 1 space.",
+   "es": "Lanza un dado. Avanza ese número de casillas. Resuelve la suma de dobles de esa casilla. Pide al otro jugador que revise tu respuesta. Si es correcta, te quedas en esa casilla. Si no es correcta, retrocede 1 casilla."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     671.1867065429688,
+     136.8660888671875,
+     743.3026123046875,
+     158.8660888671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "START",
+   "es": "SALIDA"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     579.7459106445312,
+     375.61077880859375,
+     651.8544921875,
+     397.61077880859375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "FINISH",
+   "es": "META"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     371.7940979003906,
+     558.7362670898438,
+     423.88690185546875,
+     568.69921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "TimesNewRomanPSMT",
+   "size": 9.0,
+   "color": 0,
+   "align": "center",
+   "en": "©SLAM 2025",
+   "es": "©SLAM 2025"
+  }
+ ]
+}

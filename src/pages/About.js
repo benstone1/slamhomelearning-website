@@ -1,7 +1,9 @@
 import React from 'react';
 import { motion } from "framer-motion";
+import { useLanguage } from '../i18n/LanguageContext';
 
 function About() {
+  const { t } = useLanguage();
   return (
     <div className="min-h-screen bg-gradient-to-b from-sky-50 to-emerald-50">
       {/* Hero Section */}
@@ -14,7 +16,7 @@ function About() {
             className="text-center"
           >
             <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: '#1E90D2' }}>
-              About Us
+              {t('about.title')}
             </h1>
           </motion.div>
         </div>
@@ -28,26 +30,16 @@ function About() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="bg-white rounded-2xl shadow-lg p-8 border border-gray-100 mb-12"
         >
-          <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>About SLAM</h2>
+          <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>{t('about.slam.title')}</h2>
           <div className="space-y-6 text-gray-700 leading-relaxed">
             <p>
-              SLAM was originally created to address the needs of the youngest learners from kindergarten 
-              through second grade, who were at risk of falling behind. A community-based afterschool 
-              program was created which provided small-group instruction in reading and math giving students 
-              a chance to strengthen their skills, while also fostering a sense of what it means to be in a 
-              learning community. In addition to math and reading skills, students also practiced soft skills 
-              such as waiting patiently and sharing materials, skills often not prevalent in one-to-one tutoring 
-              programs.
+              {t('about.slam.p1')}
             </p>
             <p>
-              During the pandemic parents began sharing that they weren't always sure how best to support 
-              their children at home. These conversations planted the seeds for expanding SLAM beyond the 
-              afterschool space.
+              {t('about.slam.p2')}
             </p>
             <p>
-              Today, SLAM has shifted its focus to create a home learning platform. Its mission is to provide 
-              this support free to families so they feel they have the guidance and tools needed to support their 
-              child's academic learning with confidence.
+              {t('about.slam.p3')}
             </p>
           </div>
         </motion.div>
@@ -68,22 +60,16 @@ function About() {
               />
             </div>
             <div className="flex-1">
-              <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>About Jeannine Cleary (Co-Founder)</h2>
+              <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>{t('about.jeannine.title')}</h2>
               <div className="space-y-6 text-gray-700 leading-relaxed">
             <p>
-              Jeannine is a dedicated advocate for educational equity, with extensive experience supporting 
-              children with diverse learning needs. As a parent, she actively guided her children through their 
-              academic journeys, leveraging advocacy, research and deep involvement in the IEP (Individual 
-              Education Plan) process to help them achieve their goals.
+              {t('about.jeannine.p1')}
             </p>
             <p>
-              Her commitment to educational empowerment extends to roles as a board member of VOCEL (Viewing Our Children as 
-              Emerging Leaders) and the Adult Down Syndrome Center (ADSC).
+              {t('about.jeannine.p2')}
             </p>
             <p>
-              In addition to her leadership roles, Jeannine volunteers as a bilingual book buddy with 
-              SitStayRead and serves as a one-on-one tutor for first graders in an after-school program, 
-              continuing her hands-on support for young learners.
+              {t('about.jeannine.p3')}
             </p>
               </div>
             </div>
@@ -106,24 +92,16 @@ function About() {
               />
             </div>
             <div className="flex-1">
-              <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>About Lisbeth Stone (Co-Founder)</h2>
+              <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>{t('about.lisbeth.title')}</h2>
               <div className="space-y-6 text-gray-700 leading-relaxed">
             <p>
-              Lisbeth holds master's degrees in Teaching and in Learning Disabilities. With over 30 
-              years of experience in education, she has supported children from preschool through 
-              fifth grade who were struggling academically. Through this work, Lisbeth saw first-hand 
-              the power of early intervention, helping students catch up more quickly and maintain a 
-              positive sense of themselves as learners.
+              {t('about.lisbeth.p1')}
             </p>
             <p>
-              Lisbeth is now passionate about working with the youngest students (K-2) and their 
-              families. She believes that when parents have practical tools and clear guidance, they 
-              can make learning at home meaningful and joyful which will help their children thrive in 
-              school.
+              {t('about.lisbeth.p2')}
             </p>
             <p>
-              Outside of her professional work, Lisbeth volunteers as a mediator and enjoys spending time 
-              with family and friends. She also enjoys reading, hiking, cooking, and traveling.
+              {t('about.lisbeth.p3')}
             </p>
               </div>
             </div>
@@ -137,9 +115,9 @@ function About() {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="bg-white rounded-2xl shadow-lg p-8 border border-gray-100 mt-12 text-center"
         >
-          <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>Get in Touch</h2>
+          <h2 className="text-3xl font-bold mb-6" style={{ color: '#1E90D2' }}>{t('about.contact.title')}</h2>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Have questions or want to learn more about SLAM? We'd love to hear from you.
+            {t('about.contact.body')}
           </p>
           <a 
             href="mailto:hello@slamhomelearning.com"

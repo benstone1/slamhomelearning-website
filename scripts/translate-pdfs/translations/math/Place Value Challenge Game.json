@@ -1,0 +1,435 @@
+{
+ "source": "math/Place Value Challenge Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     240.26998901367188,
+     141.4305877685547,
+     374.3608703613281,
+     157.25474548339844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     240.24,
+     154.32,
+     371.76,
+     154.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Place Value Challenge</u></b>",
+   "es": "<b><u>Desafío del valor posicional</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     259.5105895996094,
+     131.31544494628906,
+     275.3347473144531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     272.4,
+     128.64,
+     272.64
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Objective</u></b>",
+   "es": "<b><u>Objetivo</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     275.3505859375,
+     522.39892578125,
+     291.17474365234375
+    ],
+    [
+     72.0,
+     291.1905822753906,
+     307.10736083984375,
+     307.0147399902344
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "To explore how changing the order of digits changes the value of a number and to practice comparing numbers in a fun way.",
+   "es": "Explorar cómo cambia el valor de un número al cambiar el orden de sus dígitos y practicar la comparación de números de forma divertida."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     323.110595703125,
+     176.08544921875,
+     338.93475341796875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     336.0,
+     173.52,
+     336.24
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>What You’ll Need</u></b>",
+   "es": "<b><u>Qué necesitan</u></b>"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     338.9505615234375,
+     369.0225524902344,
+     354.77471923828125
+    ],
+    [
+     72.0,
+     354.79058837890625,
+     101.45606231689453,
+     370.61474609375
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "Deck of playing Cards (Face cards and 10’s removed) 1 die",
+   "es": "Una baraja de cartas (sin figuras ni dieces)<br>1 dado"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     386.4705810546875,
+     136.1142578125,
+     402.29473876953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     399.36,
+     133.44,
+     399.6
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Directions</u></b>",
+   "es": "<b><u>Instrucciones</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     402.25201416015625,
+     327.1624755859375,
+     416.9040222167969
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Shu'le the deck of cards and place face down.",
+   "es": "1. Barajen las cartas y pónganlas boca abajo."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     436.3320007324219,
+     511.10809326171875,
+     450.9840087890625
+    ],
+    [
+     72.0,
+     453.13201904296875,
+     530.6058959960938,
+     467.7840270996094
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Each player turns over two cards and chooses which two-digit number to make (for example, 34 or 43). Once a player decides that number is locked and cannot be changed.",
+   "es": "2. Cada jugador voltea dos cartas y elige qué número de dos dígitos formar (por ejemplo, 34 o 43). Una vez que el jugador decide, ese número queda fijo y no se puede cambiar."
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     487.2120056152344,
+     213.2035675048828,
+     501.864013671875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. One player rolls the die.",
+   "es": "3. Un jugador lanza el dado."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     504.97198486328125,
+     412.9027099609375,
+     519.6239624023438
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If the die roll is 1, 2 or 3, the lower number wins that round.",
+   "es": "Si sale 1, 2 o 3, el número menor gana la ronda."
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     108.0,
+     522.7319946289062,
+     414.21527099609375,
+     537.3839721679688
+    ]
+   ],
+   "bullets": [
+    true
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "If the die roll is 4, 5 or 6, the higher number wins that round.",
+   "es": "Si sale 4, 5 o 6, el número mayor gana la ronda."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     556.5719604492188,
+     381.7132873535156,
+     571.2239379882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. The player who wins the most rounds is the grand winner.",
+   "es": "4. El jugador que gane más rondas es el gran ganador."
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     590.6520385742188,
+     179.47702026367188,
+     605.3040161132812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     602.4,
+     177.12,
+     602.64
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Challenge Versions</u></b>",
+   "es": "<b><u>Versiones de desafío</u></b>"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     605.2919921875,
+     180.51412963867188,
+     619.9439697265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>1. 3-Digit Challenge</b>",
+   "es": "<b>1. Desafío de 3 dígitos</b>"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     619.9320068359375,
+     363.6839904785156,
+     634.583984375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Players turn over three cards and make a 3-digit number.",
+   "es": "Los jugadores voltean tres cartas y forman un número de 3 dígitos."
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     649.2119750976562,
+     180.51412963867188,
+     663.8639526367188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>2. 4-Digit Challenge</b>",
+   "es": "<b>2. Desafío de 4 dígitos</b>"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     663.8519897460938,
+     357.4262390136719,
+     678.5039672851562
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Players turn over four cards and make a 4-digit number.",
+   "es": "Los jugadores voltean cuatro cartas y forman un número de 4 dígitos."
+  }
+ ]
+}

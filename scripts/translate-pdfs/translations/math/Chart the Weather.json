@@ -1,0 +1,150 @@
+{
+ "source": "math/Chart the Weather.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     251.87998962402344,
+     162.5505828857422,
+     362.7508850097656,
+     178.37474060058594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     251.76,
+     175.44,
+     360.24,
+     175.68
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Chart the Weather</u></b>",
+   "es": "<b><u>Registra el clima</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     332.6520080566406,
+     526.22900390625,
+     347.30401611328125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Chart the temperatures of a month and make note of the activities you did on weekends.",
+   "es": "Registren las temperaturas de un mes y anoten las actividades que hicieron los fines de semana."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     361.9320068359375,
+     540.6932983398438,
+     376.5840148925781
+    ],
+    [
+     72.0,
+     376.572021484375,
+     106.32270812988281,
+     391.2240295410156
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. Look up the predicted weather each morning and write the high and low temperature in a table.",
+   "es": "1. Busquen el pronóstico del tiempo cada mañana y escriban la temperatura máxima y mínima en una tabla."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     405.85198974609375,
+     532.0838012695312,
+     420.5039978027344
+    ],
+    [
+     72.0,
+     420.49200439453125,
+     103.88522338867188,
+     435.1440124511719
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. Then look outside to determine if it is a sunny, cloudy, or snowy day. Record that in your table.",
+   "es": "2. Luego miren afuera para decidir si es un día soleado, nublado o con nieve. Anótenlo en la tabla."
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     449.7720031738281,
+     530.9473876953125,
+     464.42401123046875
+    ],
+    [
+     72.0,
+     464.4120178222656,
+     519.5748901367188,
+     479.06402587890625
+    ],
+    [
+     72.0,
+     479.052001953125,
+     131.9105987548828,
+     493.7040100097656
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. After the month is over, look back at the table and talk about what you notice. Are there any patterns? Was the weather generally the same temperature? How often did the sun come out?",
+   "es": "3. Al terminar el mes, revisen la tabla y conversen sobre lo que observan. ¿Hay algún patrón? ¿La temperatura fue más o menos la misma? ¿Con qué frecuencia salió el sol?"
+  }
+ ]
+}

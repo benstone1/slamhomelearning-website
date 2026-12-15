@@ -1,0 +1,897 @@
+{
+ "source": "reading/Key Reading Terms.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     259.39752197265625,
+     126.33601379394531,
+     355.3144836425781,
+     140.98800659179688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     259.44,
+     139.2,
+     352.56,
+     139.92
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Key Reading Terms</u></b>",
+   "es": "<b><u>Términos clave de lectura</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     170.2560272216797,
+     172.70419311523438,
+     184.90802001953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     183.12,
+     167.28,
+     183.84
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Phonics Instruc6on</u></b>",
+   "es": "<b><u>Enseñanza de la fonética (phonics)</u></b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     184.89602661132812,
+     534.8411865234375,
+     199.5480194091797
+    ],
+    [
+     72.0,
+     199.53602600097656,
+     320.7648010253906,
+     214.18801879882812
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Teaches children the rela.onship between the le3ers (graphemes) of wri3en language and the individual sounds (phonemes) of spoken language.",
+   "es": "Enseña a los niños la relación entre las letras (grafemas) del lenguaje escrito y los sonidos individuales (fonemas) del lenguaje hablado."
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     228.81602478027344,
+     512.981689453125,
+     243.468017578125
+    ],
+    [
+     72.0,
+     243.69602966308594,
+     531.3731079101562,
+     258.3480224609375
+    ],
+    [
+     72.0,
+     258.33599853515625,
+     391.3644104003906,
+     272.9880065917969
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "These programs follow the direct teaching of a set of le3er-sound rela.onships in a clearly deﬁned sequence. Direct Instruc.on is a hallmark of this kind of program with a belief that all concepts must be explicitly taught, nothing is leE to guess work.",
+   "es": "Estos programas enseñan directamente un conjunto de relaciones entre letras y sonidos en una secuencia claramente definida. La enseñanza directa es característica de este tipo de programa, que parte de la idea de que todos los conceptos deben enseñarse de forma explícita y nada se deja a la adivinanza."
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     287.6159973144531,
+     532.881591796875,
+     302.26800537109375
+    ],
+    [
+     72.0,
+     302.2560119628906,
+     529.7149047851562,
+     316.90802001953125
+    ],
+    [
+     72.0,
+     316.89599609375,
+     164.28427124023438,
+     331.5480041503906
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Research has shown that a systema.c program that follows the direct teaching of le3er/sound rela.onships in a clearly deﬁned sequence that is explicitly taught is the most eﬀec.ve way to learn how to read.",
+   "es": "Las investigaciones han demostrado que un programa sistemático, que enseña de forma directa y explícita las relaciones entre letras y sonidos en una secuencia claramente definida, es la forma más eficaz de aprender a leer."
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     346.1759948730469,
+     127.15926361083984,
+     360.8280029296875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     359.04,
+     121.68,
+     359.76
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>CVC Word</u></b>",
+   "es": "<b><u>Palabra CVC</u></b>"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     360.81597900390625,
+     303.2920837402344,
+     375.4679870605469
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A word that has a consonant-vowel-consonant.",
+   "es": "Una palabra formada por consonante-vocal-consonante."
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     390.09600830078125,
+     198.19834899902344,
+     404.7480163574219
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     402.96,
+     195.6,
+     403.68
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Base Word or Root Word</u></b>",
+   "es": "<b><u>Palabra base o raíz</u></b>"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     404.73602294921875,
+     507.861083984375,
+     419.3880310058594
+    ],
+    [
+     72.0,
+     419.3760070800781,
+     115.99130249023438,
+     434.02801513671875
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The main part of a word in which a preﬁx and/or suﬃx may be added (e.g. <b>write</b>, <b>re</b>write, writ<b>ing</b>).",
+   "es": "La parte principal de una palabra a la que se le puede agregar un prefijo o un sufijo (p. ej., <b>write</b>, <b>re</b>write, writ<b>ing</b>)."
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     448.656005859375,
+     103.30574035644531,
+     463.3080139160156
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     461.52,
+     100.56,
+     462.24
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Blend</u></b>",
+   "es": "<b><u>Grupo consonántico (blend)</u></b>"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     463.2959899902344,
+     536.9976196289062,
+     477.947998046875
+    ],
+    [
+     72.0,
+     477.9360046386719,
+     241.03622436523438,
+     492.5880126953125
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Two consonant sounds commonly found together in words, with the consonants retaining their separate sounds (e.g. <b>fr</b>og or la<b>st</b>).",
+   "es": "Dos sonidos consonantes que suelen aparecer juntos en las palabras, y cada consonante conserva su propio sonido (p. ej., <b>fr</b>og o la<b>st</b>)."
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     507.21600341796875,
+     113.71785736083984,
+     521.8680419921875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     520.08,
+     111.12,
+     520.8
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Digraph</u></b>",
+   "es": "<b><u>Dígrafo</u></b>"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     521.8560180664062,
+     478.1181640625,
+     536.508056640625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Two consonants represent one single speech sound (<b>ch</b>op, wi<b>sh</b>, <b>th</b>at, <b>wh</b>en, ba<b>ck</b>).",
+   "es": "Dos consonantes que representan un solo sonido (<b>ch</b>op, wi<b>sh</b>, <b>th</b>at, <b>wh</b>en, ba<b>ck</b>)."
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     551.135986328125,
+     113.14363098144531,
+     565.7880249023438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     564.0,
+     110.4,
+     564.72
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Syllable</u></b>",
+   "es": "<b><u>Sílaba</u></b>"
+  },
+  {
+   "id": "p1-15",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     565.7760009765625,
+     531.1473999023438,
+     580.4280395507812
+    ],
+    [
+     72.0,
+     580.4159545898438,
+     539.4002075195312,
+     595.0679931640625
+    ],
+    [
+     72.0,
+     595.0559692382812,
+     427.8331298828125,
+     609.7080078125
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A word or a part of a word with a talking vowel. There are six syllable types: 1. Closed Syllable (e.g. c<b>a</b>t), 2. Vowel-Consonant-e (e.g. m<b>ake</b>), 3. Open Syllable (e.g. g<b>o</b>), 4. Vowel Team (e.g. r<b>ai</b>n, m<b>ee</b>t, c<b>oi</b>n), 5. R-Controlled (e.g. b<b>ar</b>n, c<b>or</b>n), 6. Consonant-le (e.g. ta<b>ble</b>)",
+   "es": "Una palabra o parte de una palabra con un sonido vocal. Hay seis tipos de sílabas: 1. Sílaba cerrada (p. ej., c<b>a</b>t), 2. Vocal-consonante-e (p. ej., m<b>ake</b>), 3. Sílaba abierta (p. ej., g<b>o</b>), 4. Combinación de vocales (p. ej., r<b>ai</b>n, m<b>ee</b>t, c<b>oi</b>n), 5. Vocal con r (p. ej., b<b>ar</b>n, c<b>or</b>n), 6. Consonante + le (p. ej., ta<b>ble</b>)"
+  },
+  {
+   "id": "p1-16",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     624.3359985351562,
+     132.83114624023438,
+     638.988037109375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     637.2,
+     130.08,
+     637.92
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Consonants</u></b>",
+   "es": "<b><u>Consonantes</u></b>"
+  },
+  {
+   "id": "p1-17",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     638.9760131835938,
+     532.6475830078125,
+     653.6280517578125
+    ],
+    [
+     72.0,
+     653.8560180664062,
+     531.6904296875,
+     668.508056640625
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "These are le3ers that represent certain speech sounds. They are made when our vocal tract is par.ally open or closed. They are all the le3ers of the English alphabet except a, e, i, o, and u.",
+   "es": "Son letras que representan ciertos sonidos del habla. Se producen cuando el tracto vocal está parcialmente abierto o cerrado. Son todas las letras del alfabeto inglés excepto a, e, i, o y u."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     72.09602355957031,
+     110.30183410644531,
+     86.74801635742188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     84.96,
+     107.52,
+     85.68
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Vowels</u></b>",
+   "es": "<b><u>Vocales</u></b>"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     86.73602294921875,
+     542.6893310546875,
+     101.38801574707031
+    ],
+    [
+     72.0,
+     101.37602233886719,
+     526.4052124023438,
+     116.02801513671875
+    ],
+    [
+     72.0,
+     116.01602172851562,
+     536.9408569335938,
+     130.6680145263672
+    ],
+    [
+     72.0,
+     130.65602111816406,
+     354.24530029296875,
+     145.30801391601562
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "They are what give the rhythm to the English language. When we say a vowel, our mouth opens in a way that consonants do not. Vowels play an essen.al role in reading and are challenging for early readers because a variety of le3er combina.ons can make up addi.onal vowel sounds (e.g. ea says /ē/ such as heat and ay says /ā/ such as day).",
+   "es": "Son las que dan ritmo al idioma inglés. Al decir una vocal, la boca se abre de una manera distinta que con las consonantes. Las vocales tienen un papel esencial en la lectura y son difíciles para los lectores principiantes, porque distintas combinaciones de letras pueden formar otros sonidos vocales (p. ej., ea suena /ē/ como en heat y ay suena /ā/ como en day)."
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     159.93601989746094,
+     121.24716186523438,
+     174.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     172.8,
+     118.56,
+     173.52
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Decoding</u></b>",
+   "es": "<b><u>Decodificación</u></b>"
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     174.57601928710938,
+     538.9944458007812,
+     189.22801208496094
+    ],
+    [
+     72.0,
+     189.2160186767578,
+     406.95623779296875,
+     203.86801147460938
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This is the process that occurs in reading. It is segmen.ng the sounds represented by the le3ers in a word and then blending the sounds to make a meaningful word.",
+   "es": "Es el proceso que ocurre al leer. Consiste en separar los sonidos que representan las letras de una palabra y luego unirlos para formar una palabra con significado."
+  },
+  {
+   "id": "p2-5",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     218.4960174560547,
+     266.3135986328125,
+     233.14801025390625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     231.36,
+     263.52,
+     232.08
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Sight Words/Trick Words/Dolch Words</u></b>",
+   "es": "<b><u>Palabras de uso frecuente (sight words, trick words, palabras Dolch)</u></b>"
+  },
+  {
+   "id": "p2-6",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     233.13601684570312,
+     542.1261596679688,
+     247.7880096435547
+    ],
+    [
+     72.0,
+     247.77601623535156,
+     442.99127197265625,
+     262.4280090332031
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Words that do not follow the rules and are pronounced diﬀerently (e.g. was, said), OR are words that have spelling pa3erns that students have not learned yet (e.g. me, for).",
+   "es": "Palabras que no siguen las reglas y se pronuncian de otra forma (p. ej., was, said), O palabras con patrones de ortografía que los alumnos todavía no han aprendido (p. ej., me, for)."
+  },
+  {
+   "id": "p2-7",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     277.0559997558594,
+     112.79207611083984,
+     291.7080078125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     289.92,
+     110.16,
+     290.64
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Fluency</u></b>",
+   "es": "<b><u>Fluidez</u></b>"
+  },
+  {
+   "id": "p2-8",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     291.9360046386719,
+     357.72576904296875,
+     306.5880126953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "The ability to read accurately, quickly and with expression.",
+   "es": "La capacidad de leer con precisión, rapidez y expresión."
+  },
+  {
+   "id": "p2-9",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     321.21600341796875,
+     119.93464660644531,
+     335.8680114746094
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     334.08,
+     117.12,
+     334.8
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Encoding</u></b>",
+   "es": "<b><u>Codificación</u></b>"
+  },
+  {
+   "id": "p2-10",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     335.85601806640625,
+     519.6409912109375,
+     350.5080261230469
+    ],
+    [
+     72.0,
+     350.4960021972656,
+     421.3583984375,
+     365.14801025390625
+    ]
+   ],
+   "bullets": [
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "This is the process that occurs in spelling. It is segmen.ng the sounds of a word, transla.ng each phoneme into its corresponding le3er and then spelling the word.",
+   "es": "Es el proceso que ocurre al escribir (deletrear). Consiste en separar los sonidos de una palabra, convertir cada fonema en la letra correspondiente y luego escribir la palabra."
+  },
+  {
+   "id": "p2-11",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     379.7760009765625,
+     120.30964660644531,
+     394.4280090332031
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     392.64,
+     117.6,
+     393.36
+    ]
+   ],
+   "font": "Calibri-Bold",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Sentence</u></b>",
+   "es": "<b><u>Oración</u></b>"
+  },
+  {
+   "id": "p2-12",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     394.416015625,
+     378.4970397949219,
+     409.0680236816406
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "A sentence is about somebody or something doing something.",
+   "es": "Una oración trata de alguien o algo que hace algo."
+  },
+  {
+   "id": "p2-13",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     423.69598388671875,
+     370.8271179199219,
+     438.3479919433594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Example 1</b>: Alex (somebody) sat (doing something) in a chair.",
+   "es": "<b>Ejemplo 1</b>: Alex (alguien) se sentó (hace algo) en una silla."
+  },
+  {
+   "id": "p2-14",
+   "page": 2,
+   "lines": [
+    [
+     72.0,
+     452.97601318359375,
+     408.7372741699219,
+     467.6280212402344
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Calibri",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Example 2</b>: The dish (something) fell (doing something) oﬀ the table.",
+   "es": "<b>Ejemplo 2</b>: El plato (algo) se cayó (hace algo) de la mesa."
+  }
+ ]
+}

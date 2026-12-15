@@ -1,0 +1,355 @@
+{
+ "source": "reading/Asking Fun Questions.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     242.25360107421875,
+     153.4305877685547,
+     372.3772888183594,
+     169.25474548339844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     242.16,
+     166.32,
+     369.84,
+     166.56
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "center",
+   "en": "<b><u>Asking Fun Questions</u></b>",
+   "es": "<b><u>Preguntas divertidas</u></b>"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     198.49200439453125,
+     505.7284240722656,
+     213.14401245117188
+    ],
+    [
+     72.0,
+     213.13201904296875,
+     531.6672973632812,
+     227.78402709960938
+    ],
+    [
+     72.0,
+     227.77200317382812,
+     490.4925537109375,
+     242.42401123046875
+    ],
+    [
+     72.0,
+     242.41201782226562,
+     465.2772216796875,
+     257.06402587890625
+    ],
+    [
+     72.0,
+     259.4520263671875,
+     150.4965362548828,
+     274.1040344238281
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "You might be used to your child asking lots of questions every day. While this may be frustrating at times, answering your child’s questions helps them know that their curiosity is valued. We want to continue to motivate this curiosity by turning the tables and asking them questions! We hope these questions will lead to some engaging conversations.",
+   "es": "Tal vez esté acostumbrado a que su hijo haga muchas preguntas todos los días. Aunque a veces puede ser frustrante, responder sus preguntas le muestra que su curiosidad es valorada. ¡Queremos seguir motivando esa curiosidad invirtiendo los papeles y haciéndole preguntas a él! Esperamos que estas preguntas den lugar a conversaciones muy interesantes."
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     313.7505798339844,
+     188.10791015625,
+     329.5747375488281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     72.0,
+     326.64,
+     185.52,
+     326.88
+    ]
+   ],
+   "font": "Aptos-Bold",
+   "size": 12.96,
+   "color": 0,
+   "align": "left",
+   "en": "<b><u>Possible Questions</u></b>",
+   "es": "<b><u>Preguntas posibles</u></b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     329.5320129394531,
+     404.8226318359375,
+     344.18402099609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "1. What movie, TV, or book character makes you laugh the most?",
+   "es": "1. ¿Qué personaje de una película, programa de televisión o libro te hace reír más?"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     358.81201171875,
+     306.39697265625,
+     373.4640197753906
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "2. If you opened a store, what would you sell?",
+   "es": "2. Si abrieras una tienda, ¿qué venderías?"
+  },
+  {
+   "id": "p1-6",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     388.3320007324219,
+     397.48681640625,
+     402.9840087890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "3. What's your superhero name, and what powers do you have?",
+   "es": "3. ¿Cuál es tu nombre de superhéroe y qué poderes tienes?"
+  },
+  {
+   "id": "p1-7",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     417.61199951171875,
+     371.7523193359375,
+     432.2640075683594
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "4. If you could grow anything in the yard, what would it be?",
+   "es": "4. Si pudieras sembrar cualquier cosa en el jardín, ¿qué sería?"
+  },
+  {
+   "id": "p1-8",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     446.8919982910156,
+     405.5023193359375,
+     461.54400634765625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "5. Did you smile or laugh extra today? What did you laugh about?",
+   "es": "5. ¿Sonreíste o te reíste mucho hoy? ¿De qué te reíste?"
+  },
+  {
+   "id": "p1-9",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     476.1719970703125,
+     510.9360046386719,
+     490.8240051269531
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "6. Pretend you're a chef and tell me about your restaurant. What foods do you serve?",
+   "es": "6. Imagina que eres chef y cuéntame sobre tu restaurante. ¿Qué comidas sirves?"
+  },
+  {
+   "id": "p1-10",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     505.45196533203125,
+     425.97503662109375,
+     520.1039428710938
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "7. Where would you like to travel and why? How would you get there?",
+   "es": "7. ¿A dónde te gustaría viajar y por qué? ¿Cómo llegarías?"
+  },
+  {
+   "id": "p1-11",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     534.7319946289062,
+     418.9027099609375,
+     549.3839721679688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "8. If you could ask a wild animal any question, what would you ask?",
+   "es": "8. Si pudieras hacerle cualquier pregunta a un animal salvaje, ¿qué le preguntarías?"
+  },
+  {
+   "id": "p1-12",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     564.0120239257812,
+     360.8421630859375,
+     578.6640014648438
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "9. If you could make up a new holiday, what would it be?",
+   "es": "9. Si pudieras inventar un día festivo nuevo, ¿cuál sería?"
+  },
+  {
+   "id": "p1-13",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     593.2919921875,
+     499.4925842285156,
+     607.9439697265625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "10. If you could ﬂy anywhere for a day, where would you go and what would you do?",
+   "es": "10. Si pudieras volar a cualquier lugar por un día, ¿a dónde irías y qué harías?"
+  },
+  {
+   "id": "p1-14",
+   "page": 1,
+   "lines": [
+    [
+     72.0,
+     622.5719604492188,
+     333.5023193359375,
+     637.2239379882812
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Aptos",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "11. If you found a magic door, where would it lead?",
+   "es": "11. Si encontraras una puerta mágica, ¿a dónde llevaría?"
+  }
+ ]
+}

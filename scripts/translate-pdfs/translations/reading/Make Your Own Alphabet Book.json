@@ -1,0 +1,687 @@
+{
+ "source": "reading/Make Your Own Alphabet Book.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     436.5877990722656,
+     74.40137481689453,
+     747.4555053710938,
+     89.557373046875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 12.0,
+   "color": 36608,
+   "align": "left",
+   "en": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWw",
+   "es": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWw"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     498.1192932128906,
+     199.9591064453125,
+     689.8729248046875,
+     235.32310485839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>Alphabet Book</b>",
+   "es": "<b>Libro del alfabeto</b>"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     581.468505859375,
+     264.12200927734375,
+     606.5311889648438,
+     291.90802001953125
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard-Bold",
+   "size": 22.0,
+   "color": 0,
+   "align": "left",
+   "en": "<b>by</b>",
+   "es": "<b>de</b>"
+  },
+  {
+   "id": "p1-4",
+   "page": 1,
+   "lines": [
+    [
+     436.5877990722656,
+     507.46234130859375,
+     755.9315795898438,
+     522.6183471679688
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 12.0,
+   "color": 9720320,
+   "align": "left",
+   "en": "XxYyZzAaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUu",
+   "es": "XxYyZzAaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUu"
+  },
+  {
+   "id": "p1-5",
+   "page": 1,
+   "lines": [
+    [
+     188.67599487304688,
+     564.4996337890625,
+     236.37399291992188,
+     572.4996337890625
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 8.0,
+   "color": 0,
+   "align": "left",
+   "en": "©SLAM 2021",
+   "es": "©SLAM 2021"
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     267.5766906738281,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">A</span> is for",
+   "es": "<span style=\"font-size:42px\">A</span> de"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     628.040771484375,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">Z</span> is for",
+   "es": "<span style=\"font-size:42px\">Z</span> de"
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     265.11700439453125,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">Y</span> is for",
+   "es": "<span style=\"font-size:42px\">Y</span> de"
+  },
+  {
+   "id": "p3-2",
+   "page": 3,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     624.4208984375,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">B</span> is for",
+   "es": "<span style=\"font-size:42px\">B</span> de"
+  },
+  {
+   "id": "p4-1",
+   "page": 4,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     627.994384765625,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">X</span> is for",
+   "es": "<span style=\"font-size:42px\">X</span> de"
+  },
+  {
+   "id": "p4-2",
+   "page": 4,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     265.11700439453125,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">C</span> is for",
+   "es": "<span style=\"font-size:42px\">C</span> de"
+  },
+  {
+   "id": "p5-1",
+   "page": 5,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     281.9635009765625,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">W</span> is for",
+   "es": "<span style=\"font-size:42px\">W</span> de"
+  },
+  {
+   "id": "p5-2",
+   "page": 5,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     627.2053833007812,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">D</span> is for",
+   "es": "<span style=\"font-size:42px\">D</span> de"
+  },
+  {
+   "id": "p6-1",
+   "page": 6,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     263.4462890625,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">E</span> is for",
+   "es": "<span style=\"font-size:42px\">E</span> de"
+  },
+  {
+   "id": "p6-2",
+   "page": 6,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     627.623046875,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">V</span> is for",
+   "es": "<span style=\"font-size:42px\">V</span> de"
+  },
+  {
+   "id": "p7-1",
+   "page": 7,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     621.4971923828125,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">F</span> is for",
+   "es": "<span style=\"font-size:42px\">F</span> de"
+  },
+  {
+   "id": "p7-2",
+   "page": 7,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     268.0871887207031,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">U</span> is for",
+   "es": "<span style=\"font-size:42px\">U</span> de"
+  },
+  {
+   "id": "p8-1",
+   "page": 8,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     268.36572265625,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">G</span> is for",
+   "es": "<span style=\"font-size:42px\">G</span> de"
+  },
+  {
+   "id": "p8-2",
+   "page": 8,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     624.3744506835938,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">T</span> is for",
+   "es": "<span style=\"font-size:42px\">T</span> de"
+  },
+  {
+   "id": "p9-1",
+   "page": 9,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     626.60205078125,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">H</span> is for",
+   "es": "<span style=\"font-size:42px\">H</span> de"
+  },
+  {
+   "id": "p9-2",
+   "page": 9,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     265.16351318359375,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">S</span> is for",
+   "es": "<span style=\"font-size:42px\">S</span> de"
+  },
+  {
+   "id": "p10-1",
+   "page": 10,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     259.0838928222656,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">I</span> is for",
+   "es": "<span style=\"font-size:42px\">I</span> de"
+  },
+  {
+   "id": "p10-2",
+   "page": 10,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     626.6948852539062,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">R</span> is for",
+   "es": "<span style=\"font-size:42px\">R</span> de"
+  },
+  {
+   "id": "p11-1",
+   "page": 11,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     623.5855712890625,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">J</span> is for",
+   "es": "<span style=\"font-size:42px\">J</span> de"
+  },
+  {
+   "id": "p11-2",
+   "page": 11,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     272.4031982421875,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">Q</span> is for",
+   "es": "<span style=\"font-size:42px\">Q</span> de"
+  },
+  {
+   "id": "p12-1",
+   "page": 12,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     265.0242004394531,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">K</span> is for",
+   "es": "<span style=\"font-size:42px\">K</span> de"
+  },
+  {
+   "id": "p12-2",
+   "page": 12,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     624.7921752929688,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">P</span> is for",
+   "es": "<span style=\"font-size:42px\">P</span> de"
+  },
+  {
+   "id": "p13-1",
+   "page": 13,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     622.2396850585938,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">L</span> is for",
+   "es": "<span style=\"font-size:42px\">L</span> de"
+  },
+  {
+   "id": "p13-2",
+   "page": 13,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     270.964599609375,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">O</span> is for",
+   "es": "<span style=\"font-size:42px\">O</span> de"
+  },
+  {
+   "id": "p14-1",
+   "page": 14,
+   "lines": [
+    [
+     162.0,
+     324.0049743652344,
+     275.2342224121094,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">M</span> is for",
+   "es": "<span style=\"font-size:42px\">M</span> de"
+  },
+  {
+   "id": "p14-2",
+   "page": 14,
+   "lines": [
+    [
+     522.0,
+     324.0049743652344,
+     628.040771484375,
+     377.05096435546875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 28.0,
+   "color": 0,
+   "align": "left",
+   "en": "<span style=\"font-size:42px\">N</span> is for",
+   "es": "<span style=\"font-size:42px\">N</span> de"
+  }
+ ]
+}

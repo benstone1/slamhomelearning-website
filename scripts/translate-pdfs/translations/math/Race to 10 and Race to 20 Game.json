@@ -1,0 +1,279 @@
+{
+ "source": "math/Race to 10 and Race to 20 Game.pdf",
+ "segments": [
+  {
+   "id": "p1-1",
+   "page": 1,
+   "lines": [
+    [
+     61.58176040649414,
+     96.00720977783203,
+     172.41600036621094,
+     142.7382049560547
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 37.0,
+   "color": 0,
+   "align": "left",
+   "en": "START",
+   "es": "SALIDA"
+  },
+  {
+   "id": "p1-2",
+   "page": 1,
+   "lines": [
+    [
+     189.69760131835938,
+     223.42239379882812,
+     537.9093017578125,
+     295.4223937988281
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 72.0,
+   "color": 9707923,
+   "align": "left",
+   "en": "Race to 10",
+   "es": "Carrera al 10"
+  },
+  {
+   "id": "p1-3",
+   "page": 1,
+   "lines": [
+    [
+     135.222900390625,
+     303.8213195800781,
+     579.4437255859375,
+     315.8213195800781
+    ],
+    [
+     135.222900390625,
+     318.2213134765625,
+     557.422119140625,
+     330.2213134765625
+    ],
+    [
+     135.222900390625,
+     332.6213073730469,
+     583.4691162109375,
+     344.6213073730469
+    ],
+    [
+     135.222900390625,
+     347.02130126953125,
+     576.1408081054688,
+     359.02130126953125
+    ],
+    [
+     135.222900390625,
+     361.42132568359375,
+     583.4691162109375,
+     373.42132568359375
+    ],
+    [
+     135.222900390625,
+     375.8212890625,
+     584.138916015625,
+     387.8212890625
+    ],
+    [
+     135.222900390625,
+     390.2213134765625,
+     446.75030517578125,
+     402.2213134765625
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 12.0,
+   "color": 0,
+   "align": "left",
+   "en": "Game Play: Shuffle a deck of cards and remove all face cards. Players each take a card from the deck. Players compare their cards and the player with the largest number wins a chance to move their piece on the game board. If there is a tie for the highest number, those players take another card from the deck until one player has the larger number. The winning player of that round rolls 1 die and moves their piece the number of spaces of their die roll on the game board. Play continues for as many rounds as it takes until one player lands on the number 10.",
+   "es": "Cómo se juega: Barajen las cartas y quiten todas las figuras. Cada jugador toma una carta de la baraja. Los jugadores comparan sus cartas y el que tenga el número más alto gana la oportunidad de mover su ficha en el tablero. Si hay empate con el número más alto, esos jugadores toman otra carta hasta que uno tenga el número mayor. El ganador de esa ronda lanza 1 dado y mueve su ficha en el tablero el número de casillas que salió en el dado. Se siguen jugando rondas hasta que un jugador llegue al número 10."
+  },
+  {
+   "id": "p2-1",
+   "page": 2,
+   "lines": [
+    [
+     234.47479248046875,
+     193.0745849609375,
+     582.6864624023438,
+     265.0745849609375
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 72.0,
+   "color": 9707923,
+   "align": "left",
+   "en": "Race to 20",
+   "es": "Carrera al 20"
+  },
+  {
+   "id": "p2-2",
+   "page": 2,
+   "lines": [
+    [
+     162.0,
+     273.4735107421875,
+     231.2480926513672,
+     287.4735107421875
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [
+    [
+     162.0,
+     285.31,
+     231.25,
+     285.31
+    ]
+   ],
+   "font": "Helvetica",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "<u>Game Play</u>",
+   "es": "<u>Cómo se juega</u>"
+  },
+  {
+   "id": "p2-3",
+   "page": 2,
+   "lines": [
+    [
+     162.0,
+     295.8735046386719,
+     634.3543701171875,
+     309.8735046386719
+    ],
+    [
+     162.0,
+     312.6734924316406,
+     623.4418334960938,
+     326.6734924316406
+    ],
+    [
+     162.0,
+     329.4735107421875,
+     641.3748779296875,
+     343.4735107421875
+    ],
+    [
+     162.0,
+     346.27349853515625,
+     651.4989013671875,
+     360.27349853515625
+    ],
+    [
+     162.0,
+     363.0735168457031,
+     639.8298950195312,
+     377.0735168457031
+    ],
+    [
+     162.0,
+     379.8735046386719,
+     627.37255859375,
+     393.8735046386719
+    ],
+    [
+     162.0,
+     396.6734924316406,
+     622.7058715820312,
+     410.6734924316406
+    ],
+    [
+     162.0,
+     413.4734802246094,
+     232.82269287109375,
+     427.4734802246094
+    ]
+   ],
+   "bullets": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 14.0,
+   "color": 0,
+   "align": "left",
+   "en": "Shuffle a deck of cards and remove all face cards. Players each take a card from the deck. Players compare their cards and the player with the largest number wins a chance to move their piece on the game board. If there is a tie for the highest number, those players take another card from the deck until one player has the larger number. The winning player of that round rolls 1 die and moves their piece the number of spaces of their die roll on the game board. Play continues for as many rounds as it takes until one player lands on the number 20.",
+   "es": "Barajen las cartas y quiten todas las figuras. Cada jugador toma una carta de la baraja. Los jugadores comparan sus cartas y el que tenga el número más alto gana la oportunidad de mover su ficha en el tablero. Si hay empate con el número más alto, esos jugadores toman otra carta hasta que uno tenga el número mayor. El ganador de esa ronda lanza 1 dado y mueve su ficha en el tablero el número de casillas que salió en el dado. Se siguen jugando rondas hasta que un jugador llegue al número 20."
+  },
+  {
+   "id": "p2-4",
+   "page": 2,
+   "lines": [
+    [
+     136.54949951171875,
+     60.002723693847656,
+     205.4464111328125,
+     89.05172729492188
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Chalkboard",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "START",
+   "es": "SALIDA"
+  },
+  {
+   "id": "p3-1",
+   "page": 3,
+   "lines": [
+    [
+     90.0,
+     36.108482360839844,
+     523.3803100585938,
+     59.108482360839844
+    ]
+   ],
+   "bullets": [
+    false
+   ],
+   "underlines": [],
+   "font": "Helvetica",
+   "size": 23.0,
+   "color": 0,
+   "align": "left",
+   "en": "Game Pieces for Race to 10 or Race to 20",
+   "es": "Fichas para Carrera al 10 o Carrera al 20"
+  }
+ ]
+}
